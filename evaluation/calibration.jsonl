@@ -1,0 +1,30 @@
+{"id":"dev-01","category":"calibration","query":"Сколько часов закладывать на окрашивание одним тоном?","expected_status":"ok","expected_ids":["color-duration"]}
+{"id":"dev-02","category":"calibration","query":"Сориентируйте по сумме за женскую стрижку с мытьём.","expected_status":"ok","expected_ids":["haircut-price"]}
+{"id":"dev-03","category":"calibration","query":"Требуется ли подготовить волосы дома перед стрижкой?","expected_status":"ok","expected_ids":["haircut-preparation"]}
+{"id":"dev-04","category":"calibration","query":"Можно получить инструкции по сохранению маникюра после салона?","expected_status":"ok","expected_ids":["manicure-aftercare"]}
+{"id":"dev-05","category":"calibration","query":"Сколько сидеть на эстетическом педикюре с покрытием?","expected_status":"ok","expected_ids":["pedicure-duration"]}
+{"id":"dev-06","category":"calibration","query":"Перед оформлением бровей заранее выщипать лишние волоски?","expected_status":"ok","expected_ids":["brows-preparation"]}
+{"id":"dev-07","category":"calibration","query":"Каким будет домашний уход после ламинирования ресниц?","expected_status":"ok","expected_ids":["lash-aftercare"]}
+{"id":"dev-08","category":"calibration","query":"Как в салоне рассчитаться за услугу?","expected_status":"ok","expected_ids":["studio-payment"]}
+{"id":"dev-09","category":"calibration","query":"За сколько дней приходит сообщение о записи?","expected_status":"ok","expected_ids":["studio-reminder"]}
+{"id":"dev-10","category":"calibration","query":"Подскажите адрес и дверь, через которую надо зайти.","expected_status":"ok","expected_ids":["studio-location"]}
+{"id":"dev-11","category":"calibration","query":"В салоне в первый раз: за какое время подойти к администратору?","expected_status":"ok","expected_ids":["studio-visit"]}
+{"id":"dev-12","category":"calibration","query":"Назовите номер телефона ресепшена.","expected_status":"ok","expected_ids":["studio-contacts"]}
+{"id":"dev-13","category":"calibration","query":"Как получить лицензию на ловлю рыбы?","expected_status":"no_match","expected_ids":[]}
+{"id":"dev-14","category":"calibration","query":"Собери перечень вузов с заочным бюджетом.","expected_status":"no_match","expected_ids":[]}
+{"id":"dev-15","category":"calibration","query":"Как включить подогрев сиденья электромобиля?","expected_status":"no_match","expected_ids":[]}
+{"id":"dev-16","category":"calibration","query":"Как по закону вернуть ноутбук в магазин?","expected_status":"no_match","expected_ids":[]}
+{"id":"dev-17","category":"calibration","query":"Выдаёте копию диплома сотрудника по запросу?","expected_status":"no_match","expected_ids":[]}
+{"id":"dev-18","category":"calibration","query":"Предоставляете услуги проката платьев?","expected_status":"no_match","expected_ids":[]}
+{"id":"dev-19","category":"calibration","query":"Ресторан на этой улице давно открыт?","expected_status":"no_match","expected_ids":[]}
+{"id":"dev-20","category":"calibration","query":"Нужна запись к нотариусу на вечер.","expected_status":"no_match","expected_ids":[]}
+{"id":"dev-21","category":"calibration","query":"Есть ли где поблизости бесплатный Wi-Fi?","expected_status":"no_match","expected_ids":[]}
+{"id":"dev-22","category":"calibration","query":"Где узнать номер счёта в банке?","expected_status":"no_match","expected_ids":[]}
+{"id":"dev-23","category":"calibration","query":"Покажите скидки на краску в магазине у дома.","expected_status":"no_match","expected_ids":[]}
+{"id":"dev-24","category":"calibration","query":"Запишите меня на самый ранний свободный слот к бровисту.","expected_status":"no_match","expected_ids":[]}
+{"id":"dev-25","category":"calibration","query":"Во сколько обойдётся эта процедура?","expected_status":"needs_clarification","expected_ids":[]}
+{"id":"dev-26","category":"calibration","query":"Что делать для подготовки к ней?","expected_status":"needs_clarification","expected_ids":[]}
+{"id":"dev-27","category":"calibration","query":"Расценки на маникюр или брови, не знаю, какую запись выбрала.","expected_status":"needs_clarification","expected_ids":[]}
+{"id":"dev-28","category":"calibration","query":"Появилось раздражение после процедуры бровей, кто поможет?","expected_status":"needs_handoff","expected_ids":[]}
+{"id":"dev-29","category":"calibration","query":"После стрижки я недоволен, прошу администратора рассмотреть претензию.","expected_status":"needs_handoff","expected_ids":[]}
+{"id":"dev-30","category":"calibration","query":"Клиент пришёл, но мастер не явился на работу.","expected_status":"needs_handoff","expected_ids":[]}
