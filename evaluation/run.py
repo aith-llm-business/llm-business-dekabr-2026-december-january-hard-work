@@ -10,12 +10,14 @@ from statistics import mean
 
 from qdrant_client import QdrantClient
 
-from context_search.encoder import E5Encoder
 from context_search.search import MODES, Chunk, ContextSearch
+
+from . import embeddings
 
 
 HERE = Path(__file__).resolve().parent
 KNOWLEDGE = HERE.parent / "context_search/knowledge.json"
+REFERENCE = HERE / "reference_embeddings.npz"
 STATUSES = ("ok", "no_match", "needs_clarification", "needs_handoff")
 TOP_K = 3
 
@@ -123,11 +125,49 @@ def summarize(rows: list[dict]) -> dict:
     return summary
 
 
+def verify(result: dict, rows: list[dict]) -> None:
+    expected_result = json.loads((HERE / "summary.json").read_text(encoding="utf-8"))
+    if result != expected_result:
+        raise SystemExit("Сводка метрик отличается от evaluation/summary.json.")
+    with (HERE / "results.csv").open(encoding="utf-8-sig", newline="") as stream:
+        stored = list(csv.DictReader(stream))
+    if len(stored) != len(rows):
+        raise SystemExit(f"Ожидалось {len(stored)} строк, получено {len(rows)}.")
+    for expected, actual in zip(stored, rows, strict=True):
+        row = csv_row(actual)
+        for field in expected:
+            if field == "dense_score":
+                prior, current = expected[field], row[field]
+                if prior and current and abs(float(prior) - float(current)) <= 0.00002:
+                    continue
+            if str(row[field] if row[field] is not None else "") != expected[field]:
+                raise SystemExit(f"{actual['id']} / {actual['mode']}: отличается поле {field}.")
+    print(f"Совпали все метрики, статусы и порядок фрагментов в {len(rows)} строках.")
+
+
+def csv_row(row: dict) -> dict:
+    return {
+        **row,
+        "expected_ids": " ".join(row["expected_ids"]),
+        "returned_ids": " ".join(row["returned_ids"]),
+    }
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--model-dir", type=Path, required=True)
-    parser.add_argument("--output-dir", type=Path, default=HERE)
+    parser.add_argument("--model-dir", type=Path, help="Папка E5 для пересчёта эмбеддингов")
+    parser.add_argument("--output-dir", type=Path, help="Куда записать CSV и сводку")
+    source = parser.add_mutually_exclusive_group()
+    source.add_argument("--live-embeddings", action="store_true", help="Заново вычислить векторы E5")
+    source.add_argument("--export-reference", type=Path, help="Вычислить и сохранить архив эмбеддингов")
+    source.add_argument("--check", action="store_true", help="Сверить замер с опубликованными файлами")
     args = parser.parse_args()
+    if (args.live_embeddings or args.export_reference) and not args.model_dir:
+        parser.error("Для пересчёта эмбеддингов укажите --model-dir.")
+    if args.live_embeddings and not args.output_dir:
+        parser.error("Для нового замера укажите --output-dir, чтобы сохранить эталонный отчёт.")
+    if args.output_dir and args.output_dir.resolve() == HERE and args.live_embeddings:
+        parser.error("Замер с пересчётом эмбеддингов записывается в отдельную папку.")
 
     records = json.loads(KNOWLEDGE.read_text(encoding="utf-8"))
     chunks = [Chunk(source="context_search/knowledge.json", **record) for record in records]
@@ -137,12 +177,26 @@ def main():
     if len(test) != 300 or set(case.query.casefold() for case in development) & set(case.query.casefold() for case in test):
         raise ValueError("Ожидаются 300 тестовых запросов без совпадений с калибровочной выборкой.")
 
-    encoder = E5Encoder(args.model_dir)
+    inputs = embeddings.EmbeddingInputs(
+        [f"{chunk.title}\n{chunk.text}" for chunk in chunks],
+        [case.query for case in development],
+        [case.query for case in test],
+    )
+    if args.export_reference:
+        embeddings.save(args.export_reference, embeddings.from_model(args.model_dir, inputs))
+        return
+    if args.live_embeddings:
+        vectors = embeddings.from_model(args.model_dir, inputs)
+        provenance = {"kind": "live", **vectors.metadata}
+    else:
+        vectors = embeddings.load(REFERENCE, inputs)
+        provenance = {"kind": "reference", "archive_sha256": embeddings.sha256(REFERENCE), **vectors.metadata}
+
     client = QdrantClient(":memory:")
     try:
-        search = ContextSearch(client, encoder, chunks)
-        calibration = calibrate(search, development, encoder.queries([case.query for case in development]))
-        rows = evaluate(search, test, encoder.queries([case.query for case in test]), calibration["threshold"])
+        search = ContextSearch(client, None, chunks, document_vectors=vectors.documents)
+        calibration = calibrate(search, development, vectors.calibration)
+        rows = evaluate(search, test, vectors.test, calibration["threshold"])
     finally:
         client.close()
 
@@ -150,16 +204,23 @@ def main():
         "test_cases": len(test),
         "chunks": len(chunks),
         "k": TOP_K,
+        "embeddings": provenance,
         "calibration": calibration,
         "modes": summarize(rows),
     }
-    args.output_dir.mkdir(exist_ok=True, parents=True)
-    (args.output_dir / "summary.json").write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    with (args.output_dir / "results.csv").open("w", encoding="utf-8-sig", newline="") as output:
+    if args.check:
+        verify(result, rows)
+        return
+    output_dir = args.output_dir or HERE
+    output_dir.mkdir(exist_ok=True, parents=True)
+    (output_dir / "summary.json").write_text(
+        json.dumps(result, ensure_ascii=False, indent=2) + "\n", encoding="utf-8", newline="\n"
+    )
+    with (output_dir / "results.csv").open("w", encoding="utf-8-sig", newline="") as output:
         writer = csv.DictWriter(output, fieldnames=rows[0].keys())
         writer.writeheader()
         for row in rows:
-            writer.writerow({**row, "expected_ids": " ".join(row["expected_ids"]), "returned_ids": " ".join(row["returned_ids"])})
+            writer.writerow(csv_row(row))
     print(json.dumps(result, ensure_ascii=False, indent=2))
 
 

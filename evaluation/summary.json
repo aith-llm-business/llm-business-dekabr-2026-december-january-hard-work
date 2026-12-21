@@ -2,6 +2,24 @@
   "test_cases": 300,
   "chunks": 38,
   "k": 3,
+  "embeddings": {
+    "kind": "reference",
+    "archive_sha256": "d775cd94388ee5ae9d051187f40c20e2e4ddb5e973e1df6f3adeee3fbeb9d82a",
+    "created_with": {
+      "machine": "AMD64",
+      "numpy": "2.5.4",
+      "onnxruntime": "1.31.0",
+      "python": "3.13.18",
+      "system": "Windows",
+      "tokenizers": "0.23.3"
+    },
+    "inputs_sha256": "7c597610419b0b78f9677db69bd99329859f36359d45dfe50c794de36d4e94ed",
+    "model": "Xenova/multilingual-e5-small@761b726dd34fb83930e26aab4e9ac3899aa1fa78",
+    "model_sha256": {
+      "onnx/model_quantized.onnx": "f80102d3f2a1229f387d3c81909990d8945513e347b0eab049f7de3c6f98c193",
+      "tokenizer.json": "0b44a9d7b51c3c62626640cda0e2c2f70fdacdc25bbbd68038369d14ebdf4c39"
+    }
+  },
   "calibration": {
     "threshold": 0.83,
     "cases": 30,

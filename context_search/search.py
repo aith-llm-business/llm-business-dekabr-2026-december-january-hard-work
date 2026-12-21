@@ -1,15 +1,20 @@
 import re
 from dataclasses import asdict, dataclass
+from typing import TYPE_CHECKING
 
 from qdrant_client import QdrantClient, models
+from qdrant_client.hybrid.fusion import reciprocal_rank_fusion
 
-from .encoder import E5Encoder
 from .routing import QueryPlan, normalize, plan_query
+
+if TYPE_CHECKING:
+    from .encoder import E5Encoder
 
 
 MODES = ("dense", "hybrid", "hybrid-rerank")
 DEFAULT_MODE = "hybrid-rerank"
 MIN_DENSE_SCORE = 0.83
+SCORE_DECIMALS = 5
 
 STOP_WORDS = set(
     "а без бы в во вы где до за и из или как к ко ли мне можно мы на надо не него нет "
@@ -44,22 +49,37 @@ class ContextSearch:
 
     collection = "salonflow_knowledge"
 
-    def __init__(self, client: QdrantClient, encoder: E5Encoder, chunks: list[Chunk]):
+    def __init__(
+        self,
+        client: QdrantClient,
+        encoder: "E5Encoder | None",
+        chunks: list[Chunk],
+        *,
+        document_vectors: list[list[float]] | None = None,
+    ):
         if not chunks or len({chunk.chunk_id for chunk in chunks}) != len(chunks):
             raise ValueError("Нужны фрагменты с уникальными идентификаторами.")
 
         self.client = client
         self.encoder = encoder
+        self.chunk_count = len(chunks)
         self.service_ids = {chunk.service_id for chunk in chunks if chunk.service_id}
         passages = [f"{chunk.title}\n{chunk.text}" for chunk in chunks]
         vocabulary = sorted(_words(" ".join(passages)))
         self.word_ids = {word: index for index, word in enumerate(vocabulary)}
-        vectors = encoder.passages(passages)
+        if document_vectors is None:
+            if encoder is None:
+                raise ValueError("Для индекса нужен энкодер или плотные векторы документов.")
+            document_vectors = encoder.passages(passages)
+        if len(document_vectors) != len(chunks):
+            raise ValueError("Число плотных векторов должно совпадать с числом документов.")
 
         client.create_collection(
             collection_name=self.collection,
             vectors_config={
-                "dense": models.VectorParams(size=len(vectors[0]), distance=models.Distance.COSINE)
+                "dense": models.VectorParams(
+                    size=len(document_vectors[0]), distance=models.Distance.COSINE
+                )
             },
             sparse_vectors_config={
                 "lexical": models.SparseVectorParams(modifier=models.Modifier.IDF)
@@ -74,7 +94,7 @@ class ContextSearch:
                     payload=asdict(chunk),
                 )
                 for index, (chunk, passage, dense) in enumerate(
-                    zip(chunks, passages, vectors, strict=True)
+                    zip(chunks, passages, document_vectors, strict=True)
                 )
             ],
         )
@@ -119,39 +139,46 @@ class ContextSearch:
                 ]
             )
 
-        dense = query_vector if query_vector is not None else self.encoder.query(query)
+        if query_vector is None:
+            if self.encoder is None:
+                raise ValueError("Для запроса нужен энкодер или плотный вектор.")
+            query_vector = self.encoder.query(query)
         pool_size = max(12, 2 * top_k)
-        dense_points = self.client.query_points(
-            collection_name=self.collection,
-            query=dense,
-            using="dense",
-            query_filter=query_filter,
-            limit=pool_size,
-            with_payload=True,
-        ).points
-        best_score = dense_points[0].score if dense_points else None
+        dense_points = self._rank(query_vector, "dense", query_filter, pool_size)
+        best_score = round(dense_points[0].score, SCORE_DECIMALS) if dense_points else None
         if best_score is None or best_score < min_dense_score:
             return ContextResult("no_match", [], "weak_retrieval_evidence", best_score)
 
         points = dense_points
         lexical = self._sparse(query) if mode != "dense" else None
         if lexical is not None and lexical.indices:
-            points = self.client.query_points(
-                collection_name=self.collection,
-                prefetch=[
-                    models.Prefetch(query=dense, using="dense", filter=query_filter, limit=pool_size),
-                    models.Prefetch(
-                        query=lexical, using="lexical", filter=query_filter, limit=pool_size
-                    ),
-                ],
-                query=models.FusionQuery(fusion=models.Fusion.RRF),
+            lexical_points = self._rank(lexical, "lexical", query_filter, pool_size)
+            points = reciprocal_rank_fusion(
+                [dense_points, lexical_points],
                 limit=pool_size if mode == "hybrid-rerank" else top_k,
-                with_payload=True,
-            ).points
+            )
         candidates = [Chunk(**point.payload) for point in points]
         if mode == "hybrid-rerank":
             candidates = _rerank(candidates, plan)
         return ContextResult("ok", candidates[:top_k], best_dense_score=best_score)
+
+    def _rank(
+        self,
+        query: list[float] | models.SparseVector,
+        using: str,
+        query_filter: models.Filter | None,
+        limit: int,
+    ) -> list[models.ScoredPoint]:
+        # Корпус маленький: у точек с равным баллом порядок задаёт ID до отсечения списка.
+        points = self.client.query_points(
+            collection_name=self.collection,
+            query=query,
+            using=using,
+            query_filter=query_filter,
+            limit=self.chunk_count,
+            with_payload=True,
+        ).points
+        return sorted(points, key=lambda point: (-round(point.score, SCORE_DECIMALS), point.id))[:limit]
 
 
 def _rerank(chunks: list[Chunk], plan: QueryPlan) -> list[Chunk]:

@@ -3,23 +3,23 @@ sf-001,duration,dense,Сколько времени занимает однот�
 sf-001,duration,hybrid,Сколько времени занимает однотонное окрашивание?,ok,ok,,color-duration,color-duration color-price color-preparation,0.90893,True,1,1.0,0.33333
 sf-001,duration,hybrid-rerank,Сколько времени занимает однотонное окрашивание?,ok,ok,,color-duration,color-duration,0.90893,True,1,1.0,1.0
 sf-002,duration,dense,"На какой промежуток планировать визит, если я хочу изменить цвет волос?",ok,ok,,color-duration,color-preparation studio-cancel studio-visit,0.87045,False,0,0.0,0.0
-sf-002,duration,hybrid,"На какой промежуток планировать визит, если я хочу изменить цвет волос?",ok,ok,,color-duration,studio-visit color-preparation studio-reminder,0.87045,False,0,0.0,0.0
-sf-002,duration,hybrid-rerank,"На какой промежуток планировать визит, если я хочу изменить цвет волос?",ok,ok,,color-duration,studio-visit color-preparation studio-reminder,0.87045,False,0,0.0,0.0
+sf-002,duration,hybrid,"На какой промежуток планировать визит, если я хочу изменить цвет волос?",ok,ok,,color-duration,studio-visit color-preparation studio-late,0.87045,False,0,0.0,0.0
+sf-002,duration,hybrid-rerank,"На какой промежуток планировать визит, если я хочу изменить цвет волос?",ok,ok,,color-duration,studio-visit color-preparation studio-late,0.87045,False,0,0.0,0.0
 sf-003,duration,dense,За полтора часа успеете выполнить обычное окрашивание?,ok,ok,,color-duration,color-duration color-preparation color-price,0.88296,True,1,1.0,0.33333
 sf-003,duration,hybrid,За полтора часа успеете выполнить обычное окрашивание?,ok,ok,,color-duration,color-duration studio-cancel color-preparation,0.88296,True,1,1.0,0.33333
 sf-003,duration,hybrid-rerank,За полтора часа успеете выполнить обычное окрашивание?,ok,ok,,color-duration,color-duration studio-cancel color-preparation,0.88296,True,1,1.0,0.33333
 sf-004,duration,dense,"Легко ли уложиться до следующей встречи, если запись на окрашивание?",ok,ok,,color-duration,color-preparation color-duration studio-cancel,0.83901,True,1,1.0,0.33333
-sf-004,duration,hybrid,"Легко ли уложиться до следующей встречи, если запись на окрашивание?",ok,ok,,color-duration,studio-booking color-preparation studio-reschedule,0.83901,False,0,0.0,0.0
-sf-004,duration,hybrid-rerank,"Легко ли уложиться до следующей встречи, если запись на окрашивание?",ok,ok,,color-duration,studio-booking color-preparation studio-reschedule,0.83901,False,0,0.0,0.0
+sf-004,duration,hybrid,"Легко ли уложиться до следующей встречи, если запись на окрашивание?",ok,ok,,color-duration,studio-booking color-preparation color-duration,0.83901,True,1,1.0,0.33333
+sf-004,duration,hybrid-rerank,"Легко ли уложиться до следующей встречи, если запись на окрашивание?",ok,ok,,color-duration,studio-booking color-preparation color-duration,0.83901,True,1,1.0,0.33333
 sf-005,duration,dense,"Долго мне сидеть у мастера, если хочу покрасить волосы?",ok,ok,,color-duration,color-duration studio-cancel color-preparation,0.84123,True,1,1.0,0.33333
 sf-005,duration,hybrid,"Долго мне сидеть у мастера, если хочу покрасить волосы?",ok,ok,,color-duration,color-preparation color-duration studio-consultation,0.84123,True,1,1.0,0.33333
 sf-005,duration,hybrid-rerank,"Долго мне сидеть у мастера, если хочу покрасить волосы?",ok,ok,,color-duration,color-duration,0.84123,True,1,1.0,1.0
 sf-006,duration,dense,На сколько отменять планы ради обычной покраски волос?,ok,ok,,color-duration,color-duration color-price studio-cancel,0.86455,True,1,1.0,0.33333
-sf-006,duration,hybrid,На сколько отменять планы ради обычной покраски волос?,ok,ok,,color-duration,color-duration color-price color-aftercare,0.86455,True,1,1.0,0.33333
+sf-006,duration,hybrid,На сколько отменять планы ради обычной покраски волос?,ok,ok,,color-duration,color-duration color-price color-preparation,0.86455,True,1,1.0,0.33333
 sf-006,duration,hybrid-rerank,На сколько отменять планы ради обычной покраски волос?,ok,ok,,color-duration,studio-cancel color-duration color-price,0.86455,True,1,1.0,0.33333
 sf-007,duration,dense,"Подскажите, сколько в кресле занимает окрашивание в один тон.",ok,ok,,color-duration,color-price color-duration color-preparation,0.85885,True,1,1.0,0.33333
-sf-007,duration,hybrid,"Подскажите, сколько в кресле занимает окрашивание в один тон.",ok,ok,,color-duration,color-price studio-service-list color-duration,0.85885,True,1,1.0,0.33333
-sf-007,duration,hybrid-rerank,"Подскажите, сколько в кресле занимает окрашивание в один тон.",ok,ok,,color-duration,color-price studio-service-list color-duration,0.85885,True,1,1.0,0.33333
+sf-007,duration,hybrid,"Подскажите, сколько в кресле занимает окрашивание в один тон.",ok,ok,,color-duration,color-price color-duration color-preparation,0.85885,True,1,1.0,0.33333
+sf-007,duration,hybrid-rerank,"Подскажите, сколько в кресле занимает окрашивание в один тон.",ok,ok,,color-duration,color-price color-duration color-preparation,0.85885,True,1,1.0,0.33333
 sf-008,duration,dense,Мне спланировать два часа или полдня под окрашивание?,ok,ok,,color-duration,color-duration color-preparation color-price,0.87242,True,1,1.0,0.33333
 sf-008,duration,hybrid,Мне спланировать два часа или полдня под окрашивание?,ok,ok,,color-duration,color-duration studio-cancel color-preparation,0.87242,True,1,1.0,0.33333
 sf-008,duration,hybrid-rerank,Мне спланировать два часа или полдня под окрашивание?,ok,ok,,color-duration,color-duration studio-cancel color-preparation,0.87242,True,1,1.0,0.33333
@@ -36,7 +36,7 @@ sf-012,preparation,dense,Я впервые на окрашивание. Каки
 sf-012,preparation,hybrid,Я впервые на окрашивание. Какие снимки будут полезны заранее?,ok,ok,,color-preparation,color-preparation studio-visit color-duration,0.87433,True,1,1.0,0.33333
 sf-012,preparation,hybrid-rerank,Я впервые на окрашивание. Какие снимки будут полезны заранее?,ok,ok,,color-preparation,studio-visit color-preparation color-duration,0.87433,True,1,1.0,0.33333
 sf-013,preparation,dense,Мастеру по окрашиванию надо прислать пример оттенка до визита?,ok,ok,,color-preparation,color-preparation color-duration studio-late,0.88113,True,1,1.0,0.33333
-sf-013,preparation,hybrid,Мастеру по окрашиванию надо прислать пример оттенка до визита?,ok,ok,,color-preparation,color-preparation studio-late studio-reminder,0.88113,True,1,1.0,0.33333
+sf-013,preparation,hybrid,Мастеру по окрашиванию надо прислать пример оттенка до визита?,ok,ok,,color-preparation,color-preparation studio-booking studio-late,0.88113,True,1,1.0,0.33333
 sf-013,preparation,hybrid-rerank,Мастеру по окрашиванию надо прислать пример оттенка до визита?,ok,ok,,color-preparation,color-preparation,0.88113,True,1,1.0,1.0
 sf-014,preparation,dense,"Чем поделиться со стилистом до того, как приду красить волосы?",ok,ok,,color-preparation,color-preparation brows-preparation color-aftercare,0.86207,True,1,1.0,0.33333
 sf-014,preparation,hybrid,"Чем поделиться со стилистом до того, как приду красить волосы?",ok,ok,,color-preparation,color-preparation studio-cancel brows-preparation,0.86207,True,1,1.0,0.33333
@@ -45,19 +45,19 @@ sf-015,preparation,dense,"Собираюсь красить волосы, над
 sf-015,preparation,hybrid,"Собираюсь красить волосы, надо ли рассказать про предыдущую покраску?",ok,ok,,color-preparation,color-preparation color-aftercare color-duration,0.87731,True,1,1.0,0.33333
 sf-015,preparation,hybrid-rerank,"Собираюсь красить волосы, надо ли рассказать про предыдущую покраску?",ok,ok,,color-preparation,color-preparation color-aftercare color-duration,0.87731,True,1,1.0,0.33333
 sf-016,preparation,dense,Меня записали на окрашивание. Какие материалы отправить администратору?,ok,ok,,color-preparation,studio-late color-preparation studio-cancel,0.85548,True,1,1.0,0.33333
-sf-016,preparation,hybrid,Меня записали на окрашивание. Какие материалы отправить администратору?,ok,ok,,color-preparation,studio-late color-preparation studio-service-list,0.85548,True,1,1.0,0.33333
-sf-016,preparation,hybrid-rerank,Меня записали на окрашивание. Какие материалы отправить администратору?,ok,ok,,color-preparation,studio-late color-preparation studio-service-list,0.85548,True,1,1.0,0.33333
+sf-016,preparation,hybrid,Меня записали на окрашивание. Какие материалы отправить администратору?,ok,ok,,color-preparation,studio-late color-preparation color-duration,0.85548,True,1,1.0,0.33333
+sf-016,preparation,hybrid-rerank,Меня записали на окрашивание. Какие материалы отправить администратору?,ok,ok,,color-preparation,studio-late color-preparation color-duration,0.85548,True,1,1.0,0.33333
 sf-017,preparation,dense,"Какого света придерживаться, когда снимаю волосы для колориста перед окрашиванием?",ok,ok,,color-preparation,color-preparation color-duration color-aftercare,0.85363,True,1,1.0,0.33333
-sf-017,preparation,hybrid,"Какого света придерживаться, когда снимаю волосы для колориста перед окрашиванием?",ok,ok,,color-preparation,color-preparation color-aftercare studio-contacts,0.85363,True,1,1.0,0.33333
+sf-017,preparation,hybrid,"Какого света придерживаться, когда снимаю волосы для колориста перед окрашиванием?",ok,ok,,color-preparation,color-preparation color-aftercare color-duration,0.85363,True,1,1.0,0.33333
 sf-017,preparation,hybrid-rerank,"Какого света придерживаться, когда снимаю волосы для колориста перед окрашиванием?",ok,ok,,color-preparation,color-preparation,0.85363,True,1,1.0,1.0
 sf-018,preparation,dense,"Могу я сначала отправить пример цвета, который хочу получить при окрашивании?",ok,ok,,color-preparation,color-preparation studio-late studio-contacts,0.87143,True,1,1.0,0.33333
 sf-018,preparation,hybrid,"Могу я сначала отправить пример цвета, который хочу получить при окрашивании?",ok,ok,,color-preparation,color-preparation studio-late studio-contacts,0.87143,True,1,1.0,0.33333
 sf-018,preparation,hybrid-rerank,"Могу я сначала отправить пример цвета, который хочу получить при окрашивании?",ok,ok,,color-preparation,color-preparation studio-late studio-contacts,0.87143,True,1,1.0,0.33333
 sf-019,preparation,dense,Хочу покрасить волосы впервые в вашем салоне. С чего начать подготовку?,ok,ok,,color-preparation,color-preparation color-duration color-aftercare,0.86316,True,1,1.0,0.33333
-sf-019,preparation,hybrid,Хочу покрасить волосы впервые в вашем салоне. С чего начать подготовку?,ok,ok,,color-preparation,color-preparation studio-visit studio-payment,0.86316,True,1,1.0,0.33333
+sf-019,preparation,hybrid,Хочу покрасить волосы впервые в вашем салоне. С чего начать подготовку?,ok,ok,,color-preparation,color-preparation studio-visit color-duration,0.86316,True,1,1.0,0.33333
 sf-019,preparation,hybrid-rerank,Хочу покрасить волосы впервые в вашем салоне. С чего начать подготовку?,ok,ok,,color-preparation,color-preparation studio-visit,0.86316,True,1,1.0,0.5
 sf-020,preparation,dense,Нужна ли история предыдущих процедур окрашивания для подготовки мастера?,ok,ok,,color-preparation,color-preparation studio-service-list color-aftercare,0.83563,True,1,1.0,0.33333
-sf-020,preparation,hybrid,Нужна ли история предыдущих процедур окрашивания для подготовки мастера?,ok,ok,,color-preparation,studio-consultation color-preparation studio-cancel,0.83563,True,1,1.0,0.33333
+sf-020,preparation,hybrid,Нужна ли история предыдущих процедур окрашивания для подготовки мастера?,ok,ok,,color-preparation,studio-consultation color-aftercare color-preparation,0.83563,True,1,1.0,0.33333
 sf-020,preparation,hybrid-rerank,Нужна ли история предыдущих процедур окрашивания для подготовки мастера?,ok,ok,,color-preparation,color-preparation,0.83563,True,1,1.0,1.0
 sf-021,aftercare,dense,Чем ухаживать дома за окрашенными волосами?,ok,ok,,color-aftercare,color-aftercare color-preparation color-price,0.87043,True,1,1.0,0.33333
 sf-021,aftercare,hybrid,Чем ухаживать дома за окрашенными волосами?,ok,ok,,color-aftercare,haircut-aftercare color-aftercare color-preparation,0.87043,True,1,1.0,0.33333
@@ -87,7 +87,7 @@ sf-029,aftercare,dense,"Как мастера объясняют обычный 
 sf-029,aftercare,hybrid,"Как мастера объясняют обычный уход, когда покрасили волосы?",ok,ok,,color-aftercare,color-preparation color-aftercare studio-consultation,0.85403,True,1,1.0,0.33333
 sf-029,aftercare,hybrid-rerank,"Как мастера объясняют обычный уход, когда покрасили волосы?",ok,ok,,color-aftercare,color-aftercare,0.85403,True,1,1.0,1.0
 sf-030,aftercare,dense,У меня тёмное окрашивание. Где посмотреть базовую памятку по уходу?,ok,ok,,color-aftercare,color-aftercare studio-service-list color-preparation,0.88312,True,1,1.0,0.33333
-sf-030,aftercare,hybrid,У меня тёмное окрашивание. Где посмотреть базовую памятку по уходу?,ok,ok,,color-aftercare,color-aftercare studio-service-list color-preparation,0.88312,True,1,1.0,0.33333
+sf-030,aftercare,hybrid,У меня тёмное окрашивание. Где посмотреть базовую памятку по уходу?,ok,ok,,color-aftercare,color-aftercare color-duration studio-service-list,0.88312,True,1,1.0,0.33333
 sf-030,aftercare,hybrid-rerank,У меня тёмное окрашивание. Где посмотреть базовую памятку по уходу?,ok,ok,,color-aftercare,color-aftercare,0.88312,True,1,1.0,1.0
 sf-031,price,dense,Какой бюджет заложить на однотонное окрашивание?,ok,ok,,color-price,color-price color-duration color-aftercare,0.88932,True,1,1.0,0.33333
 sf-031,price,hybrid,Какой бюджет заложить на однотонное окрашивание?,ok,ok,,color-price,color-price color-duration color-aftercare,0.88932,True,1,1.0,0.33333
@@ -102,16 +102,16 @@ sf-034,price,dense,Есть ли стартовая стоимость для о
 sf-034,price,hybrid,Есть ли стартовая стоимость для окрашивания длинных волос?,ok,ok,,color-price,color-price color-duration color-aftercare,0.88943,True,1,1.0,0.33333
 sf-034,price,hybrid-rerank,Есть ли стартовая стоимость для окрашивания длинных волос?,ok,ok,,color-price,color-price,0.88943,True,1,1.0,1.0
 sf-035,price,dense,Можете сориентировать по расходам на окрашивание в один цвет?,ok,ok,,color-price,color-price color-duration color-preparation,0.86858,True,1,1.0,0.33333
-sf-035,price,hybrid,Можете сориентировать по расходам на окрашивание в один цвет?,ok,ok,,color-price,color-price studio-service-list color-duration,0.86858,True,1,1.0,0.33333
-sf-035,price,hybrid-rerank,Можете сориентировать по расходам на окрашивание в один цвет?,ok,ok,,color-price,color-price studio-service-list color-duration,0.86858,True,1,1.0,0.33333
+sf-035,price,hybrid,Можете сориентировать по расходам на окрашивание в один цвет?,ok,ok,,color-price,color-price color-duration color-preparation,0.86858,True,1,1.0,0.33333
+sf-035,price,hybrid-rerank,Можете сориентировать по расходам на окрашивание в один цвет?,ok,ok,,color-price,color-price color-duration color-preparation,0.86858,True,1,1.0,0.33333
 sf-036,price,dense,Сколько будет стоить обычное окрашивание без укладки?,ok,ok,,color-price,color-price color-duration studio-service-list,0.89861,True,1,1.0,0.33333
-sf-036,price,hybrid,Сколько будет стоить обычное окрашивание без укладки?,ok,ok,,color-price,studio-service-list color-price color-duration,0.89861,True,1,1.0,0.33333
+sf-036,price,hybrid,Сколько будет стоить обычное окрашивание без укладки?,ok,ok,,color-price,color-price color-duration color-preparation,0.89861,True,1,1.0,0.33333
 sf-036,price,hybrid-rerank,Сколько будет стоить обычное окрашивание без укладки?,ok,ok,,color-price,color-price,0.89861,True,1,1.0,1.0
 sf-037,price,dense,Скажите расценку за окрашивание одним оттенком.,ok,ok,,color-price,color-price color-preparation studio-service-list,0.86625,True,1,1.0,0.33333
-sf-037,price,hybrid,Скажите расценку за окрашивание одним оттенком.,ok,ok,,color-price,studio-service-list color-price color-preparation,0.86625,True,1,1.0,0.33333
+sf-037,price,hybrid,Скажите расценку за окрашивание одним оттенком.,ok,ok,,color-price,color-price color-duration color-preparation,0.86625,True,1,1.0,0.33333
 sf-037,price,hybrid-rerank,Скажите расценку за окрашивание одним оттенком.,ok,ok,,color-price,color-price,0.86625,True,1,1.0,1.0
 sf-038,price,dense,С какой отметки у вас начинается прайс на покраску волос?,ok,ok,,color-price,color-preparation color-price color-duration,0.86004,True,1,1.0,0.33333
-sf-038,price,hybrid,С какой отметки у вас начинается прайс на покраску волос?,ok,ok,,color-price,color-price color-preparation color-duration,0.86004,True,1,1.0,0.33333
+sf-038,price,hybrid,С какой отметки у вас начинается прайс на покраску волос?,ok,ok,,color-price,color-preparation color-duration color-price,0.86004,True,1,1.0,0.33333
 sf-038,price,hybrid-rerank,С какой отметки у вас начинается прайс на покраску волос?,ok,ok,,color-price,color-price,0.86004,True,1,1.0,1.0
 sf-039,price,dense,Почему цена окрашивания зависит от длины?,ok,ok,,color-price,color-price color-duration color-preparation,0.87067,True,1,1.0,0.33333
 sf-039,price,hybrid,Почему цена окрашивания зависит от длины?,ok,ok,,color-price,color-price color-duration color-preparation,0.87067,True,1,1.0,0.33333
@@ -132,11 +132,11 @@ sf-044,duration,dense,Меня ждут через час. Успею подст
 sf-044,duration,hybrid,Меня ждут через час. Успею подстричь волосы с мытьём и сушкой?,ok,ok,,haircut-duration,haircut-duration haircut-price haircut-preparation,0.88468,True,1,1.0,0.33333
 sf-044,duration,hybrid-rerank,Меня ждут через час. Успею подстричь волосы с мытьём и сушкой?,ok,ok,,haircut-duration,haircut-duration haircut-price haircut-preparation,0.88468,True,1,1.0,0.33333
 sf-045,duration,dense,"Сколько времени займёт стрижка целиком, вместе с феном?",ok,ok,,haircut-duration,haircut-duration haircut-price haircut-preparation,0.85673,True,1,1.0,0.33333
-sf-045,duration,hybrid,"Сколько времени займёт стрижка целиком, вместе с феном?",ok,ok,,haircut-duration,haircut-duration studio-booking haircut-price,0.85673,True,1,1.0,0.33333
+sf-045,duration,hybrid,"Сколько времени займёт стрижка целиком, вместе с феном?",ok,ok,,haircut-duration,haircut-duration haircut-price studio-booking,0.85673,True,1,1.0,0.33333
 sf-045,duration,hybrid-rerank,"Сколько времени займёт стрижка целиком, вместе с феном?",ok,ok,,haircut-duration,haircut-duration,0.85673,True,1,1.0,1.0
 sf-046,duration,dense,Как долго мастер стрижёт и сушит волосы?,ok,ok,,haircut-duration,haircut-duration haircut-price haircut-preparation,0.86735,True,1,1.0,0.33333
-sf-046,duration,hybrid,Как долго мастер стрижёт и сушит волосы?,ok,ok,,haircut-duration,studio-consultation haircut-aftercare haircut-duration,0.86735,True,1,1.0,0.33333
-sf-046,duration,hybrid-rerank,Как долго мастер стрижёт и сушит волосы?,ok,ok,,haircut-duration,haircut-duration studio-consultation haircut-aftercare,0.86735,True,1,1.0,0.33333
+sf-046,duration,hybrid,Как долго мастер стрижёт и сушит волосы?,ok,ok,,haircut-duration,haircut-aftercare haircut-duration studio-consultation,0.86735,True,1,1.0,0.33333
+sf-046,duration,hybrid-rerank,Как долго мастер стрижёт и сушит волосы?,ok,ok,,haircut-duration,haircut-duration haircut-aftercare studio-consultation,0.86735,True,1,1.0,0.33333
 sf-047,duration,dense,Сколько времени отводится на обычную стрижку?,ok,ok,,haircut-duration,haircut-duration haircut-preparation haircut-aftercare,0.88961,True,1,1.0,0.33333
 sf-047,duration,hybrid,Сколько времени отводится на обычную стрижку?,ok,ok,,haircut-duration,haircut-duration studio-booking studio-late,0.88961,True,1,1.0,0.33333
 sf-047,duration,hybrid-rerank,Сколько времени отводится на обычную стрижку?,ok,ok,,haircut-duration,haircut-duration,0.88961,True,1,1.0,1.0
@@ -147,8 +147,8 @@ sf-049,duration,dense,"Хочу укоротить волосы. Это на ч�
 sf-049,duration,hybrid,"Хочу укоротить волосы. Это на час, полчаса или дольше?",ok,ok,,haircut-duration,haircut-duration studio-cancel studio-visit,0.84241,True,1,1.0,0.33333
 sf-049,duration,hybrid-rerank,"Хочу укоротить волосы. Это на час, полчаса или дольше?",ok,ok,,haircut-duration,haircut-duration studio-cancel studio-visit,0.84241,True,1,1.0,0.33333
 sf-050,duration,dense,Через сколько после начала визита можно забрать человека со стрижки?,ok,ok,,haircut-duration,haircut-duration studio-visit haircut-preparation,0.84354,True,1,1.0,0.33333
-sf-050,duration,hybrid,Через сколько после начала визита можно забрать человека со стрижки?,ok,ok,,haircut-duration,studio-booking haircut-duration haircut-preparation,0.84354,True,1,1.0,0.33333
-sf-050,duration,hybrid-rerank,Через сколько после начала визита можно забрать человека со стрижки?,ok,ok,,haircut-duration,studio-booking haircut-duration haircut-preparation,0.84354,True,1,1.0,0.33333
+sf-050,duration,hybrid,Через сколько после начала визита можно забрать человека со стрижки?,ok,ok,,haircut-duration,studio-booking haircut-preparation haircut-duration,0.84354,True,1,1.0,0.33333
+sf-050,duration,hybrid-rerank,Через сколько после начала визита можно забрать человека со стрижки?,ok,ok,,haircut-duration,studio-booking haircut-preparation haircut-duration,0.84354,True,1,1.0,0.33333
 sf-051,exact-code,dense,Цена SF-HC-02.,ok,ok,,haircut-price,haircut-price studio-contacts studio-gift,0.85444,True,1,1.0,0.33333
 sf-051,exact-code,hybrid,Цена SF-HC-02.,ok,ok,,haircut-price,haircut-price studio-contacts studio-gift,0.85444,True,1,1.0,0.33333
 sf-051,exact-code,hybrid-rerank,Цена SF-HC-02.,ok,ok,,haircut-price,haircut-price,0.85444,True,1,1.0,1.0
@@ -189,7 +189,7 @@ sf-063,multi-topic,dense,На сколько записывают на стри�
 sf-063,multi-topic,hybrid,На сколько записывают на стрижку и нужно ли подготовить волосы?,ok,ok,,haircut-preparation haircut-duration,haircut-preparation haircut-duration studio-gift,0.85948,True,1,1.0,0.66667
 sf-063,multi-topic,hybrid-rerank,На сколько записывают на стрижку и нужно ли подготовить волосы?,ok,ok,,haircut-preparation haircut-duration,haircut-preparation haircut-duration studio-gift,0.85948,True,1,1.0,0.66667
 sf-064,multi-topic,dense,Стрижка с сушкой долго длится? Голову заранее помыть?,ok,ok,,haircut-preparation haircut-duration,haircut-duration haircut-preparation haircut-price,0.88214,True,1,1.0,0.66667
-sf-064,multi-topic,hybrid,Стрижка с сушкой долго длится? Голову заранее помыть?,ok,ok,,haircut-preparation haircut-duration,haircut-preparation haircut-duration haircut-price,0.88214,True,1,1.0,0.66667
+sf-064,multi-topic,hybrid,Стрижка с сушкой долго длится? Голову заранее помыть?,ok,ok,,haircut-preparation haircut-duration,haircut-duration haircut-preparation haircut-price,0.88214,True,1,1.0,0.66667
 sf-064,multi-topic,hybrid-rerank,Стрижка с сушкой долго длится? Голову заранее помыть?,ok,ok,,haircut-preparation haircut-duration,haircut-duration haircut-preparation haircut-price,0.88214,True,1,1.0,0.66667
 sf-065,multi-topic,dense,Подстричься: как приготовиться и когда примерно освобожусь?,ok,ok,,haircut-preparation haircut-duration,haircut-preparation haircut-duration studio-late,0.8511,True,1,1.0,0.66667
 sf-065,multi-topic,hybrid,Подстричься: как приготовиться и когда примерно освобожусь?,ok,ok,,haircut-preparation haircut-duration,haircut-preparation haircut-duration studio-late,0.8511,True,1,1.0,0.66667
@@ -201,22 +201,22 @@ sf-067,multi-topic,dense,"Я на стрижку, какое фото взять
 sf-067,multi-topic,hybrid,"Я на стрижку, какое фото взять и сколько это продлится?",ok,ok,,haircut-preparation haircut-duration,haircut-duration haircut-preparation haircut-aftercare,0.83974,True,1,1.0,0.66667
 sf-067,multi-topic,hybrid-rerank,"Я на стрижку, какое фото взять и сколько это продлится?",ok,ok,,haircut-preparation haircut-duration,haircut-duration haircut-preparation haircut-aftercare,0.83974,True,1,1.0,0.66667
 sf-068,multi-topic,dense,Готовлюсь к стрижке. Нужно вымыть волосы дома и посвятить визиту целый час?,ok,ok,,haircut-preparation haircut-duration,haircut-duration haircut-preparation studio-cancel,0.86322,True,1,1.0,0.66667
-sf-068,multi-topic,hybrid,Готовлюсь к стрижке. Нужно вымыть волосы дома и посвятить визиту целый час?,ok,ok,,haircut-preparation haircut-duration,haircut-preparation haircut-duration haircut-aftercare,0.86322,True,1,1.0,0.66667
-sf-068,multi-topic,hybrid-rerank,Готовлюсь к стрижке. Нужно вымыть волосы дома и посвятить визиту целый час?,ok,ok,,haircut-preparation haircut-duration,haircut-preparation haircut-duration haircut-aftercare,0.86322,True,1,1.0,0.66667
+sf-068,multi-topic,hybrid,Готовлюсь к стрижке. Нужно вымыть волосы дома и посвятить визиту целый час?,ok,ok,,haircut-preparation haircut-duration,haircut-duration haircut-preparation haircut-aftercare,0.86322,True,1,1.0,0.66667
+sf-068,multi-topic,hybrid-rerank,Готовлюсь к стрижке. Нужно вымыть волосы дома и посвятить визиту целый час?,ok,ok,,haircut-preparation haircut-duration,haircut-duration haircut-preparation haircut-aftercare,0.86322,True,1,1.0,0.66667
 sf-069,multi-topic,dense,Что подготовить к женской стрижке и сколько времени держать свободным?,ok,ok,,haircut-preparation haircut-duration,haircut-duration haircut-preparation haircut-aftercare,0.85553,True,1,1.0,0.66667
-sf-069,multi-topic,hybrid,Что подготовить к женской стрижке и сколько времени держать свободным?,ok,ok,,haircut-preparation haircut-duration,studio-late haircut-duration studio-booking,0.85553,False,1,0.5,0.33333
-sf-069,multi-topic,hybrid-rerank,Что подготовить к женской стрижке и сколько времени держать свободным?,ok,ok,,haircut-preparation haircut-duration,haircut-duration haircut-preparation studio-late,0.85553,True,1,1.0,0.66667
+sf-069,multi-topic,hybrid,Что подготовить к женской стрижке и сколько времени держать свободным?,ok,ok,,haircut-preparation haircut-duration,studio-booking haircut-duration studio-late,0.85553,False,1,0.5,0.33333
+sf-069,multi-topic,hybrid-rerank,Что подготовить к женской стрижке и сколько времени держать свободным?,ok,ok,,haircut-preparation haircut-duration,haircut-duration haircut-preparation studio-booking,0.85553,True,1,1.0,0.66667
 sf-070,multi-topic,dense,Скажите сразу про длительность стрижки и мытьё до визита.,ok,ok,,haircut-preparation haircut-duration,studio-cancel studio-visit haircut-duration,0.87818,False,1,0.5,0.33333
-sf-070,multi-topic,hybrid,Скажите сразу про длительность стрижки и мытьё до визита.,ok,ok,,haircut-preparation haircut-duration,haircut-preparation studio-cancel haircut-duration,0.87818,True,1,1.0,0.66667
+sf-070,multi-topic,hybrid,Скажите сразу про длительность стрижки и мытьё до визита.,ok,ok,,haircut-preparation haircut-duration,studio-cancel haircut-preparation haircut-duration,0.87818,True,1,1.0,0.66667
 sf-070,multi-topic,hybrid-rerank,Скажите сразу про длительность стрижки и мытьё до визита.,ok,ok,,haircut-preparation haircut-duration,haircut-preparation haircut-duration studio-cancel,0.87818,True,1,1.0,0.66667
 sf-071,duration,dense,Сколько занимает маникюр с гель-лаком?,ok,ok,,manicure-duration,manicure-duration manicure-price manicure-preparation,0.91925,True,1,1.0,0.33333
-sf-071,duration,hybrid,Сколько занимает маникюр с гель-лаком?,ok,ok,,manicure-duration,manicure-duration manicure-price studio-service-list,0.91925,True,1,1.0,0.33333
-sf-071,duration,hybrid-rerank,Сколько занимает маникюр с гель-лаком?,ok,ok,,manicure-duration,manicure-duration manicure-price studio-service-list,0.91925,True,1,1.0,0.33333
+sf-071,duration,hybrid,Сколько занимает маникюр с гель-лаком?,ok,ok,,manicure-duration,manicure-duration manicure-price manicure-preparation,0.91925,True,1,1.0,0.33333
+sf-071,duration,hybrid-rerank,Сколько занимает маникюр с гель-лаком?,ok,ok,,manicure-duration,manicure-duration manicure-price manicure-preparation,0.91925,True,1,1.0,0.33333
 sf-072,duration,dense,На сколько часов я освобождаю расписание под маникюр?,ok,ok,,manicure-duration,manicure-duration manicure-preparation studio-booking,0.8738,True,1,1.0,0.33333
 sf-072,duration,hybrid,На сколько часов я освобождаю расписание под маникюр?,ok,ok,,manicure-duration,manicure-duration studio-booking manicure-preparation,0.8738,True,1,1.0,0.33333
 sf-072,duration,hybrid-rerank,На сколько часов я освобождаю расписание под маникюр?,ok,ok,,manicure-duration,manicure-duration,0.8738,True,1,1.0,1.0
 sf-073,duration,dense,Сколько времени прибавится к маникюру из-за снятия?,ok,ok,,manicure-duration,manicure-duration manicure-preparation manicure-price,0.90245,True,1,1.0,0.33333
-sf-073,duration,hybrid,Сколько времени прибавится к маникюру из-за снятия?,ok,ok,,manicure-duration,studio-late manicure-duration studio-booking,0.90245,True,1,1.0,0.33333
+sf-073,duration,hybrid,Сколько времени прибавится к маникюру из-за снятия?,ok,ok,,manicure-duration,studio-booking manicure-duration studio-late,0.90245,True,1,1.0,0.33333
 sf-073,duration,hybrid-rerank,Сколько времени прибавится к маникюру из-за снятия?,ok,ok,,manicure-duration,manicure-duration,0.90245,True,1,1.0,1.0
 sf-074,duration,dense,Старое покрытие надо снять у мастера. Как это изменит длительность маникюра?,ok,ok,,manicure-duration,manicure-preparation manicure-duration manicure-aftercare,0.90982,True,1,1.0,0.33333
 sf-074,duration,hybrid,Старое покрытие надо снять у мастера. Как это изменит длительность маникюра?,ok,ok,,manicure-duration,manicure-preparation manicure-duration studio-consultation,0.90982,True,1,1.0,0.33333
@@ -225,8 +225,8 @@ sf-075,duration,dense,"Сориентируйте, как долго идти м
 sf-075,duration,hybrid,"Сориентируйте, как долго идти маникюру с однотонным покрытием.",ok,ok,,manicure-duration,manicure-duration manicure-price manicure-aftercare,0.87801,True,1,1.0,0.33333
 sf-075,duration,hybrid-rerank,"Сориентируйте, как долго идти маникюру с однотонным покрытием.",ok,ok,,manicure-duration,manicure-duration,0.87801,True,1,1.0,1.0
 sf-076,duration,dense,Можно спланировать маникюр в полуторачасовое окно?,ok,ok,,manicure-duration,manicure-duration manicure-preparation manicure-price,0.86063,True,1,1.0,0.33333
-sf-076,duration,hybrid,Можно спланировать маникюр в полуторачасовое окно?,ok,ok,,manicure-duration,manicure-duration studio-service-list manicure-preparation,0.86063,True,1,1.0,0.33333
-sf-076,duration,hybrid-rerank,Можно спланировать маникюр в полуторачасовое окно?,ok,ok,,manicure-duration,manicure-duration studio-service-list manicure-preparation,0.86063,True,1,1.0,0.33333
+sf-076,duration,hybrid,Можно спланировать маникюр в полуторачасовое окно?,ok,ok,,manicure-duration,manicure-duration manicure-preparation manicure-price,0.86063,True,1,1.0,0.33333
+sf-076,duration,hybrid-rerank,Можно спланировать маникюр в полуторачасовое окно?,ok,ok,,manicure-duration,manicure-duration manicure-preparation manicure-price,0.86063,True,1,1.0,0.33333
 sf-077,duration,dense,Сколько по времени занимает гель-лак на руках?,ok,ok,,manicure-duration,manicure-duration studio-gift studio-visit,0.87604,True,1,1.0,0.33333
 sf-077,duration,hybrid,Сколько по времени занимает гель-лак на руках?,ok,ok,,manicure-duration,manicure-duration studio-late studio-gift,0.87604,True,1,1.0,0.33333
 sf-077,duration,hybrid-rerank,Сколько по времени занимает гель-лак на руках?,ok,ok,,manicure-duration,manicure-duration,0.87604,True,1,1.0,1.0
@@ -234,11 +234,11 @@ sf-078,duration,dense,"Когда рассчитывать закончить м
 sf-078,duration,hybrid,"Когда рассчитывать закончить маникюр, если есть старый гель?",ok,ok,,manicure-duration,manicure-duration studio-service-list manicure-preparation,0.89104,True,1,1.0,0.33333
 sf-078,duration,hybrid-rerank,"Когда рассчитывать закончить маникюр, если есть старый гель?",ok,ok,,manicure-duration,manicure-duration studio-service-list manicure-preparation,0.89104,True,1,1.0,0.33333
 sf-079,duration,dense,Маникюр одновременно со снятием — долго ли?,ok,ok,,manicure-duration,manicure-duration manicure-preparation manicure-price,0.89984,True,1,1.0,0.33333
-sf-079,duration,hybrid,Маникюр одновременно со снятием — долго ли?,ok,ok,,manicure-duration,manicure-duration studio-service-list manicure-aftercare,0.89984,True,1,1.0,0.33333
+sf-079,duration,hybrid,Маникюр одновременно со снятием — долго ли?,ok,ok,,manicure-duration,manicure-duration manicure-preparation manicure-price,0.89984,True,1,1.0,0.33333
 sf-079,duration,hybrid-rerank,Маникюр одновременно со снятием — долго ли?,ok,ok,,manicure-duration,manicure-duration,0.89984,True,1,1.0,1.0
 sf-080,duration,dense,По времени гель-лак и снятие вместе сколько?,ok,ok,,manicure-duration,manicure-duration manicure-preparation studio-service-list,0.86689,True,1,1.0,0.33333
-sf-080,duration,hybrid,По времени гель-лак и снятие вместе сколько?,ok,ok,,manicure-duration,manicure-duration manicure-preparation studio-booking,0.86689,True,1,1.0,0.33333
-sf-080,duration,hybrid-rerank,По времени гель-лак и снятие вместе сколько?,ok,ok,,manicure-duration,manicure-duration manicure-preparation studio-booking,0.86689,True,1,1.0,0.33333
+sf-080,duration,hybrid,По времени гель-лак и снятие вместе сколько?,ok,ok,,manicure-duration,manicure-duration manicure-preparation manicure-price,0.86689,True,1,1.0,0.33333
+sf-080,duration,hybrid-rerank,По времени гель-лак и снятие вместе сколько?,ok,ok,,manicure-duration,manicure-duration manicure-preparation manicure-price,0.86689,True,1,1.0,0.33333
 sf-081,multi-topic,dense,Гель-лак надо снять самой перед визитом и как беречь новое покрытие после маникюра?,ok,ok,,manicure-preparation manicure-aftercare,manicure-preparation manicure-duration manicure-aftercare,0.87669,True,1,1.0,0.66667
 sf-081,multi-topic,hybrid,Гель-лак надо снять самой перед визитом и как беречь новое покрытие после маникюра?,ok,ok,,manicure-preparation manicure-aftercare,manicure-preparation manicure-duration studio-booking,0.87669,False,1,0.5,0.33333
 sf-081,multi-topic,hybrid-rerank,Гель-лак надо снять самой перед визитом и как беречь новое покрытие после маникюра?,ok,ok,,manicure-preparation manicure-aftercare,manicure-preparation manicure-aftercare manicure-duration,0.87669,True,1,1.0,0.66667
@@ -258,8 +258,8 @@ sf-086,multi-topic,dense,Снятие старого покрытия включ
 sf-086,multi-topic,hybrid,Снятие старого покрытия включать при записи на маникюр? А по оформленным ногтям есть домашняя памятка?,ok,ok,,manicure-preparation manicure-aftercare,manicure-preparation manicure-duration manicure-aftercare,0.90082,True,1,1.0,0.66667
 sf-086,multi-topic,hybrid-rerank,Снятие старого покрытия включать при записи на маникюр? А по оформленным ногтям есть домашняя памятка?,ok,ok,,manicure-preparation manicure-aftercare,manicure-preparation manicure-duration manicure-aftercare,0.90082,True,1,1.0,0.66667
 sf-087,multi-topic,dense,"Как подготовиться к маникюру, если покрытие не снято, и как сохранить его после визита?",ok,ok,,manicure-preparation manicure-aftercare,manicure-preparation studio-late manicure-aftercare,0.8993,True,1,1.0,0.66667
-sf-087,multi-topic,hybrid,"Как подготовиться к маникюру, если покрытие не снято, и как сохранить его после визита?",ok,ok,,manicure-preparation manicure-aftercare,manicure-preparation studio-late studio-visit,0.8993,False,1,0.5,0.33333
-sf-087,multi-topic,hybrid-rerank,"Как подготовиться к маникюру, если покрытие не снято, и как сохранить его после визита?",ok,ok,,manicure-preparation manicure-aftercare,manicure-preparation studio-late studio-visit,0.8993,False,1,0.5,0.33333
+sf-087,multi-topic,hybrid,"Как подготовиться к маникюру, если покрытие не снято, и как сохранить его после визита?",ok,ok,,manicure-preparation manicure-aftercare,manicure-preparation studio-late studio-reminder,0.8993,False,1,0.5,0.33333
+sf-087,multi-topic,hybrid-rerank,"Как подготовиться к маникюру, если покрытие не снято, и как сохранить его после визита?",ok,ok,,manicure-preparation manicure-aftercare,manicure-preparation studio-late studio-reminder,0.8993,False,1,0.5,0.33333
 sf-088,multi-topic,dense,На маникюр со старым лаком пустят? И нужны ли перчатки после?,ok,ok,,manicure-preparation manicure-aftercare,manicure-aftercare manicure-preparation manicure-duration,0.87062,True,1,1.0,0.66667
 sf-088,multi-topic,hybrid,На маникюр со старым лаком пустят? И нужны ли перчатки после?,ok,ok,,manicure-preparation manicure-aftercare,manicure-aftercare manicure-duration manicure-preparation,0.87062,True,1,1.0,0.66667
 sf-088,multi-topic,hybrid-rerank,На маникюр со старым лаком пустят? И нужны ли перчатки после?,ok,ok,,manicure-preparation manicure-aftercare,manicure-aftercare manicure-duration manicure-preparation,0.87062,True,1,1.0,0.66667
@@ -267,7 +267,7 @@ sf-089,multi-topic,dense,До визита на маникюр и после н�
 sf-089,multi-topic,hybrid,До визита на маникюр и после него что нужно делать с покрытием?,ok,ok,,manicure-preparation manicure-aftercare,manicure-preparation manicure-price manicure-aftercare,0.89393,True,1,1.0,0.66667
 sf-089,multi-topic,hybrid-rerank,До визита на маникюр и после него что нужно делать с покрытием?,ok,ok,,manicure-preparation manicure-aftercare,manicure-preparation manicure-price manicure-aftercare,0.89393,True,1,1.0,0.66667
 sf-090,multi-topic,dense,Что важно до маникюра со снятием и что рекомендует мастер по уходу после?,ok,ok,,manicure-preparation manicure-aftercare,manicure-preparation manicure-aftercare manicure-duration,0.87979,True,1,1.0,0.66667
-sf-090,multi-topic,hybrid,Что важно до маникюра со снятием и что рекомендует мастер по уходу после?,ok,ok,,manicure-preparation manicure-aftercare,studio-booking manicure-aftercare manicure-preparation,0.87979,True,1,1.0,0.66667
+sf-090,multi-topic,hybrid,Что важно до маникюра со снятием и что рекомендует мастер по уходу после?,ok,ok,,manicure-preparation manicure-aftercare,manicure-aftercare studio-booking manicure-preparation,0.87979,True,1,1.0,0.66667
 sf-090,multi-topic,hybrid-rerank,Что важно до маникюра со снятием и что рекомендует мастер по уходу после?,ok,ok,,manicure-preparation manicure-aftercare,manicure-aftercare studio-booking manicure-preparation,0.87979,True,1,1.0,0.66667
 sf-091,price,dense,Сколько стоит стандартный педикюр без покрытия?,ok,ok,,pedicure-price,pedicure-price pedicure-duration pedicure-aftercare,0.90393,True,1,1.0,0.33333
 sf-091,price,hybrid,Сколько стоит стандартный педикюр без покрытия?,ok,ok,,pedicure-price,pedicure-price pedicure-duration pedicure-aftercare,0.90393,True,1,1.0,0.33333
@@ -282,22 +282,22 @@ sf-094,price,dense,Подскажите стоимость процедуры д
 sf-094,price,hybrid,Подскажите стоимость процедуры для ногтей на ногах.,ok,ok,,pedicure-price,color-price lash-price color-aftercare,0.8624,False,0,0.0,0.0
 sf-094,price,hybrid-rerank,Подскажите стоимость процедуры для ногтей на ногах.,ok,ok,,pedicure-price,color-price lash-price manicure-price,0.8624,False,0,0.0,0.0
 sf-095,price,dense,"Сколько нужно денег на педикюр, если покрытие не беру?",ok,ok,,pedicure-price,pedicure-price pedicure-duration pedicure-preparation,0.88113,True,1,1.0,0.33333
-sf-095,price,hybrid,"Сколько нужно денег на педикюр, если покрытие не беру?",ok,ok,,pedicure-price,pedicure-price pedicure-duration pedicure-preparation,0.88113,True,1,1.0,0.33333
-sf-095,price,hybrid-rerank,"Сколько нужно денег на педикюр, если покрытие не беру?",ok,ok,,pedicure-price,pedicure-price pedicure-duration pedicure-preparation,0.88113,True,1,1.0,0.33333
+sf-095,price,hybrid,"Сколько нужно денег на педикюр, если покрытие не беру?",ok,ok,,pedicure-price,pedicure-price pedicure-duration studio-late,0.88113,True,1,1.0,0.33333
+sf-095,price,hybrid-rerank,"Сколько нужно денег на педикюр, если покрытие не беру?",ok,ok,,pedicure-price,pedicure-price pedicure-duration studio-late,0.88113,True,1,1.0,0.33333
 sf-096,price,dense,Уточните базовую цену педикюра и условия доплаты за цвет.,ok,ok,,pedicure-price,pedicure-price studio-service-list studio-payment,0.86513,True,1,1.0,0.33333
 sf-096,price,hybrid,Уточните базовую цену педикюра и условия доплаты за цвет.,ok,ok,,pedicure-price,pedicure-aftercare pedicure-price studio-service-list,0.86513,True,1,1.0,0.33333
 sf-096,price,hybrid-rerank,Уточните базовую цену педикюра и условия доплаты за цвет.,ok,ok,,pedicure-price,pedicure-price studio-payment pedicure-aftercare,0.86513,True,1,1.0,0.33333
 sf-097,price,dense,Во сколько обойдётся обычный педикюр у вас?,ok,ok,,pedicure-price,pedicure-duration pedicure-price pedicure-aftercare,0.88033,True,1,1.0,0.33333
-sf-097,price,hybrid,Во сколько обойдётся обычный педикюр у вас?,ok,ok,,pedicure-price,pedicure-duration studio-service-list pedicure-price,0.88033,True,1,1.0,0.33333
+sf-097,price,hybrid,Во сколько обойдётся обычный педикюр у вас?,ok,ok,,pedicure-price,pedicure-duration pedicure-price pedicure-aftercare,0.88033,True,1,1.0,0.33333
 sf-097,price,hybrid-rerank,Во сколько обойдётся обычный педикюр у вас?,ok,ok,,pedicure-price,pedicure-price,0.88033,True,1,1.0,1.0
 sf-098,price,dense,"Укажите, пожалуйста, расценку на эстетический педикюр.",ok,ok,,pedicure-price,pedicure-duration pedicure-preparation pedicure-price,0.86129,True,1,1.0,0.33333
 sf-098,price,hybrid,"Укажите, пожалуйста, расценку на эстетический педикюр.",ok,ok,,pedicure-price,pedicure-duration pedicure-price pedicure-preparation,0.86129,True,1,1.0,0.33333
 sf-098,price,hybrid-rerank,"Укажите, пожалуйста, расценку на эстетический педикюр.",ok,ok,,pedicure-price,pedicure-price,0.86129,True,1,1.0,1.0
 sf-099,price,dense,На какой бюджет рассчитывать для педикюра без лака?,ok,ok,,pedicure-price,pedicure-price pedicure-preparation pedicure-duration,0.86448,True,1,1.0,0.33333
-sf-099,price,hybrid,На какой бюджет рассчитывать для педикюра без лака?,ok,ok,,pedicure-price,pedicure-aftercare pedicure-price studio-cancel,0.86448,True,1,1.0,0.33333
+sf-099,price,hybrid,На какой бюджет рассчитывать для педикюра без лака?,ok,ok,,pedicure-price,pedicure-aftercare pedicure-price studio-booking,0.86448,True,1,1.0,0.33333
 sf-099,price,hybrid-rerank,На какой бюджет рассчитывать для педикюра без лака?,ok,ok,,pedicure-price,pedicure-price,0.86448,True,1,1.0,1.0
 sf-100,price,dense,Прайс на педикюр можете прислать?,ok,ok,,pedicure-price,pedicure-price pedicure-preparation pedicure-duration,0.87215,True,1,1.0,0.33333
-sf-100,price,hybrid,Прайс на педикюр можете прислать?,ok,ok,,pedicure-price,studio-service-list pedicure-price pedicure-duration,0.87215,True,1,1.0,0.33333
+sf-100,price,hybrid,Прайс на педикюр можете прислать?,ok,ok,,pedicure-price,pedicure-price pedicure-duration pedicure-preparation,0.87215,True,1,1.0,0.33333
 sf-100,price,hybrid-rerank,Прайс на педикюр можете прислать?,ok,ok,,pedicure-price,pedicure-price,0.87215,True,1,1.0,1.0
 sf-101,multi-topic,dense,Какая цена и длительность коррекции бровей?,ok,ok,,brows-duration brows-price,brows-price brows-duration brows-preparation,0.92498,True,1,1.0,0.66667
 sf-101,multi-topic,hybrid,Какая цена и длительность коррекции бровей?,ok,ok,,brows-duration brows-price,brows-price brows-duration brows-preparation,0.92498,True,1,1.0,0.66667
@@ -306,8 +306,8 @@ sf-102,multi-topic,dense,Сколько стоит сделать брови и 
 sf-102,multi-topic,hybrid,Сколько стоит сделать брови и сколько времени потребуется?,ok,ok,,brows-duration brows-price,brows-price studio-booking brows-duration,0.88514,True,1,1.0,0.66667
 sf-102,multi-topic,hybrid-rerank,Сколько стоит сделать брови и сколько времени потребуется?,ok,ok,,brows-duration brows-price,brows-price brows-duration studio-booking,0.88514,True,1,1.0,0.66667
 sf-103,multi-topic,dense,На сколько записывают на оформление бровей и какой бюджет нужен?,ok,ok,,brows-duration brows-price,brows-price brows-duration brows-preparation,0.87162,True,1,1.0,0.66667
-sf-103,multi-topic,hybrid,На сколько записывают на оформление бровей и какой бюджет нужен?,ok,ok,,brows-duration brows-price,brows-price studio-service-list brows-duration,0.87162,True,1,1.0,0.66667
-sf-103,multi-topic,hybrid-rerank,На сколько записывают на оформление бровей и какой бюджет нужен?,ok,ok,,brows-duration brows-price,brows-price studio-service-list brows-duration,0.87162,True,1,1.0,0.66667
+sf-103,multi-topic,hybrid,На сколько записывают на оформление бровей и какой бюджет нужен?,ok,ok,,brows-duration brows-price,brows-price brows-duration brows-preparation,0.87162,True,1,1.0,0.66667
+sf-103,multi-topic,hybrid-rerank,На сколько записывают на оформление бровей и какой бюджет нужен?,ok,ok,,brows-duration brows-price,brows-price brows-duration brows-preparation,0.87162,True,1,1.0,0.66667
 sf-104,multi-topic,dense,Коррекция бровей с тонированием: сколько минут и сколько рублей?,ok,ok,,brows-duration brows-price,brows-price brows-duration brows-preparation,0.92547,True,1,1.0,0.66667
 sf-104,multi-topic,hybrid,Коррекция бровей с тонированием: сколько минут и сколько рублей?,ok,ok,,brows-duration brows-price,brows-price brows-duration brows-preparation,0.92547,True,1,1.0,0.66667
 sf-104,multi-topic,hybrid-rerank,Коррекция бровей с тонированием: сколько минут и сколько рублей?,ok,ok,,brows-duration brows-price,brows-duration brows-price brows-preparation,0.92547,True,1,1.0,0.66667
@@ -324,28 +324,28 @@ sf-108,multi-topic,dense,Расценки на коррекцию бровей �
 sf-108,multi-topic,hybrid,Расценки на коррекцию бровей и разница по времени с тонированием?,ok,ok,,brows-duration brows-price,brows-duration brows-price brows-preparation,0.90309,True,1,1.0,0.66667
 sf-108,multi-topic,hybrid-rerank,Расценки на коррекцию бровей и разница по времени с тонированием?,ok,ok,,brows-duration brows-price,brows-duration brows-price brows-preparation,0.90309,True,1,1.0,0.66667
 sf-109,multi-topic,dense,"Могу выделить час на брови. Хватит ли, и сколько стоит коррекция?",ok,ok,,brows-duration brows-price,brows-duration brows-price brows-preparation,0.87035,True,1,1.0,0.66667
-sf-109,multi-topic,hybrid,"Могу выделить час на брови. Хватит ли, и сколько стоит коррекция?",ok,ok,,brows-duration brows-price,brows-price brows-duration brows-preparation,0.87035,True,1,1.0,0.66667
+sf-109,multi-topic,hybrid,"Могу выделить час на брови. Хватит ли, и сколько стоит коррекция?",ok,ok,,brows-duration brows-price,brows-duration brows-price brows-preparation,0.87035,True,1,1.0,0.66667
 sf-109,multi-topic,hybrid-rerank,"Могу выделить час на брови. Хватит ли, и сколько стоит коррекция?",ok,ok,,brows-duration brows-price,brows-price brows-duration brows-preparation,0.87035,True,1,1.0,0.66667
 sf-110,multi-topic,dense,Коррекция бровей без цвета — по времени и по цене как?,ok,ok,,brows-duration brows-price,brows-price brows-duration brows-preparation,0.90538,True,1,1.0,0.66667
-sf-110,multi-topic,hybrid,Коррекция бровей без цвета — по времени и по цене как?,ok,ok,,brows-duration brows-price,brows-price studio-service-list brows-duration,0.90538,True,1,1.0,0.66667
-sf-110,multi-topic,hybrid-rerank,Коррекция бровей без цвета — по времени и по цене как?,ok,ok,,brows-duration brows-price,brows-price brows-duration studio-service-list,0.90538,True,1,1.0,0.66667
+sf-110,multi-topic,hybrid,Коррекция бровей без цвета — по времени и по цене как?,ok,ok,,brows-duration brows-price,brows-price brows-duration brows-preparation,0.90538,True,1,1.0,0.66667
+sf-110,multi-topic,hybrid-rerank,Коррекция бровей без цвета — по времени и по цене как?,ok,ok,,brows-duration brows-price,brows-price brows-duration brows-preparation,0.90538,True,1,1.0,0.66667
 sf-111,preparation,dense,На ламинирование ресниц нужно приходить без туши?,ok,ok,,lash-preparation,lash-preparation lash-aftercare lash-duration,0.89277,True,1,1.0,0.33333
-sf-111,preparation,hybrid,На ламинирование ресниц нужно приходить без туши?,ok,ok,,lash-preparation,lash-preparation studio-service-list lash-aftercare,0.89277,True,1,1.0,0.33333
+sf-111,preparation,hybrid,На ламинирование ресниц нужно приходить без туши?,ok,ok,,lash-preparation,lash-preparation lash-duration lash-aftercare,0.89277,True,1,1.0,0.33333
 sf-111,preparation,hybrid-rerank,На ламинирование ресниц нужно приходить без туши?,ok,ok,,lash-preparation,lash-preparation,0.89277,True,1,1.0,1.0
 sf-112,preparation,dense,Как подготовить глаза перед ламинированием ресниц?,ok,ok,,lash-preparation,lash-preparation lash-aftercare lash-duration,0.89896,True,1,1.0,0.33333
-sf-112,preparation,hybrid,Как подготовить глаза перед ламинированием ресниц?,ok,ok,,lash-preparation,lash-preparation lash-aftercare lash-duration,0.89896,True,1,1.0,0.33333
+sf-112,preparation,hybrid,Как подготовить глаза перед ламинированием ресниц?,ok,ok,,lash-preparation,lash-preparation lash-duration lash-aftercare,0.89896,True,1,1.0,0.33333
 sf-112,preparation,hybrid-rerank,Как подготовить глаза перед ламинированием ресниц?,ok,ok,,lash-preparation,lash-preparation,0.89896,True,1,1.0,1.0
 sf-113,preparation,dense,Меня записали на ресницы. Нужно снять макияж дома?,ok,ok,,lash-preparation,lash-preparation lash-aftercare lash-price,0.87267,True,1,1.0,0.33333
 sf-113,preparation,hybrid,Меня записали на ресницы. Нужно снять макияж дома?,ok,ok,,lash-preparation,lash-preparation lash-aftercare lash-price,0.87267,True,1,1.0,0.33333
 sf-113,preparation,hybrid-rerank,Меня записали на ресницы. Нужно снять макияж дома?,ok,ok,,lash-preparation,lash-preparation,0.87267,True,1,1.0,1.0
 sf-114,preparation,dense,Разрешено прийти с тушью на ламинирование ресниц?,ok,ok,,lash-preparation,lash-preparation lash-aftercare lash-duration,0.86505,True,1,1.0,0.33333
-sf-114,preparation,hybrid,Разрешено прийти с тушью на ламинирование ресниц?,ok,ok,,lash-preparation,lash-preparation studio-service-list lash-aftercare,0.86505,True,1,1.0,0.33333
+sf-114,preparation,hybrid,Разрешено прийти с тушью на ламинирование ресниц?,ok,ok,,lash-preparation,lash-preparation lash-duration lash-aftercare,0.86505,True,1,1.0,0.33333
 sf-114,preparation,hybrid-rerank,Разрешено прийти с тушью на ламинирование ресниц?,ok,ok,,lash-preparation,lash-preparation,0.86505,True,1,1.0,1.0
 sf-115,preparation,dense,К ламинированию ресниц надо что-то сделать заранее?,ok,ok,,lash-preparation,lash-preparation lash-duration lash-aftercare,0.90484,True,1,1.0,0.33333
-sf-115,preparation,hybrid,К ламинированию ресниц надо что-то сделать заранее?,ok,ok,,lash-preparation,lash-preparation studio-late lash-duration,0.90484,True,1,1.0,0.33333
-sf-115,preparation,hybrid-rerank,К ламинированию ресниц надо что-то сделать заранее?,ok,ok,,lash-preparation,lash-preparation studio-late lash-duration,0.90484,True,1,1.0,0.33333
+sf-115,preparation,hybrid,К ламинированию ресниц надо что-то сделать заранее?,ok,ok,,lash-preparation,lash-preparation lash-duration studio-late,0.90484,True,1,1.0,0.33333
+sf-115,preparation,hybrid-rerank,К ламинированию ресниц надо что-то сделать заранее?,ok,ok,,lash-preparation,lash-preparation lash-duration studio-late,0.90484,True,1,1.0,0.33333
 sf-116,preparation,dense,Какие рекомендации до процедуры ламинирования ресниц?,ok,ok,,lash-preparation,lash-aftercare lash-preparation lash-duration,0.90319,True,1,1.0,0.33333
-sf-116,preparation,hybrid,Какие рекомендации до процедуры ламинирования ресниц?,ok,ok,,lash-preparation,lash-aftercare lash-preparation lash-duration,0.90319,True,1,1.0,0.33333
+sf-116,preparation,hybrid,Какие рекомендации до процедуры ламинирования ресниц?,ok,ok,,lash-preparation,lash-aftercare lash-duration lash-preparation,0.90319,True,1,1.0,0.33333
 sf-116,preparation,hybrid-rerank,Какие рекомендации до процедуры ламинирования ресниц?,ok,ok,,lash-preparation,lash-preparation,0.90319,True,1,1.0,1.0
 sf-117,preparation,dense,Можно ли попросить мастера убрать макияж перед ламинированием ресниц?,ok,ok,,lash-preparation,lash-preparation lash-duration lash-aftercare,0.90127,True,1,1.0,0.33333
 sf-117,preparation,hybrid,Можно ли попросить мастера убрать макияж перед ламинированием ресниц?,ok,ok,,lash-preparation,lash-preparation lash-duration lash-aftercare,0.90127,True,1,1.0,0.33333
@@ -366,10 +366,10 @@ sf-122,reschedule,dense,Как переписаться на более позд
 sf-122,reschedule,hybrid,Как переписаться на более позднюю дату?,ok,ok,,studio-reschedule,studio-reschedule studio-cancel studio-late,0.83634,True,1,1.0,0.33333
 sf-122,reschedule,hybrid-rerank,Как переписаться на более позднюю дату?,ok,ok,,studio-reschedule,studio-reschedule studio-cancel studio-late,0.83634,True,1,1.0,0.33333
 sf-123,reschedule,dense,"Что сообщить администратору, если нужен перенос?",ok,ok,,studio-reschedule,studio-reschedule studio-late studio-cancel,0.8767,True,1,1.0,0.33333
-sf-123,reschedule,hybrid,"Что сообщить администратору, если нужен перенос?",ok,ok,,studio-reschedule,studio-reschedule studio-late studio-visit,0.8767,True,1,1.0,0.33333
+sf-123,reschedule,hybrid,"Что сообщить администратору, если нужен перенос?",ok,ok,,studio-reschedule,studio-reschedule studio-late studio-reminder,0.8767,True,1,1.0,0.33333
 sf-123,reschedule,hybrid-rerank,"Что сообщить администратору, если нужен перенос?",ok,ok,,studio-reschedule,studio-reschedule,0.8767,True,1,1.0,1.0
 sf-124,reschedule,dense,"Не получается прийти, можно сдвинуть визит?",ok,ok,,studio-reschedule,studio-cancel studio-late studio-visit,0.84657,False,0,0.0,0.0
-sf-124,reschedule,hybrid,"Не получается прийти, можно сдвинуть визит?",ok,ok,,studio-reschedule,studio-visit studio-cancel pedicure-preparation,0.84657,False,0,0.0,0.0
+sf-124,reschedule,hybrid,"Не получается прийти, можно сдвинуть визит?",ok,ok,,studio-reschedule,pedicure-preparation studio-visit studio-cancel,0.84657,False,0,0.0,0.0
 sf-124,reschedule,hybrid-rerank,"Не получается прийти, можно сдвинуть визит?",ok,ok,,studio-reschedule,studio-reschedule,0.84657,True,1,1.0,1.0
 sf-125,reschedule,dense,"Будет ли старая запись действовать, пока согласовываем другую?",ok,ok,,studio-reschedule,studio-reschedule studio-cancel studio-booking,0.8447,True,1,1.0,0.33333
 sf-125,reschedule,hybrid,"Будет ли старая запись действовать, пока согласовываем другую?",ok,ok,,studio-reschedule,studio-reschedule studio-booking studio-cancel,0.8447,True,1,1.0,0.33333
@@ -378,41 +378,41 @@ sf-126,reschedule,dense,Как оформить перенос визита на
 sf-126,reschedule,hybrid,Как оформить перенос визита на другой день?,ok,ok,,studio-reschedule,studio-reschedule studio-booking studio-cancel,0.88697,True,1,1.0,0.33333
 sf-126,reschedule,hybrid-rerank,Как оформить перенос визита на другой день?,ok,ok,,studio-reschedule,studio-reschedule,0.88697,True,1,1.0,1.0
 sf-127,reschedule,dense,Насколько рано можно написать про перенос визита? Какие данные дать?,ok,ok,,studio-reschedule,studio-reschedule studio-visit studio-booking,0.88388,True,1,1.0,0.33333
-sf-127,reschedule,hybrid,Насколько рано можно написать про перенос визита? Какие данные дать?,ok,ok,,studio-reschedule,studio-reschedule studio-visit studio-cancel,0.88388,True,1,1.0,0.33333
-sf-127,reschedule,hybrid-rerank,Насколько рано можно написать про перенос визита? Какие данные дать?,ok,ok,,studio-reschedule,studio-reschedule studio-visit studio-cancel,0.88388,True,1,1.0,0.33333
+sf-127,reschedule,hybrid,Насколько рано можно написать про перенос визита? Какие данные дать?,ok,ok,,studio-reschedule,studio-reschedule studio-booking studio-visit,0.88388,True,1,1.0,0.33333
+sf-127,reschedule,hybrid-rerank,Насколько рано можно написать про перенос визита? Какие данные дать?,ok,ok,,studio-reschedule,studio-reschedule studio-booking studio-visit,0.88388,True,1,1.0,0.33333
 sf-128,reschedule,dense,"Кому сообщить, что надо передвинуть время записи?",ok,ok,,studio-reschedule,studio-reschedule studio-late studio-cancel,0.85592,True,1,1.0,0.33333
-sf-128,reschedule,hybrid,"Кому сообщить, что надо передвинуть время записи?",ok,ok,,studio-reschedule,studio-visit studio-reschedule studio-late,0.85592,True,1,1.0,0.33333
+sf-128,reschedule,hybrid,"Кому сообщить, что надо передвинуть время записи?",ok,ok,,studio-reschedule,studio-reschedule studio-visit studio-late,0.85592,True,1,1.0,0.33333
 sf-128,reschedule,hybrid-rerank,"Кому сообщить, что надо передвинуть время записи?",ok,ok,,studio-reschedule,studio-reschedule,0.85592,True,1,1.0,1.0
 sf-129,reschedule,dense,Какие данные нужны при смене даты визита?,ok,ok,,studio-reschedule,studio-reschedule studio-cancel studio-booking,0.86499,True,1,1.0,0.33333
 sf-129,reschedule,hybrid,Какие данные нужны при смене даты визита?,ok,ok,,studio-reschedule,studio-reschedule studio-gift studio-cancel,0.86499,True,1,1.0,0.33333
 sf-129,reschedule,hybrid-rerank,Какие данные нужны при смене даты визита?,ok,ok,,studio-reschedule,studio-reschedule studio-gift studio-cancel,0.86499,True,1,1.0,0.33333
 sf-130,reschedule,dense,Как происходит переоформление визита на другую дату?,ok,ok,,studio-reschedule,studio-reschedule studio-booking studio-late,0.86575,True,1,1.0,0.33333
-sf-130,reschedule,hybrid,Как происходит переоформление визита на другую дату?,ok,ok,,studio-reschedule,studio-reschedule studio-cancel studio-late,0.86575,True,1,1.0,0.33333
-sf-130,reschedule,hybrid-rerank,Как происходит переоформление визита на другую дату?,ok,ok,,studio-reschedule,studio-reschedule studio-cancel studio-late,0.86575,True,1,1.0,0.33333
+sf-130,reschedule,hybrid,Как происходит переоформление визита на другую дату?,ok,ok,,studio-reschedule,studio-reschedule studio-booking studio-cancel,0.86575,True,1,1.0,0.33333
+sf-130,reschedule,hybrid-rerank,Как происходит переоформление визита на другую дату?,ok,ok,,studio-reschedule,studio-reschedule studio-booking studio-cancel,0.86575,True,1,1.0,0.33333
 sf-131,cancel,dense,Как отменить запись в салон?,ok,ok,,studio-cancel,studio-cancel studio-contacts studio-reminder,0.89583,True,1,1.0,0.33333
-sf-131,cancel,hybrid,Как отменить запись в салон?,ok,ok,,studio-cancel,studio-reminder studio-cancel studio-hours,0.89583,True,1,1.0,0.33333
+sf-131,cancel,hybrid,Как отменить запись в салон?,ok,ok,,studio-cancel,studio-booking studio-cancel studio-reminder,0.89583,True,1,1.0,0.33333
 sf-131,cancel,hybrid-rerank,Как отменить запись в салон?,ok,ok,,studio-cancel,studio-cancel,0.89583,True,1,1.0,1.0
 sf-132,cancel,dense,"За сколько времени лучше сообщить, что отменяю процедуру?",ok,ok,,studio-cancel,studio-cancel lash-duration studio-late,0.87936,True,1,1.0,0.33333
 sf-132,cancel,hybrid,"За сколько времени лучше сообщить, что отменяю процедуру?",ok,ok,,studio-cancel,studio-cancel studio-late pedicure-preparation,0.87936,True,1,1.0,0.33333
 sf-132,cancel,hybrid-rerank,"За сколько времени лучше сообщить, что отменяю процедуру?",ok,ok,,studio-cancel,studio-cancel lash-duration color-duration,0.87936,True,1,1.0,0.33333
 sf-133,cancel,dense,"Если больше не приду, что написать в чат салона?",ok,ok,,studio-cancel,studio-contacts studio-reminder studio-cancel,0.87344,True,1,1.0,0.33333
-sf-133,cancel,hybrid,"Если больше не приду, что написать в чат салона?",ok,ok,,studio-cancel,studio-contacts studio-reminder studio-visit,0.87344,False,0,0.0,0.0
+sf-133,cancel,hybrid,"Если больше не приду, что написать в чат салона?",ok,ok,,studio-cancel,studio-contacts studio-reminder studio-late,0.87344,False,0,0.0,0.0
 sf-133,cancel,hybrid-rerank,"Если больше не приду, что написать в чат салона?",ok,ok,,studio-cancel,studio-cancel,0.87344,True,1,1.0,1.0
 sf-134,cancel,dense,"Куда обращаться, чтобы снять запись?",ok,ok,,studio-cancel,studio-booking studio-cancel studio-reschedule,0.84903,True,1,1.0,0.33333
-sf-134,cancel,hybrid,"Куда обращаться, чтобы снять запись?",ok,ok,,studio-cancel,studio-booking lash-preparation studio-reschedule,0.84903,False,0,0.0,0.0
+sf-134,cancel,hybrid,"Куда обращаться, чтобы снять запись?",ok,ok,,studio-cancel,studio-booking brows-preparation studio-reschedule,0.84903,False,0,0.0,0.0
 sf-134,cancel,hybrid-rerank,"Куда обращаться, чтобы снять запись?",ok,ok,,studio-cancel,studio-cancel,0.84903,True,1,1.0,1.0
 sf-135,cancel,dense,Что нужно указать для отмены визита?,ok,ok,,studio-cancel,studio-cancel studio-booking studio-late,0.88129,True,1,1.0,0.33333
 sf-135,cancel,hybrid,Что нужно указать для отмены визита?,ok,ok,,studio-cancel,studio-cancel studio-booking manicure-preparation,0.88129,True,1,1.0,0.33333
 sf-135,cancel,hybrid-rerank,Что нужно указать для отмены визита?,ok,ok,,studio-cancel,studio-cancel,0.88129,True,1,1.0,1.0
 sf-136,cancel,dense,Можно отказаться от визита заранее? Как оформить?,ok,ok,,studio-cancel,studio-late studio-booking pedicure-preparation,0.85908,False,0,0.0,0.0
-sf-136,cancel,hybrid,Можно отказаться от визита заранее? Как оформить?,ok,ok,,studio-cancel,studio-late pedicure-preparation studio-booking,0.85908,False,0,0.0,0.0
-sf-136,cancel,hybrid-rerank,Можно отказаться от визита заранее? Как оформить?,ok,ok,,studio-cancel,studio-cancel studio-late pedicure-preparation,0.85908,True,1,1.0,0.33333
+sf-136,cancel,hybrid,Можно отказаться от визита заранее? Как оформить?,ok,ok,,studio-cancel,studio-late studio-booking pedicure-preparation,0.85908,False,0,0.0,0.0
+sf-136,cancel,hybrid-rerank,Можно отказаться от визита заранее? Как оформить?,ok,ok,,studio-cancel,studio-cancel studio-late studio-booking,0.85908,True,1,1.0,0.33333
 sf-137,cancel,dense,К какому сроку желательно предупредить об отмене?,ok,ok,,studio-cancel,studio-cancel studio-late manicure-preparation,0.85249,True,1,1.0,0.33333
 sf-137,cancel,hybrid,К какому сроку желательно предупредить об отмене?,ok,ok,,studio-cancel,studio-cancel studio-late manicure-preparation,0.85249,True,1,1.0,0.33333
 sf-137,cancel,hybrid-rerank,К какому сроку желательно предупредить об отмене?,ok,ok,,studio-cancel,studio-cancel,0.85249,True,1,1.0,1.0
 sf-138,cancel,dense,"Нужен ли звонок, чтобы аннулировать запись, или хватит чата?",ok,ok,,studio-cancel,studio-cancel studio-contacts studio-reminder,0.83991,True,1,1.0,0.33333
-sf-138,cancel,hybrid,"Нужен ли звонок, чтобы аннулировать запись, или хватит чата?",ok,ok,,studio-cancel,studio-cancel brows-preparation studio-reschedule,0.83991,True,1,1.0,0.33333
-sf-138,cancel,hybrid-rerank,"Нужен ли звонок, чтобы аннулировать запись, или хватит чата?",ok,ok,,studio-cancel,studio-cancel brows-preparation studio-reschedule,0.83991,True,1,1.0,0.33333
+sf-138,cancel,hybrid,"Нужен ли звонок, чтобы аннулировать запись, или хватит чата?",ok,ok,,studio-cancel,studio-booking studio-cancel brows-preparation,0.83991,True,1,1.0,0.33333
+sf-138,cancel,hybrid-rerank,"Нужен ли звонок, чтобы аннулировать запись, или хватит чата?",ok,ok,,studio-cancel,studio-cancel studio-booking brows-preparation,0.83991,True,1,1.0,0.33333
 sf-139,cancel,dense,Где находится правило про отмену и 24 часа?,ok,ok,,studio-cancel,studio-cancel studio-late studio-hours,0.85797,True,1,1.0,0.33333
 sf-139,cancel,hybrid,Где находится правило про отмену и 24 часа?,ok,ok,,studio-cancel,studio-cancel studio-late studio-parking,0.85797,True,1,1.0,0.33333
 sf-139,cancel,hybrid-rerank,Где находится правило про отмену и 24 часа?,ok,ok,,studio-cancel,studio-cancel studio-late studio-parking,0.85797,True,1,1.0,0.33333
@@ -471,8 +471,8 @@ sf-157,hours,dense,Можете назвать часы работы SalonFlow?,
 sf-157,hours,hybrid,Можете назвать часы работы SalonFlow?,ok,ok,,studio-hours,studio-hours studio-location studio-reminder,0.8658,True,1,1.0,0.33333
 sf-157,hours,hybrid-rerank,Можете назвать часы работы SalonFlow?,ok,ok,,studio-hours,studio-hours,0.8658,True,1,1.0,1.0
 sf-158,hours,dense,Со скольки начинается рабочий день у салона?,ok,ok,,studio-hours,studio-hours studio-contacts studio-reminder,0.88191,True,1,1.0,0.33333
-sf-158,hours,hybrid,Со скольки начинается рабочий день у салона?,ok,ok,,studio-hours,studio-hours studio-contacts studio-booking,0.88191,True,1,1.0,0.33333
-sf-158,hours,hybrid-rerank,Со скольки начинается рабочий день у салона?,ok,ok,,studio-hours,studio-hours studio-contacts studio-booking,0.88191,True,1,1.0,0.33333
+sf-158,hours,hybrid,Со скольки начинается рабочий день у салона?,ok,ok,,studio-hours,studio-hours studio-booking studio-contacts,0.88191,True,1,1.0,0.33333
+sf-158,hours,hybrid-rerank,Со скольки начинается рабочий день у салона?,ok,ok,,studio-hours,studio-hours studio-booking studio-contacts,0.88191,True,1,1.0,0.33333
 sf-159,hours,dense,По обычным будням и выходным время одинаковое?,ok,no_match,weak_retrieval_evidence,studio-hours,,0.80463,False,0,0.0,0
 sf-159,hours,hybrid,По обычным будням и выходным время одинаковое?,ok,no_match,weak_retrieval_evidence,studio-hours,,0.80463,False,0,0.0,0
 sf-159,hours,hybrid-rerank,По обычным будням и выходным время одинаковое?,ok,no_match,weak_retrieval_evidence,studio-hours,,0.80463,False,0,0.0,0
@@ -516,23 +516,23 @@ sf-172,multi-service,dense,Сравните длительность маник�
 sf-172,multi-service,hybrid,Сравните длительность маникюра и педикюра.,ok,ok,,manicure-duration pedicure-duration,pedicure-duration manicure-duration pedicure-aftercare,0.87213,True,1,1.0,0.66667
 sf-172,multi-service,hybrid-rerank,Сравните длительность маникюра и педикюра.,ok,ok,,manicure-duration pedicure-duration,pedicure-duration manicure-duration pedicure-aftercare,0.87213,True,1,1.0,0.66667
 sf-173,multi-service,dense,Сколько минут нужно для маникюра и сколько для педикюра?,ok,ok,,manicure-duration pedicure-duration,pedicure-duration manicure-duration manicure-preparation,0.90007,True,1,1.0,0.66667
-sf-173,multi-service,hybrid,Сколько минут нужно для маникюра и сколько для педикюра?,ok,ok,,manicure-duration pedicure-duration,pedicure-aftercare pedicure-duration manicure-duration,0.90007,True,1,1.0,0.66667
+sf-173,multi-service,hybrid,Сколько минут нужно для маникюра и сколько для педикюра?,ok,ok,,manicure-duration pedicure-duration,pedicure-duration manicure-duration pedicure-aftercare,0.90007,True,1,1.0,0.66667
 sf-173,multi-service,hybrid-rerank,Сколько минут нужно для маникюра и сколько для педикюра?,ok,ok,,manicure-duration pedicure-duration,pedicure-duration manicure-duration pedicure-aftercare,0.90007,True,1,1.0,0.66667
 sf-174,multi-service,dense,Какая разница по времени между маникюром и педикюром?,ok,ok,,manicure-duration pedicure-duration,pedicure-duration manicure-duration pedicure-aftercare,0.87911,True,1,1.0,0.66667
-sf-174,multi-service,hybrid,Какая разница по времени между маникюром и педикюром?,ok,ok,,manicure-duration pedicure-duration,pedicure-duration studio-late manicure-duration,0.87911,True,1,1.0,0.66667
-sf-174,multi-service,hybrid-rerank,Какая разница по времени между маникюром и педикюром?,ok,ok,,manicure-duration pedicure-duration,pedicure-duration manicure-duration studio-late,0.87911,True,1,1.0,0.66667
+sf-174,multi-service,hybrid,Какая разница по времени между маникюром и педикюром?,ok,ok,,manicure-duration pedicure-duration,pedicure-duration studio-booking manicure-duration,0.87911,True,1,1.0,0.66667
+sf-174,multi-service,hybrid-rerank,Какая разница по времени между маникюром и педикюром?,ok,ok,,manicure-duration pedicure-duration,pedicure-duration manicure-duration studio-booking,0.87911,True,1,1.0,0.66667
 sf-175,multi-service,dense,Я сравниваю маникюр и педикюр. Сколько каждый длится?,ok,ok,,manicure-duration pedicure-duration,manicure-duration pedicure-duration pedicure-aftercare,0.88988,True,1,1.0,0.66667
-sf-175,multi-service,hybrid,Я сравниваю маникюр и педикюр. Сколько каждый длится?,ok,ok,,manicure-duration pedicure-duration,studio-service-list pedicure-duration manicure-duration,0.88988,True,1,1.0,0.66667
-sf-175,multi-service,hybrid-rerank,Я сравниваю маникюр и педикюр. Сколько каждый длится?,ok,ok,,manicure-duration pedicure-duration,pedicure-duration manicure-duration studio-service-list,0.88988,True,1,1.0,0.66667
+sf-175,multi-service,hybrid,Я сравниваю маникюр и педикюр. Сколько каждый длится?,ok,ok,,manicure-duration pedicure-duration,manicure-duration studio-service-list pedicure-duration,0.88988,True,1,1.0,0.66667
+sf-175,multi-service,hybrid-rerank,Я сравниваю маникюр и педикюр. Сколько каждый длится?,ok,ok,,manicure-duration pedicure-duration,manicure-duration pedicure-duration studio-service-list,0.88988,True,1,1.0,0.66667
 sf-176,multi-service,dense,"Хочу два визита: маникюр, педикюр. Сколько времени закладывать на каждый?",ok,ok,,manicure-duration pedicure-duration,pedicure-duration manicure-duration manicure-preparation,0.88544,True,1,1.0,0.66667
-sf-176,multi-service,hybrid,"Хочу два визита: маникюр, педикюр. Сколько времени закладывать на каждый?",ok,ok,,manicure-duration pedicure-duration,pedicure-duration studio-late manicure-duration,0.88544,True,1,1.0,0.66667
+sf-176,multi-service,hybrid,"Хочу два визита: маникюр, педикюр. Сколько времени закладывать на каждый?",ok,ok,,manicure-duration pedicure-duration,pedicure-duration manicure-duration studio-booking,0.88544,True,1,1.0,0.66667
 sf-176,multi-service,hybrid-rerank,"Хочу два визита: маникюр, педикюр. Сколько времени закладывать на каждый?",ok,ok,,manicure-duration pedicure-duration,pedicure-duration manicure-duration,0.88544,True,1,1.0,1.0
 sf-177,multi-service,dense,"Скажите продолжительность двух услуг, маникюра и педикюра.",ok,ok,,manicure-duration pedicure-duration,studio-service-list pedicure-duration manicure-duration,0.88161,True,1,1.0,0.66667
 sf-177,multi-service,hybrid,"Скажите продолжительность двух услуг, маникюра и педикюра.",ok,ok,,manicure-duration pedicure-duration,studio-service-list pedicure-aftercare pedicure-duration,0.88161,False,1,0.5,0.33333
 sf-177,multi-service,hybrid-rerank,"Скажите продолжительность двух услуг, маникюра и педикюра.",ok,ok,,manicure-duration pedicure-duration,pedicure-duration manicure-duration studio-service-list,0.88161,True,1,1.0,0.66667
 sf-178,multi-service,dense,На какой промежуток записывают на маникюр и сколько занимает педикюр?,ok,ok,,manicure-duration pedicure-duration,pedicure-duration manicure-duration pedicure-aftercare,0.89027,True,1,1.0,0.66667
-sf-178,multi-service,hybrid,На какой промежуток записывают на маникюр и сколько занимает педикюр?,ok,ok,,manicure-duration pedicure-duration,pedicure-duration manicure-duration pedicure-aftercare,0.89027,True,1,1.0,0.66667
-sf-178,multi-service,hybrid-rerank,На какой промежуток записывают на маникюр и сколько занимает педикюр?,ok,ok,,manicure-duration pedicure-duration,pedicure-duration manicure-duration pedicure-aftercare,0.89027,True,1,1.0,0.66667
+sf-178,multi-service,hybrid,На какой промежуток записывают на маникюр и сколько занимает педикюр?,ok,ok,,manicure-duration pedicure-duration,pedicure-duration manicure-duration studio-service-list,0.89027,True,1,1.0,0.66667
+sf-178,multi-service,hybrid-rerank,На какой промежуток записывают на маникюр и сколько занимает педикюр?,ok,ok,,manicure-duration pedicure-duration,pedicure-duration manicure-duration studio-service-list,0.89027,True,1,1.0,0.66667
 sf-179,multi-service,dense,Интересует длительность процедур на ногтях рук и ног: маникюр и педикюр.,ok,ok,,manicure-duration pedicure-duration,manicure-duration pedicure-duration studio-service-list,0.87548,True,1,1.0,0.66667
 sf-179,multi-service,hybrid,Интересует длительность процедур на ногтях рук и ног: маникюр и педикюр.,ok,ok,,manicure-duration pedicure-duration,manicure-duration studio-service-list pedicure-duration,0.87548,True,1,1.0,0.66667
 sf-179,multi-service,hybrid-rerank,Интересует длительность процедур на ногтях рук и ног: маникюр и педикюр.,ok,ok,,manicure-duration pedicure-duration,manicure-duration pedicure-duration studio-service-list,0.87548,True,1,1.0,0.66667
@@ -786,8 +786,8 @@ sf-262,multi-topic,dense,Расскажите как записаться и в 
 sf-262,multi-topic,hybrid,Расскажите как записаться и в каком канале приходит напоминание.,ok,ok,,studio-booking studio-reminder,studio-reminder studio-cancel studio-visit,0.86152,False,1,0.5,0.33333
 sf-262,multi-topic,hybrid-rerank,Расскажите как записаться и в каком канале приходит напоминание.,ok,ok,,studio-booking studio-reminder,studio-reminder studio-booking studio-cancel,0.86152,True,1,1.0,0.66667
 sf-263,multi-topic,dense,Как происходит оформление записи и как узнать о визите заранее?,ok,ok,,studio-booking studio-reminder,studio-booking studio-reschedule studio-visit,0.88259,False,1,0.5,0.33333
-sf-263,multi-topic,hybrid,Как происходит оформление записи и как узнать о визите заранее?,ok,ok,,studio-booking studio-reminder,pedicure-preparation studio-late studio-booking,0.88259,False,1,0.5,0.33333
-sf-263,multi-topic,hybrid-rerank,Как происходит оформление записи и как узнать о визите заранее?,ok,ok,,studio-booking studio-reminder,pedicure-preparation studio-late studio-booking,0.88259,False,1,0.5,0.33333
+sf-263,multi-topic,hybrid,Как происходит оформление записи и как узнать о визите заранее?,ok,ok,,studio-booking studio-reminder,studio-booking studio-reschedule haircut-preparation,0.88259,False,1,0.5,0.33333
+sf-263,multi-topic,hybrid-rerank,Как происходит оформление записи и как узнать о визите заранее?,ok,ok,,studio-booking studio-reminder,studio-booking studio-reschedule haircut-preparation,0.88259,False,1,0.5,0.33333
 sf-264,multi-topic,dense,Какие данные нужны для записи и когда ждать уведомление?,ok,ok,,studio-booking studio-reminder,studio-reschedule studio-visit studio-late,0.8493,False,0,0.0,0.0
 sf-264,multi-topic,hybrid,Какие данные нужны для записи и когда ждать уведомление?,ok,ok,,studio-booking studio-reminder,studio-reschedule manicure-preparation studio-visit,0.8493,False,0,0.0,0.0
 sf-264,multi-topic,hybrid-rerank,Какие данные нужны для записи и когда ждать уведомление?,ok,ok,,studio-booking studio-reminder,studio-booking studio-reminder studio-reschedule,0.8493,True,1,1.0,0.66667
@@ -795,22 +795,22 @@ sf-265,multi-topic,dense,Как подтвердить время записи �
 sf-265,multi-topic,hybrid,Как подтвердить время записи и за сколько приходит напоминание?,ok,ok,,studio-booking studio-reminder,studio-visit studio-reminder studio-reschedule,0.84837,False,1,0.5,0.33333
 sf-265,multi-topic,hybrid-rerank,Как подтвердить время записи и за сколько приходит напоминание?,ok,ok,,studio-booking studio-reminder,studio-reminder studio-visit studio-reschedule,0.84837,False,1,0.5,0.33333
 sf-266,multi-topic,dense,Как записаться на услугу и где потом увидеть напоминание?,ok,ok,,studio-booking studio-reminder,studio-reminder studio-booking studio-visit,0.8645,True,1,1.0,0.66667
-sf-266,multi-topic,hybrid,Как записаться на услугу и где потом увидеть напоминание?,ok,ok,,studio-booking studio-reminder,studio-reminder studio-booking studio-visit,0.8645,True,1,1.0,0.66667
-sf-266,multi-topic,hybrid-rerank,Как записаться на услугу и где потом увидеть напоминание?,ok,ok,,studio-booking studio-reminder,studio-reminder studio-booking studio-visit,0.8645,True,1,1.0,0.66667
+sf-266,multi-topic,hybrid,Как записаться на услугу и где потом увидеть напоминание?,ok,ok,,studio-booking studio-reminder,studio-reminder studio-booking haircut-preparation,0.8645,True,1,1.0,0.66667
+sf-266,multi-topic,hybrid-rerank,Как записаться на услугу и где потом увидеть напоминание?,ok,ok,,studio-booking studio-reminder,studio-reminder studio-booking haircut-preparation,0.8645,True,1,1.0,0.66667
 sf-267,multi-topic,dense,"Что нужно для записи: день, услуга? И придёт ли уведомление?",ok,ok,,studio-booking studio-reminder,studio-booking studio-reschedule studio-visit,0.85205,False,1,0.5,0.33333
 sf-267,multi-topic,hybrid,"Что нужно для записи: день, услуга? И придёт ли уведомление?",ok,ok,,studio-booking studio-reminder,studio-booking studio-reschedule studio-visit,0.85205,False,1,0.5,0.33333
 sf-267,multi-topic,hybrid-rerank,"Что нужно для записи: день, услуга? И придёт ли уведомление?",ok,ok,,studio-booking studio-reminder,studio-booking studio-reminder studio-reschedule,0.85205,True,1,1.0,0.66667
 sf-268,multi-topic,dense,Опишите процедуру записи и сроки отправки напоминаний.,ok,ok,,studio-booking studio-reminder,studio-cancel studio-reschedule studio-late,0.86988,False,0,0.0,0.0
-sf-268,multi-topic,hybrid,Опишите процедуру записи и сроки отправки напоминаний.,ok,ok,,studio-booking studio-reminder,studio-cancel pedicure-preparation studio-visit,0.86988,False,0,0.0,0.0
+sf-268,multi-topic,hybrid,Опишите процедуру записи и сроки отправки напоминаний.,ok,ok,,studio-booking studio-reminder,studio-cancel pedicure-preparation studio-reschedule,0.86988,False,0,0.0,0.0
 sf-268,multi-topic,hybrid-rerank,Опишите процедуру записи и сроки отправки напоминаний.,ok,ok,,studio-booking studio-reminder,studio-reminder studio-cancel pedicure-preparation,0.86988,False,1,0.5,0.33333
 sf-269,multi-topic,dense,Поясните правила оформления записи и напоминания о визите.,ok,ok,,studio-booking studio-reminder,studio-booking studio-reschedule studio-cancel,0.88396,False,1,0.5,0.33333
-sf-269,multi-topic,hybrid,Поясните правила оформления записи и напоминания о визите.,ok,ok,,studio-booking studio-reminder,studio-visit studio-reschedule studio-booking,0.88396,False,1,0.5,0.33333
-sf-269,multi-topic,hybrid-rerank,Поясните правила оформления записи и напоминания о визите.,ok,ok,,studio-booking studio-reminder,studio-reminder studio-visit studio-reschedule,0.88396,False,1,0.5,0.33333
+sf-269,multi-topic,hybrid,Поясните правила оформления записи и напоминания о визите.,ok,ok,,studio-booking studio-reminder,studio-reschedule manicure-preparation studio-booking,0.88396,False,1,0.5,0.33333
+sf-269,multi-topic,hybrid-rerank,Поясните правила оформления записи и напоминания о визите.,ok,ok,,studio-booking studio-reminder,studio-reminder studio-reschedule manicure-preparation,0.88396,False,1,0.5,0.33333
 sf-270,multi-topic,dense,"Сначала как записаться, а потом когда ждать сообщение-напоминание?",ok,ok,,studio-booking studio-reminder,studio-visit studio-reminder studio-booking,0.86922,True,1,1.0,0.66667
 sf-270,multi-topic,hybrid,"Сначала как записаться, а потом когда ждать сообщение-напоминание?",ok,ok,,studio-booking studio-reminder,studio-reminder studio-visit color-preparation,0.86922,False,1,0.5,0.33333
 sf-270,multi-topic,hybrid-rerank,"Сначала как записаться, а потом когда ждать сообщение-напоминание?",ok,ok,,studio-booking studio-reminder,studio-reminder studio-booking,0.86922,True,1,1.0,1.0
 sf-271,late,dense,"Что делать, если опаздываю на визит?",ok,ok,,studio-late,studio-late studio-visit studio-cancel,0.88703,True,1,1.0,0.33333
-sf-271,late,hybrid,"Что делать, если опаздываю на визит?",ok,ok,,studio-late,studio-visit studio-late studio-reminder,0.88703,True,1,1.0,0.33333
+sf-271,late,hybrid,"Что делать, если опаздываю на визит?",ok,ok,,studio-late,studio-late studio-visit studio-reminder,0.88703,True,1,1.0,0.33333
 sf-271,late,hybrid-rerank,"Что делать, если опаздываю на визит?",ok,ok,,studio-late,studio-late,0.88703,True,1,1.0,1.0
 sf-272,late,dense,Скорее всего не успеваю к началу. Нужно ли сообщить время прибытия?,ok,ok,,studio-late,studio-late studio-visit studio-reminder,0.87448,True,1,1.0,0.33333
 sf-272,late,hybrid,Скорее всего не успеваю к началу. Нужно ли сообщить время прибытия?,ok,ok,,studio-late,studio-late studio-visit studio-reminder,0.87448,True,1,1.0,0.33333
@@ -834,10 +834,10 @@ sf-278,late,dense,Я задерживаюсь. Назвать примерное
 sf-278,late,hybrid,Я задерживаюсь. Назвать примерное время прибытия?,ok,no_match,weak_retrieval_evidence,studio-late,,0.81841,False,0,0.0,0
 sf-278,late,hybrid-rerank,Я задерживаюсь. Назвать примерное время прибытия?,ok,no_match,weak_retrieval_evidence,studio-late,,0.81841,False,0,0.0,0
 sf-279,late,dense,"Есть вероятность опоздать в салон, кому об этом сообщить?",ok,ok,,studio-late,studio-cancel studio-reminder studio-contacts,0.86093,False,0,0.0,0.0
-sf-279,late,hybrid,"Есть вероятность опоздать в салон, кому об этом сообщить?",ok,ok,,studio-late,studio-reminder studio-cancel studio-service-list,0.86093,False,0,0.0,0.0
+sf-279,late,hybrid,"Есть вероятность опоздать в салон, кому об этом сообщить?",ok,ok,,studio-late,pedicure-preparation studio-reminder studio-cancel,0.86093,False,0,0.0,0.0
 sf-279,late,hybrid-rerank,"Есть вероятность опоздать в салон, кому об этом сообщить?",ok,ok,,studio-late,studio-late,0.86093,True,1,1.0,1.0
 sf-280,late,dense,Можно ли сохранить время визита при опоздании?,ok,ok,,studio-late,studio-late studio-booking manicure-preparation,0.89345,True,1,1.0,0.33333
-sf-280,late,hybrid,Можно ли сохранить время визита при опоздании?,ok,ok,,studio-late,studio-late studio-visit studio-booking,0.89345,True,1,1.0,0.33333
+sf-280,late,hybrid,Можно ли сохранить время визита при опоздании?,ok,ok,,studio-late,studio-late studio-booking manicure-preparation,0.89345,True,1,1.0,0.33333
 sf-280,late,hybrid-rerank,Можно ли сохранить время визита при опоздании?,ok,ok,,studio-late,studio-late,0.89345,True,1,1.0,1.0
 sf-281,gift,dense,Сколько действует подарочный сертификат?,ok,ok,,studio-gift,studio-gift pedicure-price brows-price,0.91633,True,1,1.0,0.33333
 sf-281,gift,hybrid,Сколько действует подарочный сертификат?,ok,ok,,studio-gift,studio-gift pedicure-price studio-reschedule,0.91633,True,1,1.0,0.33333
@@ -849,7 +849,7 @@ sf-283,gift,dense,Какой минимальный номинал у серти
 sf-283,gift,hybrid,Какой минимальный номинал у сертификата?,ok,ok,,studio-gift,studio-gift studio-contacts lash-price,0.88854,True,1,1.0,0.33333
 sf-283,gift,hybrid-rerank,Какой минимальный номинал у сертификата?,ok,ok,,studio-gift,studio-gift,0.88854,True,1,1.0,1.0
 sf-284,gift,dense,Можно купить подарочный сертификат у администратора?,ok,ok,,studio-gift,studio-gift studio-late manicure-preparation,0.92013,True,1,1.0,0.33333
-sf-284,gift,hybrid,Можно купить подарочный сертификат у администратора?,ok,ok,,studio-gift,studio-gift manicure-preparation studio-visit,0.92013,True,1,1.0,0.33333
+sf-284,gift,hybrid,Можно купить подарочный сертификат у администратора?,ok,ok,,studio-gift,studio-gift manicure-preparation studio-reminder,0.92013,True,1,1.0,0.33333
 sf-284,gift,hybrid-rerank,Можно купить подарочный сертификат у администратора?,ok,ok,,studio-gift,studio-gift,0.92013,True,1,1.0,1.0
 sf-285,gift,dense,Сертификат действует полгода или меньше?,ok,ok,,studio-gift,studio-gift studio-booking studio-service-list,0.88709,True,1,1.0,0.33333
 sf-285,gift,hybrid,Сертификат действует полгода или меньше?,ok,ok,,studio-gift,studio-gift studio-reschedule studio-booking,0.88709,True,1,1.0,0.33333
@@ -861,41 +861,41 @@ sf-287,gift,dense,С какого дня отсчитывается срок с�
 sf-287,gift,hybrid,С какого дня отсчитывается срок сертификата?,ok,ok,,studio-gift,studio-hours studio-gift studio-booking,0.87361,True,1,1.0,0.33333
 sf-287,gift,hybrid-rerank,С какого дня отсчитывается срок сертификата?,ok,ok,,studio-gift,studio-gift,0.87361,True,1,1.0,1.0
 sf-288,gift,dense,Как оформить сертификат для подруги?,ok,ok,,studio-gift,studio-gift brows-preparation pedicure-preparation,0.85756,True,1,1.0,0.33333
-sf-288,gift,hybrid,Как оформить сертификат для подруги?,ok,ok,,studio-gift,studio-gift studio-contacts manicure-preparation,0.85756,True,1,1.0,0.33333
+sf-288,gift,hybrid,Как оформить сертификат для подруги?,ok,ok,,studio-gift,studio-gift manicure-preparation studio-booking,0.85756,True,1,1.0,0.33333
 sf-288,gift,hybrid-rerank,Как оформить сертификат для подруги?,ok,ok,,studio-gift,studio-gift,0.85756,True,1,1.0,1.0
 sf-289,gift,dense,Хотим подарить сертификат. Есть ограничения по сумме?,ok,ok,,studio-gift,studio-gift studio-late pedicure-preparation,0.8746,True,1,1.0,0.33333
 sf-289,gift,hybrid,Хотим подарить сертификат. Есть ограничения по сумме?,ok,ok,,studio-gift,studio-gift studio-service-list studio-late,0.8746,True,1,1.0,0.33333
 sf-289,gift,hybrid-rerank,Хотим подарить сертификат. Есть ограничения по сумме?,ok,ok,,studio-gift,studio-gift,0.8746,True,1,1.0,1.0
 sf-290,gift,dense,Как определить дату окончания подарочного сертификата?,ok,ok,,studio-gift,studio-gift studio-late studio-reschedule,0.87014,True,1,1.0,0.33333
-sf-290,gift,hybrid,Как определить дату окончания подарочного сертификата?,ok,ok,,studio-gift,studio-cancel studio-reschedule studio-gift,0.87014,True,1,1.0,0.33333
+sf-290,gift,hybrid,Как определить дату окончания подарочного сертификата?,ok,ok,,studio-gift,studio-reschedule studio-gift studio-cancel,0.87014,True,1,1.0,0.33333
 sf-290,gift,hybrid-rerank,Как определить дату окончания подарочного сертификата?,ok,ok,,studio-gift,studio-gift,0.87014,True,1,1.0,1.0
 sf-291,parking,dense,Есть ли своя парковка у вашего салона?,ok,ok,,studio-parking,studio-parking studio-contacts studio-payment,0.88965,True,1,1.0,0.33333
 sf-291,parking,hybrid,Есть ли своя парковка у вашего салона?,ok,ok,,studio-parking,studio-parking studio-contacts studio-service-list,0.88965,True,1,1.0,0.33333
 sf-291,parking,hybrid-rerank,Есть ли своя парковка у вашего салона?,ok,ok,,studio-parking,studio-parking,0.88965,True,1,1.0,1.0
 sf-292,parking,dense,"Если я на машине, где её оставить возле салона?",ok,ok,,studio-parking,studio-parking studio-contacts studio-cancel,0.83884,True,1,1.0,0.33333
-sf-292,parking,hybrid,"Если я на машине, где её оставить возле салона?",ok,ok,,studio-parking,studio-parking manicure-preparation studio-contacts,0.83884,True,1,1.0,0.33333
-sf-292,parking,hybrid-rerank,"Если я на машине, где её оставить возле салона?",ok,ok,,studio-parking,studio-parking manicure-preparation studio-contacts,0.83884,True,1,1.0,0.33333
+sf-292,parking,hybrid,"Если я на машине, где её оставить возле салона?",ok,ok,,studio-parking,studio-parking manicure-preparation studio-late,0.83884,True,1,1.0,0.33333
+sf-292,parking,hybrid-rerank,"Если я на машине, где её оставить возле салона?",ok,ok,,studio-parking,studio-parking manicure-preparation studio-late,0.83884,True,1,1.0,0.33333
 sf-293,parking,dense,Место для машины возле входа бесплатно?,ok,ok,,studio-parking,studio-parking studio-payment lash-preparation,0.83034,True,1,1.0,0.33333
-sf-293,parking,hybrid,Место для машины возле входа бесплатно?,ok,ok,,studio-parking,studio-contacts studio-parking manicure-preparation,0.83034,True,1,1.0,0.33333
-sf-293,parking,hybrid-rerank,Место для машины возле входа бесплатно?,ok,ok,,studio-parking,studio-contacts studio-parking manicure-preparation,0.83034,True,1,1.0,0.33333
+sf-293,parking,hybrid,Место для машины возле входа бесплатно?,ok,ok,,studio-parking,studio-parking color-aftercare manicure-preparation,0.83034,True,1,1.0,0.33333
+sf-293,parking,hybrid-rerank,Место для машины возле входа бесплатно?,ok,ok,,studio-parking,studio-parking color-aftercare manicure-preparation,0.83034,True,1,1.0,0.33333
 sf-294,parking,dense,У салона есть собственный паркинг?,ok,ok,,studio-parking,studio-parking studio-payment studio-location,0.90788,True,1,1.0,0.33333
-sf-294,parking,hybrid,У салона есть собственный паркинг?,ok,ok,,studio-parking,studio-parking studio-service-list studio-contacts,0.90788,True,1,1.0,0.33333
+sf-294,parking,hybrid,У салона есть собственный паркинг?,ok,ok,,studio-parking,studio-parking studio-service-list manicure-price,0.90788,True,1,1.0,0.33333
 sf-294,parking,hybrid-rerank,У салона есть собственный паркинг?,ok,ok,,studio-parking,studio-parking,0.90788,True,1,1.0,1.0
 sf-295,parking,dense,"Куда поставить автомобиль, когда приеду на процедуру?",ok,ok,,studio-parking,studio-contacts studio-cancel pedicure-preparation,0.83689,False,0,0.0,0.0
-sf-295,parking,hybrid,"Куда поставить автомобиль, когда приеду на процедуру?",ok,ok,,studio-parking,pedicure-preparation studio-contacts studio-cancel,0.83689,False,0,0.0,0.0
-sf-295,parking,hybrid-rerank,"Куда поставить автомобиль, когда приеду на процедуру?",ok,ok,,studio-parking,pedicure-preparation studio-contacts studio-cancel,0.83689,False,0,0.0,0.0
+sf-295,parking,hybrid,"Куда поставить автомобиль, когда приеду на процедуру?",ok,ok,,studio-parking,pedicure-preparation studio-contacts color-preparation,0.83689,False,0,0.0,0.0
+sf-295,parking,hybrid-rerank,"Куда поставить автомобиль, когда приеду на процедуру?",ok,ok,,studio-parking,pedicure-preparation studio-contacts color-preparation,0.83689,False,0,0.0,0.0
 sf-296,parking,dense,Водителю искать городскую парковку рядом или есть ваша?,ok,ok,,studio-parking,studio-parking studio-contacts studio-cancel,0.85293,True,1,1.0,0.33333
-sf-296,parking,hybrid,Водителю искать городскую парковку рядом или есть ваша?,ok,ok,,studio-parking,studio-parking studio-service-list studio-location,0.85293,True,1,1.0,0.33333
-sf-296,parking,hybrid-rerank,Водителю искать городскую парковку рядом или есть ваша?,ok,ok,,studio-parking,studio-parking studio-service-list studio-location,0.85293,True,1,1.0,0.33333
+sf-296,parking,hybrid,Водителю искать городскую парковку рядом или есть ваша?,ok,ok,,studio-parking,studio-parking studio-location studio-service-list,0.85293,True,1,1.0,0.33333
+sf-296,parking,hybrid-rerank,Водителю искать городскую парковку рядом или есть ваша?,ok,ok,,studio-parking,studio-parking studio-location studio-service-list,0.85293,True,1,1.0,0.33333
 sf-297,parking,dense,Можно ли припарковаться поблизости?,ok,no_match,weak_retrieval_evidence,studio-parking,,0.81925,False,0,0.0,0
 sf-297,parking,hybrid,Можно ли припарковаться поблизости?,ok,no_match,weak_retrieval_evidence,studio-parking,,0.81925,False,0,0.0,0
 sf-297,parking,hybrid-rerank,Можно ли припарковаться поблизости?,ok,no_match,weak_retrieval_evidence,studio-parking,,0.81925,False,0,0.0,0
 sf-298,parking,dense,Парковка для клиентов есть прямо у салона?,ok,ok,,studio-parking,studio-parking studio-payment studio-location,0.89782,True,1,1.0,0.33333
-sf-298,parking,hybrid,Парковка для клиентов есть прямо у салона?,ok,ok,,studio-parking,studio-parking studio-contacts studio-cancel,0.89782,True,1,1.0,0.33333
+sf-298,parking,hybrid,Парковка для клиентов есть прямо у салона?,ok,ok,,studio-parking,studio-parking studio-cancel studio-contacts,0.89782,True,1,1.0,0.33333
 sf-298,parking,hybrid-rerank,Парковка для клиентов есть прямо у салона?,ok,ok,,studio-parking,studio-parking,0.89782,True,1,1.0,1.0
 sf-299,parking,dense,На карте не вижу паркинг. Рядом можно оставить авто?,ok,ok,,studio-parking,studio-parking studio-payment studio-contacts,0.86217,True,1,1.0,0.33333
 sf-299,parking,hybrid,На карте не вижу паркинг. Рядом можно оставить авто?,ok,ok,,studio-parking,studio-parking manicure-preparation studio-location,0.86217,True,1,1.0,0.33333
 sf-299,parking,hybrid-rerank,На карте не вижу паркинг. Рядом можно оставить авто?,ok,ok,,studio-parking,studio-parking,0.86217,True,1,1.0,1.0
 sf-300,parking,dense,За место для машины около вас надо платить?,ok,ok,,studio-parking,studio-payment studio-parking studio-contacts,0.83103,True,1,1.0,0.33333
-sf-300,parking,hybrid,За место для машины около вас надо платить?,ok,ok,,studio-parking,studio-contacts studio-payment studio-parking,0.83103,True,1,1.0,0.33333
-sf-300,parking,hybrid-rerank,За место для машины около вас надо платить?,ok,ok,,studio-parking,studio-contacts studio-payment studio-parking,0.83103,True,1,1.0,0.33333
+sf-300,parking,hybrid,За место для машины около вас надо платить?,ok,ok,,studio-parking,studio-payment color-aftercare studio-contacts,0.83103,False,0,0.0,0.0
+sf-300,parking,hybrid-rerank,За место для машины около вас надо платить?,ok,ok,,studio-parking,studio-payment color-aftercare studio-contacts,0.83103,False,0,0.0,0.0
