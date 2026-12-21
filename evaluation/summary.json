@@ -1,0 +1,139 @@
+{
+  "test_cases": 300,
+  "chunks": 38,
+  "k": 3,
+  "calibration": {
+    "threshold": 0.83,
+    "cases": 30,
+    "macro_status_accuracy": 1.0,
+    "false_accepts": 0
+  },
+  "modes": {
+    "dense": {
+      "passed": 263,
+      "status_accuracy": 0.9533,
+      "hit_at_3": 0.8727,
+      "recall_at_3": 0.8523,
+      "context_precision": 0.35,
+      "by_status": {
+        "ok": {
+          "total": 220,
+          "correct_status": 206,
+          "passed": 183,
+          "predicted": {
+            "ok": 206,
+            "no_match": 14
+          }
+        },
+        "no_match": {
+          "total": 30,
+          "correct_status": 30,
+          "passed": 30,
+          "predicted": {
+            "no_match": 30
+          }
+        },
+        "needs_clarification": {
+          "total": 20,
+          "correct_status": 20,
+          "passed": 20,
+          "predicted": {
+            "needs_clarification": 20
+          }
+        },
+        "needs_handoff": {
+          "total": 30,
+          "correct_status": 30,
+          "passed": 30,
+          "predicted": {
+            "needs_handoff": 30
+          }
+        }
+      }
+    },
+    "hybrid": {
+      "passed": 256,
+      "status_accuracy": 0.9533,
+      "hit_at_3": 0.8591,
+      "recall_at_3": 0.8295,
+      "context_precision": 0.3364,
+      "by_status": {
+        "ok": {
+          "total": 220,
+          "correct_status": 206,
+          "passed": 176,
+          "predicted": {
+            "ok": 206,
+            "no_match": 14
+          }
+        },
+        "no_match": {
+          "total": 30,
+          "correct_status": 30,
+          "passed": 30,
+          "predicted": {
+            "no_match": 30
+          }
+        },
+        "needs_clarification": {
+          "total": 20,
+          "correct_status": 20,
+          "passed": 20,
+          "predicted": {
+            "needs_clarification": 20
+          }
+        },
+        "needs_handoff": {
+          "total": 30,
+          "correct_status": 30,
+          "passed": 30,
+          "predicted": {
+            "needs_handoff": 30
+          }
+        }
+      }
+    },
+    "hybrid-rerank": {
+      "passed": 270,
+      "status_accuracy": 0.9533,
+      "hit_at_3": 0.9,
+      "recall_at_3": 0.8818,
+      "context_precision": 0.6485,
+      "by_status": {
+        "ok": {
+          "total": 220,
+          "correct_status": 206,
+          "passed": 190,
+          "predicted": {
+            "ok": 206,
+            "no_match": 14
+          }
+        },
+        "no_match": {
+          "total": 30,
+          "correct_status": 30,
+          "passed": 30,
+          "predicted": {
+            "no_match": 30
+          }
+        },
+        "needs_clarification": {
+          "total": 20,
+          "correct_status": 20,
+          "passed": 20,
+          "predicted": {
+            "needs_clarification": 20
+          }
+        },
+        "needs_handoff": {
+          "total": 30,
+          "correct_status": 30,
+          "passed": 30,
+          "predicted": {
+            "needs_handoff": 30
+          }
+        }
+      }
+    }
+  }
+}

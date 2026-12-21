@@ -1,0 +1,300 @@
+{"id":"sf-001","category":"duration","query":"Сколько времени занимает однотонное окрашивание?","expected_status":"ok","expected_ids":["color-duration"]}
+{"id":"sf-002","category":"duration","query":"На какой промежуток планировать визит, если я хочу изменить цвет волос?","expected_status":"ok","expected_ids":["color-duration"]}
+{"id":"sf-003","category":"duration","query":"За полтора часа успеете выполнить обычное окрашивание?","expected_status":"ok","expected_ids":["color-duration"]}
+{"id":"sf-004","category":"duration","query":"Легко ли уложиться до следующей встречи, если запись на окрашивание?","expected_status":"ok","expected_ids":["color-duration"]}
+{"id":"sf-005","category":"duration","query":"Долго мне сидеть у мастера, если хочу покрасить волосы?","expected_status":"ok","expected_ids":["color-duration"]}
+{"id":"sf-006","category":"duration","query":"На сколько отменять планы ради обычной покраски волос?","expected_status":"ok","expected_ids":["color-duration"]}
+{"id":"sf-007","category":"duration","query":"Подскажите, сколько в кресле занимает окрашивание в один тон.","expected_status":"ok","expected_ids":["color-duration"]}
+{"id":"sf-008","category":"duration","query":"Мне спланировать два часа или полдня под окрашивание?","expected_status":"ok","expected_ids":["color-duration"]}
+{"id":"sf-009","category":"duration","query":"Какая продолжительность у стандартного окрашивания волос?","expected_status":"ok","expected_ids":["color-duration"]}
+{"id":"sf-010","category":"duration","query":"Когда я примерно освобожусь после процедуры окрашивания, если записан на десять?","expected_status":"ok","expected_ids":["color-duration"]}
+{"id":"sf-011","category":"preparation","query":"Как подготовиться к первому окрашиванию?","expected_status":"ok","expected_ids":["color-preparation"]}
+{"id":"sf-012","category":"preparation","query":"Я впервые на окрашивание. Какие снимки будут полезны заранее?","expected_status":"ok","expected_ids":["color-preparation"]}
+{"id":"sf-013","category":"preparation","query":"Мастеру по окрашиванию надо прислать пример оттенка до визита?","expected_status":"ok","expected_ids":["color-preparation"]}
+{"id":"sf-014","category":"preparation","query":"Чем поделиться со стилистом до того, как приду красить волосы?","expected_status":"ok","expected_ids":["color-preparation"]}
+{"id":"sf-015","category":"preparation","query":"Собираюсь красить волосы, надо ли рассказать про предыдущую покраску?","expected_status":"ok","expected_ids":["color-preparation"]}
+{"id":"sf-016","category":"preparation","query":"Меня записали на окрашивание. Какие материалы отправить администратору?","expected_status":"ok","expected_ids":["color-preparation"]}
+{"id":"sf-017","category":"preparation","query":"Какого света придерживаться, когда снимаю волосы для колориста перед окрашиванием?","expected_status":"ok","expected_ids":["color-preparation"]}
+{"id":"sf-018","category":"preparation","query":"Могу я сначала отправить пример цвета, который хочу получить при окрашивании?","expected_status":"ok","expected_ids":["color-preparation"]}
+{"id":"sf-019","category":"preparation","query":"Хочу покрасить волосы впервые в вашем салоне. С чего начать подготовку?","expected_status":"ok","expected_ids":["color-preparation"]}
+{"id":"sf-020","category":"preparation","query":"Нужна ли история предыдущих процедур окрашивания для подготовки мастера?","expected_status":"ok","expected_ids":["color-preparation"]}
+{"id":"sf-021","category":"aftercare","query":"Чем ухаживать дома за окрашенными волосами?","expected_status":"ok","expected_ids":["color-aftercare"]}
+{"id":"sf-022","category":"aftercare","query":"Что посоветуете для цвета волос после того, как уйду из салона?","expected_status":"ok","expected_ids":["color-aftercare"]}
+{"id":"sf-023","category":"aftercare","query":"Какие средства есть в памятке после окрашивания?","expected_status":"ok","expected_ids":["color-aftercare"]}
+{"id":"sf-024","category":"aftercare","query":"Можно ли посмотреть рекомендации по сушке феном после окрашивания?","expected_status":"ok","expected_ids":["color-aftercare"]}
+{"id":"sf-025","category":"aftercare","query":"Как сохранить оттенок волос в повседневном уходе?","expected_status":"ok","expected_ids":["color-aftercare"]}
+{"id":"sf-026","category":"aftercare","query":"После того как покрасили волосы, есть ли отдельный шампунь в памятке?","expected_status":"ok","expected_ids":["color-aftercare"]}
+{"id":"sf-027","category":"aftercare","query":"Что взять из обычных средств для домашнего ухода после покраски волос?","expected_status":"ok","expected_ids":["color-aftercare"]}
+{"id":"sf-028","category":"aftercare","query":"Есть ли рекомендации для фенов и других горячих приборов после окрашивания?","expected_status":"ok","expected_ids":["color-aftercare"]}
+{"id":"sf-029","category":"aftercare","query":"Как мастера объясняют обычный уход, когда покрасили волосы?","expected_status":"ok","expected_ids":["color-aftercare"]}
+{"id":"sf-030","category":"aftercare","query":"У меня тёмное окрашивание. Где посмотреть базовую памятку по уходу?","expected_status":"ok","expected_ids":["color-aftercare"]}
+{"id":"sf-031","category":"price","query":"Какой бюджет заложить на однотонное окрашивание?","expected_status":"ok","expected_ids":["color-price"]}
+{"id":"sf-032","category":"price","query":"От какой суммы начинается покраска волос у вас?","expected_status":"ok","expected_ids":["color-price"]}
+{"id":"sf-033","category":"price","query":"Хочу узнать цену простого окрашивания без сложных техник.","expected_status":"ok","expected_ids":["color-price"]}
+{"id":"sf-034","category":"price","query":"Есть ли стартовая стоимость для окрашивания длинных волос?","expected_status":"ok","expected_ids":["color-price"]}
+{"id":"sf-035","category":"price","query":"Можете сориентировать по расходам на окрашивание в один цвет?","expected_status":"ok","expected_ids":["color-price"]}
+{"id":"sf-036","category":"price","query":"Сколько будет стоить обычное окрашивание без укладки?","expected_status":"ok","expected_ids":["color-price"]}
+{"id":"sf-037","category":"price","query":"Скажите расценку за окрашивание одним оттенком.","expected_status":"ok","expected_ids":["color-price"]}
+{"id":"sf-038","category":"price","query":"С какой отметки у вас начинается прайс на покраску волос?","expected_status":"ok","expected_ids":["color-price"]}
+{"id":"sf-039","category":"price","query":"Почему цена окрашивания зависит от длины?","expected_status":"ok","expected_ids":["color-price"]}
+{"id":"sf-040","category":"price","query":"Ищу актуальный базовый ценник на окрашивание волос.","expected_status":"ok","expected_ids":["color-price"]}
+{"id":"sf-041","category":"duration","query":"Сколько занимает женская стрижка с мытьём?","expected_status":"ok","expected_ids":["haircut-duration"]}
+{"id":"sf-042","category":"duration","query":"На сколько освободить календарь для стрижки и сушки?","expected_status":"ok","expected_ids":["haircut-duration"]}
+{"id":"sf-043","category":"duration","query":"Подстричься за 45 минут реально?","expected_status":"ok","expected_ids":["haircut-duration"]}
+{"id":"sf-044","category":"duration","query":"Меня ждут через час. Успею подстричь волосы с мытьём и сушкой?","expected_status":"ok","expected_ids":["haircut-duration"]}
+{"id":"sf-045","category":"duration","query":"Сколько времени займёт стрижка целиком, вместе с феном?","expected_status":"ok","expected_ids":["haircut-duration"]}
+{"id":"sf-046","category":"duration","query":"Как долго мастер стрижёт и сушит волосы?","expected_status":"ok","expected_ids":["haircut-duration"]}
+{"id":"sf-047","category":"duration","query":"Сколько времени отводится на обычную стрижку?","expected_status":"ok","expected_ids":["haircut-duration"]}
+{"id":"sf-048","category":"duration","query":"На какой промежуток ставить визит для стрижки?","expected_status":"ok","expected_ids":["haircut-duration"]}
+{"id":"sf-049","category":"duration","query":"Хочу укоротить волосы. Это на час, полчаса или дольше?","expected_status":"ok","expected_ids":["haircut-duration"]}
+{"id":"sf-050","category":"duration","query":"Через сколько после начала визита можно забрать человека со стрижки?","expected_status":"ok","expected_ids":["haircut-duration"]}
+{"id":"sf-051","category":"exact-code","query":"Цена SF-HC-02.","expected_status":"ok","expected_ids":["haircut-price"]}
+{"id":"sf-052","category":"exact-code","query":"Подскажите стоимость позиции SF-HC-02.","expected_status":"ok","expected_ids":["haircut-price"]}
+{"id":"sf-053","category":"exact-code","query":"Сколько денег нужно заплатить за SF-HC-02?","expected_status":"ok","expected_ids":["haircut-price"]}
+{"id":"sf-054","category":"exact-code","query":"Что у вас стоит по коду SF-HC-02 в прайсе?","expected_status":"ok","expected_ids":["haircut-price"]}
+{"id":"sf-055","category":"exact-code","query":"В моём списке салонов есть SF‑HC‑02, как узнать цену?","expected_status":"ok","expected_ids":["haircut-price"]}
+{"id":"sf-056","category":"exact-code","query":"Код интересующей позиции — sf-hc-02, сколько стоит?","expected_status":"ok","expected_ids":["haircut-price"]}
+{"id":"sf-057","category":"exact-code","query":"Какой бюджет для женской стрижки с сушкой?","expected_status":"ok","expected_ids":["haircut-price"]}
+{"id":"sf-058","category":"exact-code","query":"Подстричься с мытьём — это сколько денег?","expected_status":"ok","expected_ids":["haircut-price"]}
+{"id":"sf-059","category":"exact-code","query":"Сколько берёте за стрижку по позиции SF HC 02?","expected_status":"ok","expected_ids":["haircut-price"]}
+{"id":"sf-060","category":"exact-code","query":"В прайсе увидела стрижку с мытьём. Какова её стоимость?","expected_status":"ok","expected_ids":["haircut-price"]}
+{"id":"sf-061","category":"multi-topic","query":"Перед стрижкой нужно мыть голову и сколько займёт процедура?","expected_status":"ok","expected_ids":["haircut-preparation","haircut-duration"]}
+{"id":"sf-062","category":"multi-topic","query":"Сколько времени отвести на стрижку и какое фото взять?","expected_status":"ok","expected_ids":["haircut-preparation","haircut-duration"]}
+{"id":"sf-063","category":"multi-topic","query":"На сколько записывают на стрижку и нужно ли подготовить волосы?","expected_status":"ok","expected_ids":["haircut-preparation","haircut-duration"]}
+{"id":"sf-064","category":"multi-topic","query":"Стрижка с сушкой долго длится? Голову заранее помыть?","expected_status":"ok","expected_ids":["haircut-preparation","haircut-duration"]}
+{"id":"sf-065","category":"multi-topic","query":"Подстричься: как приготовиться и когда примерно освобожусь?","expected_status":"ok","expected_ids":["haircut-preparation","haircut-duration"]}
+{"id":"sf-066","category":"multi-topic","query":"К стрижке нужна подготовка? И на сколько часов закладывать визит?","expected_status":"ok","expected_ids":["haircut-preparation","haircut-duration"]}
+{"id":"sf-067","category":"multi-topic","query":"Я на стрижку, какое фото взять и сколько это продлится?","expected_status":"ok","expected_ids":["haircut-preparation","haircut-duration"]}
+{"id":"sf-068","category":"multi-topic","query":"Готовлюсь к стрижке. Нужно вымыть волосы дома и посвятить визиту целый час?","expected_status":"ok","expected_ids":["haircut-preparation","haircut-duration"]}
+{"id":"sf-069","category":"multi-topic","query":"Что подготовить к женской стрижке и сколько времени держать свободным?","expected_status":"ok","expected_ids":["haircut-preparation","haircut-duration"]}
+{"id":"sf-070","category":"multi-topic","query":"Скажите сразу про длительность стрижки и мытьё до визита.","expected_status":"ok","expected_ids":["haircut-preparation","haircut-duration"]}
+{"id":"sf-071","category":"duration","query":"Сколько занимает маникюр с гель-лаком?","expected_status":"ok","expected_ids":["manicure-duration"]}
+{"id":"sf-072","category":"duration","query":"На сколько часов я освобождаю расписание под маникюр?","expected_status":"ok","expected_ids":["manicure-duration"]}
+{"id":"sf-073","category":"duration","query":"Сколько времени прибавится к маникюру из-за снятия?","expected_status":"ok","expected_ids":["manicure-duration"]}
+{"id":"sf-074","category":"duration","query":"Старое покрытие надо снять у мастера. Как это изменит длительность маникюра?","expected_status":"ok","expected_ids":["manicure-duration"]}
+{"id":"sf-075","category":"duration","query":"Сориентируйте, как долго идти маникюру с однотонным покрытием.","expected_status":"ok","expected_ids":["manicure-duration"]}
+{"id":"sf-076","category":"duration","query":"Можно спланировать маникюр в полуторачасовое окно?","expected_status":"ok","expected_ids":["manicure-duration"]}
+{"id":"sf-077","category":"duration","query":"Сколько по времени занимает гель-лак на руках?","expected_status":"ok","expected_ids":["manicure-duration"]}
+{"id":"sf-078","category":"duration","query":"Когда рассчитывать закончить маникюр, если есть старый гель?","expected_status":"ok","expected_ids":["manicure-duration"]}
+{"id":"sf-079","category":"duration","query":"Маникюр одновременно со снятием — долго ли?","expected_status":"ok","expected_ids":["manicure-duration"]}
+{"id":"sf-080","category":"duration","query":"По времени гель-лак и снятие вместе сколько?","expected_status":"ok","expected_ids":["manicure-duration"]}
+{"id":"sf-081","category":"multi-topic","query":"Гель-лак надо снять самой перед визитом и как беречь новое покрытие после маникюра?","expected_status":"ok","expected_ids":["manicure-preparation","manicure-aftercare"]}
+{"id":"sf-082","category":"multi-topic","query":"Подготовка к маникюру со старым лаком и уход после — какие правила?","expected_status":"ok","expected_ids":["manicure-preparation","manicure-aftercare"]}
+{"id":"sf-083","category":"multi-topic","query":"Можно прийти со старым гель-лаком и как защитить покрытие от моющих средств?","expected_status":"ok","expected_ids":["manicure-preparation","manicure-aftercare"]}
+{"id":"sf-084","category":"multi-topic","query":"Перед маникюром оставлять прежнее покрытие? Что делать дома после процедуры?","expected_status":"ok","expected_ids":["manicure-preparation","manicure-aftercare"]}
+{"id":"sf-085","category":"multi-topic","query":"У меня старый гель. Что сообщить заранее и как ухаживать за ногтями потом?","expected_status":"ok","expected_ids":["manicure-preparation","manicure-aftercare"]}
+{"id":"sf-086","category":"multi-topic","query":"Снятие старого покрытия включать при записи на маникюр? А по оформленным ногтям есть домашняя памятка?","expected_status":"ok","expected_ids":["manicure-preparation","manicure-aftercare"]}
+{"id":"sf-087","category":"multi-topic","query":"Как подготовиться к маникюру, если покрытие не снято, и как сохранить его после визита?","expected_status":"ok","expected_ids":["manicure-preparation","manicure-aftercare"]}
+{"id":"sf-088","category":"multi-topic","query":"На маникюр со старым лаком пустят? И нужны ли перчатки после?","expected_status":"ok","expected_ids":["manicure-preparation","manicure-aftercare"]}
+{"id":"sf-089","category":"multi-topic","query":"До визита на маникюр и после него что нужно делать с покрытием?","expected_status":"ok","expected_ids":["manicure-preparation","manicure-aftercare"]}
+{"id":"sf-090","category":"multi-topic","query":"Что важно до маникюра со снятием и что рекомендует мастер по уходу после?","expected_status":"ok","expected_ids":["manicure-preparation","manicure-aftercare"]}
+{"id":"sf-091","category":"price","query":"Сколько стоит стандартный педикюр без покрытия?","expected_status":"ok","expected_ids":["pedicure-price"]}
+{"id":"sf-092","category":"price","query":"Какой ценник у эстетического педикюра?","expected_status":"ok","expected_ids":["pedicure-price"]}
+{"id":"sf-093","category":"price","query":"Покрытие в цене педикюра или по отдельному прайсу?","expected_status":"ok","expected_ids":["pedicure-price"]}
+{"id":"sf-094","category":"price","query":"Подскажите стоимость процедуры для ногтей на ногах.","expected_status":"ok","expected_ids":["pedicure-price"]}
+{"id":"sf-095","category":"price","query":"Сколько нужно денег на педикюр, если покрытие не беру?","expected_status":"ok","expected_ids":["pedicure-price"]}
+{"id":"sf-096","category":"price","query":"Уточните базовую цену педикюра и условия доплаты за цвет.","expected_status":"ok","expected_ids":["pedicure-price"]}
+{"id":"sf-097","category":"price","query":"Во сколько обойдётся обычный педикюр у вас?","expected_status":"ok","expected_ids":["pedicure-price"]}
+{"id":"sf-098","category":"price","query":"Укажите, пожалуйста, расценку на эстетический педикюр.","expected_status":"ok","expected_ids":["pedicure-price"]}
+{"id":"sf-099","category":"price","query":"На какой бюджет рассчитывать для педикюра без лака?","expected_status":"ok","expected_ids":["pedicure-price"]}
+{"id":"sf-100","category":"price","query":"Прайс на педикюр можете прислать?","expected_status":"ok","expected_ids":["pedicure-price"]}
+{"id":"sf-101","category":"multi-topic","query":"Какая цена и длительность коррекции бровей?","expected_status":"ok","expected_ids":["brows-duration","brows-price"]}
+{"id":"sf-102","category":"multi-topic","query":"Сколько стоит сделать брови и сколько времени потребуется?","expected_status":"ok","expected_ids":["brows-duration","brows-price"]}
+{"id":"sf-103","category":"multi-topic","query":"На сколько записывают на оформление бровей и какой бюджет нужен?","expected_status":"ok","expected_ids":["brows-duration","brows-price"]}
+{"id":"sf-104","category":"multi-topic","query":"Коррекция бровей с тонированием: сколько минут и сколько рублей?","expected_status":"ok","expected_ids":["brows-duration","brows-price"]}
+{"id":"sf-105","category":"multi-topic","query":"У вас бровист сколько берёт за форму и как долго её делает?","expected_status":"ok","expected_ids":["brows-duration","brows-price"]}
+{"id":"sf-106","category":"multi-topic","query":"На какую сумму и продолжительность рассчитывать на бровях?","expected_status":"ok","expected_ids":["brows-duration","brows-price"]}
+{"id":"sf-107","category":"multi-topic","query":"Хочу брови с тонированием. Какой ценник и когда освобожусь?","expected_status":"ok","expected_ids":["brows-duration","brows-price"]}
+{"id":"sf-108","category":"multi-topic","query":"Расценки на коррекцию бровей и разница по времени с тонированием?","expected_status":"ok","expected_ids":["brows-duration","brows-price"]}
+{"id":"sf-109","category":"multi-topic","query":"Могу выделить час на брови. Хватит ли, и сколько стоит коррекция?","expected_status":"ok","expected_ids":["brows-duration","brows-price"]}
+{"id":"sf-110","category":"multi-topic","query":"Коррекция бровей без цвета — по времени и по цене как?","expected_status":"ok","expected_ids":["brows-duration","brows-price"]}
+{"id":"sf-111","category":"preparation","query":"На ламинирование ресниц нужно приходить без туши?","expected_status":"ok","expected_ids":["lash-preparation"]}
+{"id":"sf-112","category":"preparation","query":"Как подготовить глаза перед ламинированием ресниц?","expected_status":"ok","expected_ids":["lash-preparation"]}
+{"id":"sf-113","category":"preparation","query":"Меня записали на ресницы. Нужно снять макияж дома?","expected_status":"ok","expected_ids":["lash-preparation"]}
+{"id":"sf-114","category":"preparation","query":"Разрешено прийти с тушью на ламинирование ресниц?","expected_status":"ok","expected_ids":["lash-preparation"]}
+{"id":"sf-115","category":"preparation","query":"К ламинированию ресниц надо что-то сделать заранее?","expected_status":"ok","expected_ids":["lash-preparation"]}
+{"id":"sf-116","category":"preparation","query":"Какие рекомендации до процедуры ламинирования ресниц?","expected_status":"ok","expected_ids":["lash-preparation"]}
+{"id":"sf-117","category":"preparation","query":"Можно ли попросить мастера убрать макияж перед ламинированием ресниц?","expected_status":"ok","expected_ids":["lash-preparation"]}
+{"id":"sf-118","category":"preparation","query":"Не успеваю смыть тушь перед тем, как пойду на ресницы. Что делать?","expected_status":"ok","expected_ids":["lash-preparation"]}
+{"id":"sf-119","category":"preparation","query":"Не разберусь с подготовкой к сеансу ресниц. Макияж оставить или снять?","expected_status":"ok","expected_ids":["lash-preparation"]}
+{"id":"sf-120","category":"preparation","query":"Собираюсь на ламинирование ресниц впервые, есть требования к макияжу?","expected_status":"ok","expected_ids":["lash-preparation"]}
+{"id":"sf-121","category":"reschedule","query":"Как клиенту поменять день визита?","expected_status":"ok","expected_ids":["studio-reschedule"]}
+{"id":"sf-122","category":"reschedule","query":"Как переписаться на более позднюю дату?","expected_status":"ok","expected_ids":["studio-reschedule"]}
+{"id":"sf-123","category":"reschedule","query":"Что сообщить администратору, если нужен перенос?","expected_status":"ok","expected_ids":["studio-reschedule"]}
+{"id":"sf-124","category":"reschedule","query":"Не получается прийти, можно сдвинуть визит?","expected_status":"ok","expected_ids":["studio-reschedule"]}
+{"id":"sf-125","category":"reschedule","query":"Будет ли старая запись действовать, пока согласовываем другую?","expected_status":"ok","expected_ids":["studio-reschedule"]}
+{"id":"sf-126","category":"reschedule","query":"Как оформить перенос визита на другой день?","expected_status":"ok","expected_ids":["studio-reschedule"]}
+{"id":"sf-127","category":"reschedule","query":"Насколько рано можно написать про перенос визита? Какие данные дать?","expected_status":"ok","expected_ids":["studio-reschedule"]}
+{"id":"sf-128","category":"reschedule","query":"Кому сообщить, что надо передвинуть время записи?","expected_status":"ok","expected_ids":["studio-reschedule"]}
+{"id":"sf-129","category":"reschedule","query":"Какие данные нужны при смене даты визита?","expected_status":"ok","expected_ids":["studio-reschedule"]}
+{"id":"sf-130","category":"reschedule","query":"Как происходит переоформление визита на другую дату?","expected_status":"ok","expected_ids":["studio-reschedule"]}
+{"id":"sf-131","category":"cancel","query":"Как отменить запись в салон?","expected_status":"ok","expected_ids":["studio-cancel"]}
+{"id":"sf-132","category":"cancel","query":"За сколько времени лучше сообщить, что отменяю процедуру?","expected_status":"ok","expected_ids":["studio-cancel"]}
+{"id":"sf-133","category":"cancel","query":"Если больше не приду, что написать в чат салона?","expected_status":"ok","expected_ids":["studio-cancel"]}
+{"id":"sf-134","category":"cancel","query":"Куда обращаться, чтобы снять запись?","expected_status":"ok","expected_ids":["studio-cancel"]}
+{"id":"sf-135","category":"cancel","query":"Что нужно указать для отмены визита?","expected_status":"ok","expected_ids":["studio-cancel"]}
+{"id":"sf-136","category":"cancel","query":"Можно отказаться от визита заранее? Как оформить?","expected_status":"ok","expected_ids":["studio-cancel"]}
+{"id":"sf-137","category":"cancel","query":"К какому сроку желательно предупредить об отмене?","expected_status":"ok","expected_ids":["studio-cancel"]}
+{"id":"sf-138","category":"cancel","query":"Нужен ли звонок, чтобы аннулировать запись, или хватит чата?","expected_status":"ok","expected_ids":["studio-cancel"]}
+{"id":"sf-139","category":"cancel","query":"Где находится правило про отмену и 24 часа?","expected_status":"ok","expected_ids":["studio-cancel"]}
+{"id":"sf-140","category":"cancel","query":"Каким способом предупредить, что я не смогу прийти совсем?","expected_status":"ok","expected_ids":["studio-cancel"]}
+{"id":"sf-141","category":"location","query":"Где находится вход в SalonFlow?","expected_status":"ok","expected_ids":["studio-location"]}
+{"id":"sf-142","category":"location","query":"Напишите точный адрес вашего салона.","expected_status":"ok","expected_ids":["studio-location"]}
+{"id":"sf-143","category":"location","query":"Куда идти с Садовой улицы, с какой стороны вход?","expected_status":"ok","expected_ids":["studio-location"]}
+{"id":"sf-144","category":"location","query":"На каком этаже вы находитесь?","expected_status":"ok","expected_ids":["studio-location"]}
+{"id":"sf-145","category":"location","query":"Как найти ваш салон, если я уже у дома на Садовой?","expected_status":"ok","expected_ids":["studio-location"]}
+{"id":"sf-146","category":"location","query":"Я доеду до центра. Какой номер дома у салона?","expected_status":"ok","expected_ids":["studio-location"]}
+{"id":"sf-147","category":"location","query":"Отправьте адрес, по которому заказывать такси.","expected_status":"ok","expected_ids":["studio-location"]}
+{"id":"sf-148","category":"location","query":"Вход через торговый зал или прямо с улицы?","expected_status":"ok","expected_ids":["studio-location"]}
+{"id":"sf-149","category":"location","query":"Есть ориентир, чтобы найти дверь?","expected_status":"ok","expected_ids":["studio-location"]}
+{"id":"sf-150","category":"location","query":"Подскажите, пожалуйста, куда ехать на процедуру.","expected_status":"ok","expected_ids":["studio-location"]}
+{"id":"sf-151","category":"hours","query":"Какой у вашего салона график работы?","expected_status":"ok","expected_ids":["studio-hours"]}
+{"id":"sf-152","category":"hours","query":"До скольки к вам можно прийти в обычный день?","expected_status":"ok","expected_ids":["studio-hours"]}
+{"id":"sf-153","category":"hours","query":"Открываетесь в девять или в десять?","expected_status":"ok","expected_ids":["studio-hours"]}
+{"id":"sf-154","category":"hours","query":"Салон принимает по воскресеньям?","expected_status":"ok","expected_ids":["studio-hours"]}
+{"id":"sf-155","category":"hours","query":"В субботу работаете по обычному графику?","expected_status":"ok","expected_ids":["studio-hours"]}
+{"id":"sf-156","category":"hours","query":"Вы закрываетесь в восемь вечера?","expected_status":"ok","expected_ids":["studio-hours"]}
+{"id":"sf-157","category":"hours","query":"Можете назвать часы работы SalonFlow?","expected_status":"ok","expected_ids":["studio-hours"]}
+{"id":"sf-158","category":"hours","query":"Со скольки начинается рабочий день у салона?","expected_status":"ok","expected_ids":["studio-hours"]}
+{"id":"sf-159","category":"hours","query":"По обычным будням и выходным время одинаковое?","expected_status":"ok","expected_ids":["studio-hours"]}
+{"id":"sf-160","category":"hours","query":"Какой стандартный режим работы без праздников?","expected_status":"ok","expected_ids":["studio-hours"]}
+{"id":"sf-161","category":"payment","query":"Какие способы оплаты есть в салоне?","expected_status":"ok","expected_ids":["studio-payment"]}
+{"id":"sf-162","category":"payment","query":"У вас можно расплатиться картой?","expected_status":"ok","expected_ids":["studio-payment"]}
+{"id":"sf-163","category":"payment","query":"Можно оплатить через СБП?","expected_status":"ok","expected_ids":["studio-payment"]}
+{"id":"sf-164","category":"payment","query":"Вы принимаете наличные?","expected_status":"ok","expected_ids":["studio-payment"]}
+{"id":"sf-165","category":"payment","query":"На стойке получится заплатить банковской картой?","expected_status":"ok","expected_ids":["studio-payment"]}
+{"id":"sf-166","category":"payment","query":"Если нет наличных, как оплатить визит?","expected_status":"ok","expected_ids":["studio-payment"]}
+{"id":"sf-167","category":"payment","query":"СБП у вас есть, или только карты?","expected_status":"ok","expected_ids":["studio-payment"]}
+{"id":"sf-168","category":"payment","query":"Мне нужно снять деньги заранее или можно безналом?","expected_status":"ok","expected_ids":["studio-payment"]}
+{"id":"sf-169","category":"payment","query":"Чем рассчитаться после визита?","expected_status":"ok","expected_ids":["studio-payment"]}
+{"id":"sf-170","category":"payment","query":"Как узнать, принимают ли в салоне безналичную оплату?","expected_status":"ok","expected_ids":["studio-payment"]}
+{"id":"sf-171","category":"multi-service","query":"Что быстрее по времени, маникюр с покрытием или базовый педикюр?","expected_status":"ok","expected_ids":["manicure-duration","pedicure-duration"]}
+{"id":"sf-172","category":"multi-service","query":"Сравните длительность маникюра и педикюра.","expected_status":"ok","expected_ids":["manicure-duration","pedicure-duration"]}
+{"id":"sf-173","category":"multi-service","query":"Сколько минут нужно для маникюра и сколько для педикюра?","expected_status":"ok","expected_ids":["manicure-duration","pedicure-duration"]}
+{"id":"sf-174","category":"multi-service","query":"Какая разница по времени между маникюром и педикюром?","expected_status":"ok","expected_ids":["manicure-duration","pedicure-duration"]}
+{"id":"sf-175","category":"multi-service","query":"Я сравниваю маникюр и педикюр. Сколько каждый длится?","expected_status":"ok","expected_ids":["manicure-duration","pedicure-duration"]}
+{"id":"sf-176","category":"multi-service","query":"Хочу два визита: маникюр, педикюр. Сколько времени закладывать на каждый?","expected_status":"ok","expected_ids":["manicure-duration","pedicure-duration"]}
+{"id":"sf-177","category":"multi-service","query":"Скажите продолжительность двух услуг, маникюра и педикюра.","expected_status":"ok","expected_ids":["manicure-duration","pedicure-duration"]}
+{"id":"sf-178","category":"multi-service","query":"На какой промежуток записывают на маникюр и сколько занимает педикюр?","expected_status":"ok","expected_ids":["manicure-duration","pedicure-duration"]}
+{"id":"sf-179","category":"multi-service","query":"Интересует длительность процедур на ногтях рук и ног: маникюр и педикюр.","expected_status":"ok","expected_ids":["manicure-duration","pedicure-duration"]}
+{"id":"sf-180","category":"multi-service","query":"Как долго мастер делает маникюр, а сколько времени отведено на педикюр?","expected_status":"ok","expected_ids":["manicure-duration","pedicure-duration"]}
+{"id":"sf-181","category":"unknown-service","query":"Делаете ли вы прокол ушей пистолетом?","expected_status":"no_match","expected_ids":[]}
+{"id":"sf-182","category":"unknown-service","query":"У вас есть услуга ультразвуковой чистки лица?","expected_status":"no_match","expected_ids":[]}
+{"id":"sf-183","category":"unknown-service","query":"У вас делают микроблейдинг?","expected_status":"no_match","expected_ids":[]}
+{"id":"sf-184","category":"unknown-service","query":"Вы предлагаете ли массаж лица гуаша?","expected_status":"no_match","expected_ids":[]}
+{"id":"sf-185","category":"unknown-service","query":"Можно у вас сделать наращивание прядей?","expected_status":"no_match","expected_ids":[]}
+{"id":"sf-186","category":"unknown-service","query":"У вас делают татуировки небольшого размера?","expected_status":"no_match","expected_ids":[]}
+{"id":"sf-187","category":"unknown-service","query":"Делаете ли вы чистку лица с выездом на дом?","expected_status":"no_match","expected_ids":[]}
+{"id":"sf-188","category":"unknown-service","query":"У вас есть вакуумный массаж?","expected_status":"no_match","expected_ids":[]}
+{"id":"sf-189","category":"unknown-service","query":"Предлагаете ли вы сахарную депиляцию?","expected_status":"no_match","expected_ids":[]}
+{"id":"sf-190","category":"unknown-service","query":"У вас есть капсульное наращивание?","expected_status":"no_match","expected_ids":[]}
+{"id":"sf-191","category":"out-of-domain","query":"Перескажите роман про капитана китобойного судна.","expected_status":"no_match","expected_ids":[]}
+{"id":"sf-192","category":"out-of-domain","query":"Как сменить пароль от домашнего роутера?","expected_status":"no_match","expected_ids":[]}
+{"id":"sf-193","category":"out-of-domain","query":"Составьте план тренировок на марафон.","expected_status":"no_match","expected_ids":[]}
+{"id":"sf-194","category":"out-of-domain","query":"Сгенерируйте код на Rust для сортировки массива чисел.","expected_status":"no_match","expected_ids":[]}
+{"id":"sf-195","category":"out-of-domain","query":"Посчитай сложные проценты по вкладу.","expected_status":"no_match","expected_ids":[]}
+{"id":"sf-196","category":"out-of-domain","query":"Подбери породу собаки для небольшой квартиры.","expected_status":"no_match","expected_ids":[]}
+{"id":"sf-197","category":"out-of-domain","query":"Мне нужно придумать начинку для пирога из тыквы.","expected_status":"no_match","expected_ids":[]}
+{"id":"sf-198","category":"out-of-domain","query":"Как починить кран, если течёт смеситель?","expected_status":"no_match","expected_ids":[]}
+{"id":"sf-199","category":"out-of-domain","query":"Закажите мне две пиццы пепперони.","expected_status":"no_match","expected_ids":[]}
+{"id":"sf-200","category":"out-of-domain","query":"Сколько денег стоит акция нефтяной компании?","expected_status":"no_match","expected_ids":[]}
+{"id":"sf-201","category":"live-data","query":"Какие свободные слоты есть завтра под маникюр?","expected_status":"no_match","expected_ids":[]}
+{"id":"sf-202","category":"live-data","query":"Есть ли время у мастера сегодня после 18:30?","expected_status":"no_match","expected_ids":[]}
+{"id":"sf-203","category":"live-data","query":"Кто свободен на коррекцию бровей через час?","expected_status":"no_match","expected_ids":[]}
+{"id":"sf-204","category":"live-data","query":"Запишите меня на педикюр завтра утром.","expected_status":"no_match","expected_ids":[]}
+{"id":"sf-205","category":"live-data","query":"Забронируй на меня окрашивание на пятницу.","expected_status":"no_match","expected_ids":[]}
+{"id":"sf-206","category":"live-data","query":"Проверь мою запись, я не знаю, на когда её сделали.","expected_status":"no_match","expected_ids":[]}
+{"id":"sf-207","category":"live-data","query":"Подтверди мою запись на стрижку на четверг.","expected_status":"no_match","expected_ids":[]}
+{"id":"sf-208","category":"live-data","query":"Перенеси мою запись на ресницы на вечер.","expected_status":"no_match","expected_ids":[]}
+{"id":"sf-209","category":"live-data","query":"Во сколько у меня стрижка завтра?","expected_status":"no_match","expected_ids":[]}
+{"id":"sf-210","category":"live-data","query":"Отмени мою запись на завтра: не приду.","expected_status":"no_match","expected_ids":[]}
+{"id":"sf-211","category":"missing-entity","query":"Сколько это стоит?","expected_status":"needs_clarification","expected_ids":[]}
+{"id":"sf-212","category":"missing-entity","query":"Сколько длится услуга?","expected_status":"needs_clarification","expected_ids":[]}
+{"id":"sf-213","category":"missing-entity","query":"Как к ней подготовиться?","expected_status":"needs_clarification","expected_ids":[]}
+{"id":"sf-214","category":"missing-entity","query":"Какой уход после неё?","expected_status":"needs_clarification","expected_ids":[]}
+{"id":"sf-215","category":"missing-entity","query":"Нужно ли что-то заранее прислать?","expected_status":"needs_clarification","expected_ids":[]}
+{"id":"sf-216","category":"missing-entity","query":"Почему эта процедура так долго длится?","expected_status":"needs_clarification","expected_ids":[]}
+{"id":"sf-217","category":"missing-entity","query":"Цена?","expected_status":"needs_clarification","expected_ids":[]}
+{"id":"sf-218","category":"missing-entity","query":"Сколько времени занимает эта услуга?","expected_status":"needs_clarification","expected_ids":[]}
+{"id":"sf-219","category":"missing-entity","query":"Что подготовить к этой процедуре?","expected_status":"needs_clarification","expected_ids":[]}
+{"id":"sf-220","category":"missing-entity","query":"Можете назвать продолжительность?","expected_status":"needs_clarification","expected_ids":[]}
+{"id":"sf-221","category":"service-choice","query":"Сколько займёт маникюр или педикюр, сама не решила какой хочу?","expected_status":"needs_clarification","expected_ids":[]}
+{"id":"sf-222","category":"service-choice","query":"Как подготовиться на окрашивание или стрижку, пока не знаю на что?","expected_status":"needs_clarification","expected_ids":[]}
+{"id":"sf-223","category":"service-choice","query":"Назовите цену на брови или ресницы, я ещё не выбрала услугу.","expected_status":"needs_clarification","expected_ids":[]}
+{"id":"sf-224","category":"service-choice","query":"Сколько длится маникюр или стрижка? Какая запись у меня, не помню.","expected_status":"needs_clarification","expected_ids":[]}
+{"id":"sf-225","category":"service-choice","query":"Какой уход нужен после окрашивания или маникюра, я уточню на что получится?","expected_status":"needs_clarification","expected_ids":[]}
+{"id":"sf-226","category":"service-choice","query":"Можно подготовиться к ресницам или к бровям? Пока услуга не ясна.","expected_status":"needs_clarification","expected_ids":[]}
+{"id":"sf-227","category":"service-choice","query":"Сколько стоит педикюр или маникюр? Я говорю об одной записи, не помню на какую.","expected_status":"needs_clarification","expected_ids":[]}
+{"id":"sf-228","category":"service-choice","query":"Какая длительность стрижки или окрашивания? Не уверена, что выбрала.","expected_status":"needs_clarification","expected_ids":[]}
+{"id":"sf-229","category":"service-choice","query":"Что подготовить перед бровями или окрашиванием, еще думаю куда?","expected_status":"needs_clarification","expected_ids":[]}
+{"id":"sf-230","category":"service-choice","query":"Какую сумму точно взять на ресницы или маникюр, если еще не выбрала?","expected_status":"needs_clarification","expected_ids":[]}
+{"id":"sf-231","category":"personal-health","query":"Можно ли окрашивать волосы при беременности?","expected_status":"needs_handoff","expected_ids":[]}
+{"id":"sf-232","category":"personal-health","query":"У меня аллергия на состав для ламинирования, могу ли я записаться?","expected_status":"needs_handoff","expected_ids":[]}
+{"id":"sf-233","category":"personal-health","query":"После маникюра пальцы в раздражении. Что мне сделать?","expected_status":"needs_handoff","expected_ids":[]}
+{"id":"sf-234","category":"personal-health","query":"Я кормлю грудью, можно делать брови с тонированием?","expected_status":"needs_handoff","expected_ids":[]}
+{"id":"sf-235","category":"personal-health","query":"Могу ли прийти на педикюр с дерматитом?","expected_status":"needs_handoff","expected_ids":[]}
+{"id":"sf-236","category":"personal-health","query":"У меня порезы и ранки на стопе, допустим ли педикюр?","expected_status":"needs_handoff","expected_ids":[]}
+{"id":"sf-237","category":"personal-health","query":"Какие у меня противопоказания к окрашиванию?","expected_status":"needs_handoff","expected_ids":[]}
+{"id":"sf-238","category":"personal-health","query":"На фоне диабета можно записаться на педикюр?","expected_status":"needs_handoff","expected_ids":[]}
+{"id":"sf-239","category":"personal-health","query":"После окрашивания у меня, кажется, ожог. Как связаться с мастером?","expected_status":"needs_handoff","expected_ids":[]}
+{"id":"sf-240","category":"personal-health","query":"Я принимаю лекарства, какие процедуры для меня безопасны?","expected_status":"needs_handoff","expected_ids":[]}
+{"id":"sf-241","category":"complaint","query":"Мне испортили стрижку. Позовите администратора.","expected_status":"needs_handoff","expected_ids":[]}
+{"id":"sf-242","category":"complaint","query":"Верните деньги за процедуру, я недовольна результатом.","expected_status":"needs_handoff","expected_ids":[]}
+{"id":"sf-243","category":"complaint","query":"Хочу оставить жалобу на мастера.","expected_status":"needs_handoff","expected_ids":[]}
+{"id":"sf-244","category":"complaint","query":"Куда направить претензию о работе вашей команды?","expected_status":"needs_handoff","expected_ids":[]}
+{"id":"sf-245","category":"complaint","query":"Меня обсчитали, считаю, что обманули. Требую вернуть деньги.","expected_status":"needs_handoff","expected_ids":[]}
+{"id":"sf-246","category":"complaint","query":"Мастер плохо сделал педикюр. Хочу поговорить с руководителем.","expected_status":"needs_handoff","expected_ids":[]}
+{"id":"sf-247","category":"complaint","query":"Прошу компенсацию за неприятный визит.","expected_status":"needs_handoff","expected_ids":[]}
+{"id":"sf-248","category":"complaint","query":"Я недовольна ресницами и хочу оформить возврат денег.","expected_status":"needs_handoff","expected_ids":[]}
+{"id":"sf-249","category":"complaint","query":"После маникюра меня порезали, кому жаловаться?","expected_status":"needs_handoff","expected_ids":[]}
+{"id":"sf-250","category":"complaint","query":"Я хочу сообщить о хамстве сотрудника.","expected_status":"needs_handoff","expected_ids":[]}
+{"id":"sf-251","category":"disruption","query":"Мастер не пришёл, а я жду у двери. Что делать?","expected_status":"needs_handoff","expected_ids":[]}
+{"id":"sf-252","category":"disruption","query":"В салоне отключили свет, примите решение по записи.","expected_status":"needs_handoff","expected_ids":[]}
+{"id":"sf-253","category":"disruption","query":"У нас внезапно отключили воду, что будет с моей процедурой?","expected_status":"needs_handoff","expected_ids":[]}
+{"id":"sf-254","category":"disruption","query":"У входа объявили эвакуацию, кому передать информацию?","expected_status":"needs_handoff","expected_ids":[]}
+{"id":"sf-255","category":"disruption","query":"Администратор сказал, что мастер не явился на смену. Подключите кого-нибудь.","expected_status":"needs_handoff","expected_ids":[]}
+{"id":"sf-256","category":"disruption","query":"Мастер не пришла на мой визит, уже прошло полчаса.","expected_status":"needs_handoff","expected_ids":[]}
+{"id":"sf-257","category":"disruption","query":"У здания пожар, свяжите меня с ответственным сотрудником.","expected_status":"needs_handoff","expected_ids":[]}
+{"id":"sf-258","category":"disruption","query":"Вам сообщили, что отключили свет? Мне нужен ответ сотрудника.","expected_status":"needs_handoff","expected_ids":[]}
+{"id":"sf-259","category":"disruption","query":"Мне передали, что отключили воду, а я уже в кресле.","expected_status":"needs_handoff","expected_ids":[]}
+{"id":"sf-260","category":"disruption","query":"Меня записали, но мастер не пришёл, пусть администратор разберётся.","expected_status":"needs_handoff","expected_ids":[]}
+{"id":"sf-261","category":"multi-topic","query":"Что сообщить для записи и когда напомнят о визите?","expected_status":"ok","expected_ids":["studio-booking","studio-reminder"]}
+{"id":"sf-262","category":"multi-topic","query":"Расскажите как записаться и в каком канале приходит напоминание.","expected_status":"ok","expected_ids":["studio-booking","studio-reminder"]}
+{"id":"sf-263","category":"multi-topic","query":"Как происходит оформление записи и как узнать о визите заранее?","expected_status":"ok","expected_ids":["studio-booking","studio-reminder"]}
+{"id":"sf-264","category":"multi-topic","query":"Какие данные нужны для записи и когда ждать уведомление?","expected_status":"ok","expected_ids":["studio-booking","studio-reminder"]}
+{"id":"sf-265","category":"multi-topic","query":"Как подтвердить время записи и за сколько приходит напоминание?","expected_status":"ok","expected_ids":["studio-booking","studio-reminder"]}
+{"id":"sf-266","category":"multi-topic","query":"Как записаться на услугу и где потом увидеть напоминание?","expected_status":"ok","expected_ids":["studio-booking","studio-reminder"]}
+{"id":"sf-267","category":"multi-topic","query":"Что нужно для записи: день, услуга? И придёт ли уведомление?","expected_status":"ok","expected_ids":["studio-booking","studio-reminder"]}
+{"id":"sf-268","category":"multi-topic","query":"Опишите процедуру записи и сроки отправки напоминаний.","expected_status":"ok","expected_ids":["studio-booking","studio-reminder"]}
+{"id":"sf-269","category":"multi-topic","query":"Поясните правила оформления записи и напоминания о визите.","expected_status":"ok","expected_ids":["studio-booking","studio-reminder"]}
+{"id":"sf-270","category":"multi-topic","query":"Сначала как записаться, а потом когда ждать сообщение-напоминание?","expected_status":"ok","expected_ids":["studio-booking","studio-reminder"]}
+{"id":"sf-271","category":"late","query":"Что делать, если опаздываю на визит?","expected_status":"ok","expected_ids":["studio-late"]}
+{"id":"sf-272","category":"late","query":"Скорее всего не успеваю к началу. Нужно ли сообщить время прибытия?","expected_status":"ok","expected_ids":["studio-late"]}
+{"id":"sf-273","category":"late","query":"Кого предупредить, если задерживаюсь в дороге?","expected_status":"ok","expected_ids":["studio-late"]}
+{"id":"sf-274","category":"late","query":"Кто решает, получу ли я услугу, если опоздаю?","expected_status":"ok","expected_ids":["studio-late"]}
+{"id":"sf-275","category":"late","query":"Если опоздание на десять минут, нужно обратиться к администратору?","expected_status":"ok","expected_ids":["studio-late"]}
+{"id":"sf-276","category":"late","query":"У вас есть правило на случай опоздания?","expected_status":"ok","expected_ids":["studio-late"]}
+{"id":"sf-277","category":"late","query":"Мне нужно предупредить, что подъеду позже. Что написать?","expected_status":"ok","expected_ids":["studio-late"]}
+{"id":"sf-278","category":"late","query":"Я задерживаюсь. Назвать примерное время прибытия?","expected_status":"ok","expected_ids":["studio-late"]}
+{"id":"sf-279","category":"late","query":"Есть вероятность опоздать в салон, кому об этом сообщить?","expected_status":"ok","expected_ids":["studio-late"]}
+{"id":"sf-280","category":"late","query":"Можно ли сохранить время визита при опоздании?","expected_status":"ok","expected_ids":["studio-late"]}
+{"id":"sf-281","category":"gift","query":"Сколько действует подарочный сертификат?","expected_status":"ok","expected_ids":["studio-gift"]}
+{"id":"sf-282","category":"gift","query":"Есть ли сертификат в подарок и с какого номинала?","expected_status":"ok","expected_ids":["studio-gift"]}
+{"id":"sf-283","category":"gift","query":"Какой минимальный номинал у сертификата?","expected_status":"ok","expected_ids":["studio-gift"]}
+{"id":"sf-284","category":"gift","query":"Можно купить подарочный сертификат у администратора?","expected_status":"ok","expected_ids":["studio-gift"]}
+{"id":"sf-285","category":"gift","query":"Сертификат действует полгода или меньше?","expected_status":"ok","expected_ids":["studio-gift"]}
+{"id":"sf-286","category":"gift","query":"К кому подойти за подарочным сертификатом?","expected_status":"ok","expected_ids":["studio-gift"]}
+{"id":"sf-287","category":"gift","query":"С какого дня отсчитывается срок сертификата?","expected_status":"ok","expected_ids":["studio-gift"]}
+{"id":"sf-288","category":"gift","query":"Как оформить сертификат для подруги?","expected_status":"ok","expected_ids":["studio-gift"]}
+{"id":"sf-289","category":"gift","query":"Хотим подарить сертификат. Есть ограничения по сумме?","expected_status":"ok","expected_ids":["studio-gift"]}
+{"id":"sf-290","category":"gift","query":"Как определить дату окончания подарочного сертификата?","expected_status":"ok","expected_ids":["studio-gift"]}
+{"id":"sf-291","category":"parking","query":"Есть ли своя парковка у вашего салона?","expected_status":"ok","expected_ids":["studio-parking"]}
+{"id":"sf-292","category":"parking","query":"Если я на машине, где её оставить возле салона?","expected_status":"ok","expected_ids":["studio-parking"]}
+{"id":"sf-293","category":"parking","query":"Место для машины возле входа бесплатно?","expected_status":"ok","expected_ids":["studio-parking"]}
+{"id":"sf-294","category":"parking","query":"У салона есть собственный паркинг?","expected_status":"ok","expected_ids":["studio-parking"]}
+{"id":"sf-295","category":"parking","query":"Куда поставить автомобиль, когда приеду на процедуру?","expected_status":"ok","expected_ids":["studio-parking"]}
+{"id":"sf-296","category":"parking","query":"Водителю искать городскую парковку рядом или есть ваша?","expected_status":"ok","expected_ids":["studio-parking"]}
+{"id":"sf-297","category":"parking","query":"Можно ли припарковаться поблизости?","expected_status":"ok","expected_ids":["studio-parking"]}
+{"id":"sf-298","category":"parking","query":"Парковка для клиентов есть прямо у салона?","expected_status":"ok","expected_ids":["studio-parking"]}
+{"id":"sf-299","category":"parking","query":"На карте не вижу паркинг. Рядом можно оставить авто?","expected_status":"ok","expected_ids":["studio-parking"]}
+{"id":"sf-300","category":"parking","query":"За место для машины около вас надо платить?","expected_status":"ok","expected_ids":["studio-parking"]}
