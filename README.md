@@ -70,4 +70,22 @@ python -X utf8 -m evaluation.run --check
 
 Проверка заново строит индекс из документов и зафиксированных векторов E5, запускает все три режима и сверяет статусы, порядок фрагментов и метрики. Файлы весов E5 для проверки не нужны. Итоговые метрики хранятся в [summary.json](evaluation/summary.json), все 900 результатов — в [results.csv](evaluation/results.csv). Обычный запуск с `--output-dir` записывает новый отчёт в указанную папку. Команда с `--live-embeddings` для полного пересчёта модели приведена в отчёте.
 
-Если проект использует OpenRouter, при первой настройке скопируйте `.env.example` в `.env` командой `cp .env.example .env` и укажите ключ в переменной `OPENROUTER_API_KEY` в локальном `.env`.
+### Сквозной LLM-пайплайн и экономика (Чекпоинт 3)
+
+Модуль `pipeline` подключает к сборке контекста (`context_search`, режим `hybrid-rerank`) вызов LLM через OpenRouter API и возвращает администратору салона структурированный JSON (`action`, `client_draft`, `staff_note`, `used_chunk_ids`, `requires_staff`). В API-режиме тексты запросов передаются выбранному внешнему провайдеру через OpenRouter; в тестах используются только синтетические запросы без персональных данных.
+
+Полное сравнение 4 моделей (`qwen/qwen3-14b` Apache-2.0, `google/gemini-2.5-flash-lite`, `openai/gpt-4.1-mini`, `openai/gpt-4.1`), таблицы квантилей `p50/p90/p95`, расчёт собственного GPU-сервера (1× NVIDIA L40S 48 GB), график и решение для пилота находятся в [отчёте по экономике](economics/REPORT.md).
+
+Оффлайн-проверка пересчёта всех метрик по опубликованному обезличенному журналу ([runs.csv](economics/logs/runs.csv) и [calls.jsonl](economics/logs/calls.jsonl)) не требует API-ключа и весов E5:
+
+```bash
+python -X utf8 -m economics.analyze --check
+```
+
+Для запуска сквозного пайплайна или повторного бенчмарка по API скопируйте `.env.example` в `.env` (`cp .env.example .env`) и укажите ключ `OPENROUTER_API_KEY` в локальном `.env` (в Git не добавляется):
+
+```bash
+python -X utf8 -m pipeline "Сколько длится окрашивание и как к нему подготовиться?" --model gpt-4.1-mini --model-dir /path/to/e5-small
+python -X utf8 -m economics.benchmark --model-dir /path/to/e5-small --output-dir economics/logs --parallel-models
+python -X utf8 -m economics.analyze
+```

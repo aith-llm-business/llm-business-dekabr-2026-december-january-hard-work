@@ -1,0 +1,821 @@
+{
+  "currency": "RUB",
+  "usd_to_rub": 82.7624,
+  "usd_to_rub_date": "2026-12-23",
+  "usd_to_rub_source": "https://www.cbr.ru/currency_base/daily/",
+  "quantile_method": "linear",
+  "quantile_method_description": "Линейная интерполяция R-7 (numpy.percentile, method='linear')",
+  "pipeline_settings": {
+    "search_mode": "hybrid-rerank",
+    "top_k": 3,
+    "min_dense_score": 0.83,
+    "temperature": 0.0,
+    "max_tokens": 450,
+    "response_format": "json_object",
+    "timeout_s": 45.0,
+    "max_attempts": 2,
+    "retry_backoff_s": 1.0
+  },
+  "salon_workload": {
+    "masters_count": 5,
+    "visits_per_master_per_day": 6,
+    "working_days_per_month": 30,
+    "monthly_visits": 900,
+    "tasks_per_visit_cycle": 3.5,
+    "non_converting_inquiries_per_month": 450,
+    "expected_solved_tasks_per_month": 3600,
+    "working_hours_per_day": 12,
+    "peak_to_average_ratio": 3.0,
+    "rationale": "Небольшой салон красоты из 5 мастеров: ~6 визитов в день на мастера × 30 дней = 900 визитов/мес. На каждый визит по 5 шагам процесса из README.md приходится в среднем 3,5 обращения к ассистенту (вопрос и запись, подготовка/уход или перенос, обратная связь после визита) плюс ~450 обращений, не завершившихся визитом. Итого: 3 600 решённых задач в месяц (~120 задач/день)."
+  },
+  "api_fixed_costs": {
+    "vps_app_and_retrieval_rub": 1249.0,
+    "external_shared_services_rub": 350.0,
+    "total_fixed_rub": 1599.0,
+    "sources": {
+      "vps": {
+        "label": "FirstVDS — тариф «VDS-Разгон» (2 vCPU, 4 ГБ RAM, NVMe, Москва)",
+        "price_rub_per_month": 1249.0,
+        "url": "https://firstvds.ru/products/vds_vps_hosting",
+        "checked_date": "2026-12-23"
+      },
+      "backups_and_domain": {
+        "label": "Облачное хранилище бэкапов (от 300 ₽/мес) + домен/SSL (50 ₽/мес)",
+        "price_rub_per_month": 350.0,
+        "url": "https://firstvds.ru/products/vds_vps_hosting",
+        "checked_date": "2026-12-23"
+      }
+    }
+  },
+  "total_runs_logged": 1200,
+  "total_calls_logged": 1294,
+  "models": {
+    "qwen3-14b": {
+      "display_name": "Qwen3-14B (open-source, FP8)",
+      "openrouter_id": "qwen/qwen3-14b",
+      "canonical_version": "qwen/qwen3-14b-04-28 (HF Qwen/Qwen3-14B @ 40c069824f42)",
+      "provider_name": "DeepInfra (deepinfra/fp8)",
+      "quantization": "fp8",
+      "is_open_source": true,
+      "tariffs_usd_per_m": {
+        "input": 0.12,
+        "output": 0.24,
+        "cache_read": 0.0,
+        "cache_write": 0.0,
+        "date": "2026-12-23",
+        "url": "https://openrouter.ai/qwen/qwen3-14b"
+      },
+      "weights_url": "https://huggingface.co/Qwen/Qwen3-14B",
+      "license_name": "Apache-2.0",
+      "license_url": "https://huggingface.co/Qwen/Qwen3-14B/blob/main/LICENSE",
+      "runs": 300,
+      "solved": 240,
+      "solve_rate": 0.8,
+      "llm_consistent": 268,
+      "llm_consistency_rate": 0.8933,
+      "error_runs": 0,
+      "missing_token_runs": 0,
+      "retry_runs": 1,
+      "total_api_calls": 301,
+      "mean_calls_per_run": 1.0033,
+      "routed_providers": {
+        "DeepInfra": 301
+      },
+      "routed_models": {
+        "qwen/qwen3-14b": 301
+      },
+      "resolution_reasons": {
+        "missing_clarification_question": 2,
+        "retrieval_missing_expected_chunk": 17,
+        "retrieval_status_miss:no_match!=ok": 17,
+        "solved": 240,
+        "unexpected_requires_staff": 24
+      },
+      "quantiles": {
+        "duration_s": {
+          "n": 300,
+          "p50": 4.245,
+          "p90": 6.101,
+          "p95": 6.669,
+          "mean": 4.518,
+          "min": 2.169,
+          "max": 32.72,
+          "p95_ci95": {
+            "n": 300,
+            "tail_above_p95": 15,
+            "order_stat_low_1based": 277,
+            "order_stat_high_1based": 293,
+            "ci_low": 6.2991,
+            "ci_high": 7.2883,
+            "exact_coverage": 0.9672
+          }
+        },
+        "retrieval_s": {
+          "n": 300,
+          "p50": 0.0134,
+          "p90": 0.0173,
+          "p95": 0.0185,
+          "mean": 0.011,
+          "min": 0.0001,
+          "max": 0.0227,
+          "p95_ci95": {
+            "n": 300,
+            "tail_above_p95": 15,
+            "order_stat_low_1based": 277,
+            "order_stat_high_1based": 293,
+            "ci_low": 0.0177,
+            "ci_high": 0.0199,
+            "exact_coverage": 0.9672
+          }
+        },
+        "input_tokens": {
+          "n": 300,
+          "p50": 874.0,
+          "p90": 1066.1,
+          "p95": 1073.0,
+          "mean": 915.4,
+          "min": 776.0,
+          "max": 2183.0,
+          "p95_ci95": {
+            "n": 300,
+            "tail_above_p95": 14,
+            "order_stat_low_1based": 277,
+            "order_stat_high_1based": 293,
+            "ci_low": 1070.0,
+            "ci_high": 1079.0,
+            "exact_coverage": 0.9672
+          }
+        },
+        "output_tokens": {
+          "n": 300,
+          "p50": 133.0,
+          "p90": 183.1,
+          "p95": 200.1,
+          "mean": 137.2,
+          "min": 84.0,
+          "max": 263.0,
+          "p95_ci95": {
+            "n": 300,
+            "tail_above_p95": 15,
+            "order_stat_low_1based": 277,
+            "order_stat_high_1based": 293,
+            "ci_low": 189.0,
+            "ci_high": 219.0,
+            "exact_coverage": 0.9672
+          }
+        },
+        "total_tokens": {
+          "n": 300,
+          "p50": 1001.0,
+          "p90": 1240.1,
+          "p95": 1263.2,
+          "mean": 1052.6,
+          "min": 869.0,
+          "max": 2446.0,
+          "p95_ci95": {
+            "n": 300,
+            "tail_above_p95": 15,
+            "order_stat_low_1based": 277,
+            "order_stat_high_1based": 293,
+            "ci_low": 1244.0,
+            "ci_high": 1293.0,
+            "exact_coverage": 0.9672
+          }
+        }
+      },
+      "tokens_totals": {
+        "input_tokens": 274620,
+        "cached_input_tokens": 0,
+        "output_tokens": 41157,
+        "reasoning_tokens": 0,
+        "total_tokens": 315777,
+        "output_tokens_per_solved_task": 171.49
+      },
+      "costs": {
+        "total_tariff_usd": 0.042832,
+        "total_reported_usd": 0.044694,
+        "max_call_cost_rel_diff": 0.5,
+        "total_cost_rub": 3.5449,
+        "variable_cost_per_solved_usd": 0.00017847,
+        "variable_cost_per_solved_rub": 0.01477,
+        "monthly_variable_rub_at_expected": 53.17,
+        "monthly_fixed_rub": 1599.0,
+        "monthly_total_rub_at_expected": 1652.17,
+        "full_cost_per_solved_rub_at_expected": 0.4589
+      }
+    },
+    "gemini-2.5-flash-lite": {
+      "display_name": "Gemini 2.5 Flash-Lite",
+      "openrouter_id": "google/gemini-2.5-flash-lite",
+      "canonical_version": "google/gemini-2.5-flash-lite",
+      "provider_name": "Google AI Studio",
+      "quantization": "unknown",
+      "is_open_source": false,
+      "tariffs_usd_per_m": {
+        "input": 0.1,
+        "output": 0.4,
+        "cache_read": 0.01,
+        "cache_write": 0.0,
+        "date": "2026-12-23",
+        "url": "https://openrouter.ai/google/gemini-2.5-flash-lite"
+      },
+      "weights_url": null,
+      "license_name": null,
+      "license_url": null,
+      "runs": 300,
+      "solved": 256,
+      "solve_rate": 0.8533,
+      "llm_consistent": 285,
+      "llm_consistency_rate": 0.95,
+      "error_runs": 8,
+      "missing_token_runs": 0,
+      "retry_runs": 93,
+      "total_api_calls": 393,
+      "mean_calls_per_run": 1.31,
+      "routed_providers": {
+        "Google AI Studio": 393
+      },
+      "routed_models": {
+        "google/gemini-2.5-flash-lite": 393
+      },
+      "resolution_reasons": {
+        "invalid_staff_note": 8,
+        "retrieval_missing_expected_chunk": 17,
+        "retrieval_status_miss:no_match!=ok": 17,
+        "solved": 256,
+        "unexpected_requires_staff": 2
+      },
+      "quantiles": {
+        "duration_s": {
+          "n": 300,
+          "p50": 0.857,
+          "p90": 1.631,
+          "p95": 1.748,
+          "mean": 1.052,
+          "min": 0.628,
+          "max": 2.128,
+          "p95_ci95": {
+            "n": 300,
+            "tail_above_p95": 15,
+            "order_stat_low_1based": 277,
+            "order_stat_high_1based": 293,
+            "ci_low": 1.6875,
+            "ci_high": 1.8789,
+            "exact_coverage": 0.9672
+          }
+        },
+        "retrieval_s": {
+          "n": 300,
+          "p50": 0.0129,
+          "p90": 0.0172,
+          "p95": 0.0182,
+          "mean": 0.0106,
+          "min": 0.0,
+          "max": 0.0236,
+          "p95_ci95": {
+            "n": 300,
+            "tail_above_p95": 15,
+            "order_stat_low_1based": 277,
+            "order_stat_high_1based": 293,
+            "ci_low": 0.0178,
+            "ci_high": 0.0191,
+            "exact_coverage": 0.9672
+          }
+        },
+        "input_tokens": {
+          "n": 300,
+          "p50": 818.0,
+          "p90": 1996.0,
+          "p95": 2008.1,
+          "mean": 1136.3,
+          "min": 713.0,
+          "max": 2046.0,
+          "p95_ci95": {
+            "n": 300,
+            "tail_above_p95": 15,
+            "order_stat_low_1based": 277,
+            "order_stat_high_1based": 293,
+            "ci_low": 2000.0,
+            "ci_high": 2016.0,
+            "exact_coverage": 0.9672
+          }
+        },
+        "output_tokens": {
+          "n": 300,
+          "p50": 109.5,
+          "p90": 201.1,
+          "p95": 212.0,
+          "mean": 126.8,
+          "min": 61.0,
+          "max": 288.0,
+          "p95_ci95": {
+            "n": 300,
+            "tail_above_p95": 14,
+            "order_stat_low_1based": 277,
+            "order_stat_high_1based": 293,
+            "ci_low": 206.0,
+            "ci_high": 242.0,
+            "exact_coverage": 0.9672
+          }
+        },
+        "total_tokens": {
+          "n": 300,
+          "p50": 920.5,
+          "p90": 2185.0,
+          "p95": 2219.0,
+          "mean": 1263.1,
+          "min": 777.0,
+          "max": 2314.0,
+          "p95_ci95": {
+            "n": 300,
+            "tail_above_p95": 14,
+            "order_stat_low_1based": 277,
+            "order_stat_high_1based": 293,
+            "ci_low": 2202.0,
+            "ci_high": 2234.0,
+            "exact_coverage": 0.9672
+          }
+        }
+      },
+      "tokens_totals": {
+        "input_tokens": 340884,
+        "cached_input_tokens": 15142,
+        "output_tokens": 38039,
+        "reasoning_tokens": 34,
+        "total_tokens": 378923,
+        "output_tokens_per_solved_task": 148.59
+      },
+      "costs": {
+        "total_tariff_usd": 0.047941,
+        "total_reported_usd": 0.047941,
+        "max_call_cost_rel_diff": 0.0,
+        "total_cost_rub": 3.9677,
+        "variable_cost_per_solved_usd": 0.00018727,
+        "variable_cost_per_solved_rub": 0.015499,
+        "monthly_variable_rub_at_expected": 55.8,
+        "monthly_fixed_rub": 1599.0,
+        "monthly_total_rub_at_expected": 1654.8,
+        "full_cost_per_solved_rub_at_expected": 0.4597
+      }
+    },
+    "gpt-4.1-mini": {
+      "display_name": "GPT-4.1 mini",
+      "openrouter_id": "openai/gpt-4.1-mini",
+      "canonical_version": "openai/gpt-4.1-mini-2025-04-14",
+      "provider_name": "OpenAI",
+      "quantization": "unknown",
+      "is_open_source": false,
+      "tariffs_usd_per_m": {
+        "input": 0.4,
+        "output": 1.6,
+        "cache_read": 0.1,
+        "cache_write": 0.0,
+        "date": "2026-12-23",
+        "url": "https://openrouter.ai/openai/gpt-4.1-mini"
+      },
+      "weights_url": null,
+      "license_name": null,
+      "license_url": null,
+      "runs": 300,
+      "solved": 266,
+      "solve_rate": 0.8867,
+      "llm_consistent": 298,
+      "llm_consistency_rate": 0.9933,
+      "error_runs": 0,
+      "missing_token_runs": 0,
+      "retry_runs": 0,
+      "total_api_calls": 300,
+      "mean_calls_per_run": 1.0,
+      "routed_providers": {
+        "OpenAI": 300
+      },
+      "routed_models": {
+        "openai/gpt-4.1-mini": 300
+      },
+      "resolution_reasons": {
+        "retrieval_missing_expected_chunk": 17,
+        "retrieval_status_miss:no_match!=ok": 17,
+        "solved": 266
+      },
+      "quantiles": {
+        "duration_s": {
+          "n": 300,
+          "p50": 1.945,
+          "p90": 2.519,
+          "p95": 2.791,
+          "mean": 2.024,
+          "min": 1.359,
+          "max": 4.566,
+          "p95_ci95": {
+            "n": 300,
+            "tail_above_p95": 15,
+            "order_stat_low_1based": 277,
+            "order_stat_high_1based": 293,
+            "ci_low": 2.628,
+            "ci_high": 3.1392,
+            "exact_coverage": 0.9672
+          }
+        },
+        "retrieval_s": {
+          "n": 300,
+          "p50": 0.0132,
+          "p90": 0.0173,
+          "p95": 0.0183,
+          "mean": 0.0106,
+          "min": 0.0,
+          "max": 0.0232,
+          "p95_ci95": {
+            "n": 300,
+            "tail_above_p95": 15,
+            "order_stat_low_1based": 277,
+            "order_stat_high_1based": 293,
+            "ci_low": 0.0175,
+            "ci_high": 0.0195,
+            "exact_coverage": 0.9672
+          }
+        },
+        "input_tokens": {
+          "n": 300,
+          "p50": 752.0,
+          "p90": 918.0,
+          "p95": 924.0,
+          "mean": 785.9,
+          "min": 668.0,
+          "max": 935.0,
+          "p95_ci95": {
+            "n": 300,
+            "tail_above_p95": 14,
+            "order_stat_low_1based": 277,
+            "order_stat_high_1based": 293,
+            "ci_low": 921.0,
+            "ci_high": 927.0,
+            "exact_coverage": 0.9672
+          }
+        },
+        "output_tokens": {
+          "n": 300,
+          "p50": 86.0,
+          "p90": 111.0,
+          "p95": 125.0,
+          "mean": 87.0,
+          "min": 53.0,
+          "max": 158.0,
+          "p95_ci95": {
+            "n": 300,
+            "tail_above_p95": 13,
+            "order_stat_low_1based": 277,
+            "order_stat_high_1based": 293,
+            "ci_low": 117.0,
+            "ci_high": 130.0,
+            "exact_coverage": 0.9672
+          }
+        },
+        "total_tokens": {
+          "n": 300,
+          "p50": 826.0,
+          "p90": 1023.0,
+          "p95": 1035.0,
+          "mean": 872.8,
+          "min": 728.0,
+          "max": 1089.0,
+          "p95_ci95": {
+            "n": 300,
+            "tail_above_p95": 14,
+            "order_stat_low_1based": 277,
+            "order_stat_high_1based": 293,
+            "ci_low": 1028.0,
+            "ci_high": 1045.0,
+            "exact_coverage": 0.9672
+          }
+        }
+      },
+      "tokens_totals": {
+        "input_tokens": 235758,
+        "cached_input_tokens": 0,
+        "output_tokens": 26087,
+        "reasoning_tokens": 0,
+        "total_tokens": 261845,
+        "output_tokens_per_solved_task": 98.07
+      },
+      "costs": {
+        "total_tariff_usd": 0.136042,
+        "total_reported_usd": 0.136042,
+        "max_call_cost_rel_diff": 0.0,
+        "total_cost_rub": 11.2592,
+        "variable_cost_per_solved_usd": 0.00051144,
+        "variable_cost_per_solved_rub": 0.042328,
+        "monthly_variable_rub_at_expected": 152.38,
+        "monthly_fixed_rub": 1599.0,
+        "monthly_total_rub_at_expected": 1751.38,
+        "full_cost_per_solved_rub_at_expected": 0.4865
+      }
+    },
+    "gpt-4.1": {
+      "display_name": "GPT-4.1",
+      "openrouter_id": "openai/gpt-4.1",
+      "canonical_version": "openai/gpt-4.1-2025-04-14",
+      "provider_name": "OpenAI",
+      "quantization": "unknown",
+      "is_open_source": false,
+      "tariffs_usd_per_m": {
+        "input": 2.0,
+        "output": 8.0,
+        "cache_read": 0.5,
+        "cache_write": 0.0,
+        "date": "2026-12-23",
+        "url": "https://openrouter.ai/openai/gpt-4.1"
+      },
+      "weights_url": null,
+      "license_name": null,
+      "license_url": null,
+      "runs": 300,
+      "solved": 266,
+      "solve_rate": 0.8867,
+      "llm_consistent": 297,
+      "llm_consistency_rate": 0.99,
+      "error_runs": 0,
+      "missing_token_runs": 0,
+      "retry_runs": 0,
+      "total_api_calls": 300,
+      "mean_calls_per_run": 1.0,
+      "routed_providers": {
+        "OpenAI": 300
+      },
+      "routed_models": {
+        "openai/gpt-4.1": 300
+      },
+      "resolution_reasons": {
+        "retrieval_missing_expected_chunk": 17,
+        "retrieval_status_miss:no_match!=ok": 17,
+        "solved": 266
+      },
+      "quantiles": {
+        "duration_s": {
+          "n": 300,
+          "p50": 1.567,
+          "p90": 2.03,
+          "p95": 2.379,
+          "mean": 1.665,
+          "min": 1.099,
+          "max": 8.579,
+          "p95_ci95": {
+            "n": 300,
+            "tail_above_p95": 15,
+            "order_stat_low_1based": 277,
+            "order_stat_high_1based": 293,
+            "ci_low": 2.0886,
+            "ci_high": 2.9377,
+            "exact_coverage": 0.9672
+          }
+        },
+        "retrieval_s": {
+          "n": 300,
+          "p50": 0.013,
+          "p90": 0.017,
+          "p95": 0.0181,
+          "mean": 0.0108,
+          "min": 0.0,
+          "max": 0.0227,
+          "p95_ci95": {
+            "n": 300,
+            "tail_above_p95": 15,
+            "order_stat_low_1based": 277,
+            "order_stat_high_1based": 293,
+            "ci_low": 0.0174,
+            "ci_high": 0.0189,
+            "exact_coverage": 0.9672
+          }
+        },
+        "input_tokens": {
+          "n": 300,
+          "p50": 752.0,
+          "p90": 918.0,
+          "p95": 924.0,
+          "mean": 785.9,
+          "min": 668.0,
+          "max": 935.0,
+          "p95_ci95": {
+            "n": 300,
+            "tail_above_p95": 14,
+            "order_stat_low_1based": 277,
+            "order_stat_high_1based": 293,
+            "ci_low": 921.0,
+            "ci_high": 927.0,
+            "exact_coverage": 0.9672
+          }
+        },
+        "output_tokens": {
+          "n": 300,
+          "p50": 84.0,
+          "p90": 108.1,
+          "p95": 113.0,
+          "mean": 84.9,
+          "min": 52.0,
+          "max": 127.0,
+          "p95_ci95": {
+            "n": 300,
+            "tail_above_p95": 14,
+            "order_stat_low_1based": 277,
+            "order_stat_high_1based": 293,
+            "ci_low": 110.0,
+            "ci_high": 117.0,
+            "exact_coverage": 0.9672
+          }
+        },
+        "total_tokens": {
+          "n": 300,
+          "p50": 826.0,
+          "p90": 1017.1,
+          "p95": 1026.0,
+          "mean": 870.8,
+          "min": 725.0,
+          "max": 1049.0,
+          "p95_ci95": {
+            "n": 300,
+            "tail_above_p95": 14,
+            "order_stat_low_1based": 277,
+            "order_stat_high_1based": 293,
+            "ci_low": 1019.0,
+            "ci_high": 1033.0,
+            "exact_coverage": 0.9672
+          }
+        }
+      },
+      "tokens_totals": {
+        "input_tokens": 235758,
+        "cached_input_tokens": 0,
+        "output_tokens": 25478,
+        "reasoning_tokens": 0,
+        "total_tokens": 261236,
+        "output_tokens_per_solved_task": 95.78
+      },
+      "costs": {
+        "total_tariff_usd": 0.67534,
+        "total_reported_usd": 0.67534,
+        "max_call_cost_rel_diff": 0.0,
+        "total_cost_rub": 55.8928,
+        "variable_cost_per_solved_usd": 0.00253887,
+        "variable_cost_per_solved_rub": 0.210123,
+        "monthly_variable_rub_at_expected": 756.44,
+        "monthly_fixed_rub": 1599.0,
+        "monthly_total_rub_at_expected": 2355.44,
+        "full_cost_per_solved_rub_at_expected": 0.6543
+      }
+    }
+  },
+  "worked_example": {
+    "case_id": "sf-006",
+    "category": "duration",
+    "model_key": "gemini-2.5-flash-lite",
+    "openrouter_id": "google/gemini-2.5-flash-lite",
+    "provider": "Google AI Studio",
+    "solved": true,
+    "retrieval_s": 0.016232,
+    "llm_s": 1.783369,
+    "total_duration_s": 1.799687,
+    "api_calls": 2,
+    "calls": [
+      {
+        "attempt": 1,
+        "status": "ok",
+        "generation_id": "gen-1798007940-tcLRdD1SnSJv34fCRmWn",
+        "duration_s": 0.882762,
+        "input_tokens": 979,
+        "cached_input_tokens": 0,
+        "uncached_input_tokens": 979,
+        "output_tokens": 136,
+        "cost_usd": 0.0001523,
+        "reported_cost_usd": 0.0001523
+      },
+      {
+        "attempt": 2,
+        "status": "ok",
+        "generation_id": "gen-1798007941-NsnD7t8llO5FJ24hEEp5",
+        "duration_s": 0.900346,
+        "input_tokens": 1019,
+        "cached_input_tokens": 946,
+        "uncached_input_tokens": 73,
+        "output_tokens": 118,
+        "cost_usd": 6.396e-05,
+        "reported_cost_usd": 6.396e-05
+      }
+    ],
+    "tariffs_usd_per_m": {
+      "input": 0.1,
+      "cache_read": 0.01,
+      "output": 0.4
+    },
+    "sum_input_tokens": 1998,
+    "sum_cached_input_tokens": 946,
+    "sum_uncached_input_tokens": 1052,
+    "sum_output_tokens": 254,
+    "sum_total_tokens": 2252,
+    "total_cost_usd": 0.00021626,
+    "usd_to_rub": 82.7624,
+    "total_cost_rub": 0.017898
+  },
+  "server": {
+    "config_name": "2U GPU-сервер (1× NVIDIA L40S 48 GB, vLLM FP8)",
+    "gpu": "NVIDIA L40S 48GB GDDR6 ECC PCIe Gen4 x16 (350W TDP, 864 GB/s)",
+    "vram": {
+      "total_vram_gib": 48.0,
+      "usable_vram_gib": 44.16,
+      "fp8_weights_gib": 15.21,
+      "runtime_overhead_gib": 2.5,
+      "kv_cache_pool_gib": 26.45,
+      "p95_total_tokens_observed": 1263.2,
+      "design_seq_len_tokens": 2048,
+      "kv_per_request_design_mib": 320.0,
+      "kv_per_request_p95_mib": 197.4,
+      "max_concurrent_requests_at_design": 84,
+      "max_concurrent_requests_at_p95": 137
+    },
+    "performance": {
+      "benchmark_ref_model": "Llama-3.1-8B (FP8, vLLM 0.10.0, 1× NVIDIA L40S 48GB)",
+      "benchmark_ref_server_output_tok_s": 1207.14,
+      "benchmark_ref_offline_output_tok_s": 1642.22,
+      "benchmark_ref_url": "https://www.redhat.com/en/blog/efficient-and-reproducible-llm-inference-red-hat-mlperf-inference-v51-results",
+      "single_stream_roofline_tok_s": 52.9,
+      "sustained_sla_output_tok_s": 550.0,
+      "output_tokens_per_solved_task": 171.49,
+      "mean_calls_per_run": 1.0033,
+      "solve_rate": 0.8,
+      "working_hours_per_day": 12,
+      "working_days_per_month": 30,
+      "active_seconds_per_month": 1296000,
+      "peak_to_average_ratio": 3.0,
+      "capacity_solved_tasks_per_month_1_server": 1385503,
+      "saas_20h_1p5x_capacity_per_server": 5508426
+    },
+    "costs_rub": {
+      "capex_total_rub": 1486089.0,
+      "useful_life_months": 36,
+      "monthly_capex_amortization_rub": 41280.25,
+      "monthly_colocation_fixed_rub": 5000.0,
+      "monthly_idle_electricity_fixed_rub": 2084.88,
+      "idle_electricity_kwh_per_month": 204.4,
+      "monthly_admin_first_server_rub": 15000.0,
+      "monthly_admin_additional_server_rub": 5000.0,
+      "monthly_external_shared_services_rub": 350.0,
+      "first_server_total_fixed_rub": 63715.13,
+      "additional_server_fixed_rub": 53365.13,
+      "variable_electricity_rub_per_solved_task": 0.00043288,
+      "monthly_total_rub_at_expected": 63716.69,
+      "full_cost_per_solved_rub_at_expected": 17.6991,
+      "monthly_total_rub_at_1_server_capacity": 64314.89,
+      "min_unit_cost_rub_at_1_server_capacity": 0.04642,
+      "marginal_unit_cost_rub_additional_server": 0.03895,
+      "saas_high_util_unit_cost_rub": 0.01012
+    }
+  },
+  "breakevens": {
+    "cheapest_api_model_key": "qwen3-14b",
+    "cheapest_api_variable_rub": 0.01477,
+    "by_model": {
+      "qwen3-14b": {
+        "breakeven_tasks_1_server_unconstrained": 4332539,
+        "breakeven_monthly_rub_unconstrained": 65590.6,
+        "within_1_server_capacity": false,
+        "cheaper_ranges_up_to_2_servers": []
+      },
+      "gemini-2.5-flash-lite": {
+        "breakeven_tasks_1_server_unconstrained": 4122902,
+        "breakeven_monthly_rub_unconstrained": 65499.85,
+        "within_1_server_capacity": false,
+        "cheaper_ranges_up_to_2_servers": []
+      },
+      "gpt-4.1-mini": {
+        "breakeven_tasks_1_server_unconstrained": 1482658,
+        "breakeven_monthly_rub_unconstrained": 64356.94,
+        "within_1_server_capacity": false,
+        "cheaper_ranges_up_to_2_servers": [
+          {
+            "servers": 2,
+            "from_tasks": 2756438,
+            "to_tasks": 2771006,
+            "cross_cost_rub": 118273.47
+          }
+        ]
+      },
+      "gpt-4.1": {
+        "breakeven_tasks_1_server_unconstrained": 296229,
+        "breakeven_monthly_rub_unconstrained": 63843.36,
+        "within_1_server_capacity": true,
+        "cheaper_ranges_up_to_2_servers": [
+          {
+            "servers": 1,
+            "from_tasks": 296229,
+            "to_tasks": 1385503,
+            "cross_cost_rub": 63843.36
+          },
+          {
+            "servers": 2,
+            "from_tasks": 1385503,
+            "to_tasks": 2771006,
+            "cross_cost_rub": null
+          }
+        ]
+      }
+    }
+  }
+}
