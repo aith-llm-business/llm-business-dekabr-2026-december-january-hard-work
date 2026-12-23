@@ -1,0 +1,56 @@
+name: Reproducibility
+
+on:
+  pull_request:
+    paths:
+      - ".github/workflows/reproducibility.yml"
+      - "context_search/**"
+      - "evaluation/**"
+      - "pipeline/**"
+      - "economics/**"
+      - "requirements.txt"
+
+permissions:
+  contents: read
+
+jobs:
+  reference:
+    name: "Reference benchmark (${{ matrix.os }}, Python ${{ matrix.python }})"
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: ubuntu-latest
+            python: "3.11"
+          - os: windows-latest
+            python: "3.13"
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: ${{ matrix.python }}
+      - run: python -m pip install -r requirements.txt
+      - run: python -X utf8 -m evaluation.run --check
+      - run: python -X utf8 -m economics.analyze --check
+
+  live:
+    name: "Live E5 benchmark (Ubuntu)"
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+      - run: python -m pip install -r requirements.txt
+      - name: Benchmark with fresh E5 embeddings
+        env:
+          MODEL_URL: https://huggingface.co/Xenova/multilingual-e5-small/resolve/761b726dd34fb83930e26aab4e9ac3899aa1fa78
+        run: |
+          model_dir="$RUNNER_TEMP/e5-small"
+          mkdir -p "$model_dir/onnx"
+          curl --fail --location --silent --show-error --retry 2 "$MODEL_URL/tokenizer.json" --output "$model_dir/tokenizer.json"
+          curl --fail --location --silent --show-error --retry 2 "$MODEL_URL/onnx/model_quantized.onnx" --output "$model_dir/onnx/model_quantized.onnx"
+          python -X utf8 -m evaluation.run --live-embeddings --model-dir "$model_dir" --output-dir "$RUNNER_TEMP/live-report"
